@@ -1,0 +1,182 @@
+{
+	"name": "pptx-react-viewer",
+	"version": "5.18.0-omz.1",
+	"description": "pptx-viewer for React: a PowerPoint viewer and editor component to render, edit, and export PPTX slides in the browser. Fork build: two fixes over 5.18.0, see OMZ.md.",
+	"keywords": [
+		"editor",
+		"export",
+		"office",
+		"openxml",
+		"powerpoint",
+		"ppt",
+		"pptx",
+		"pptx-viewer",
+		"presentation",
+		"react",
+		"react-component",
+		"slides",
+		"slideshow",
+		"viewer"
+	],
+	"homepage": "https://christophervr.github.io/ooxml/pptx/",
+	"bugs": {
+		"url": "https://github.com/ChristopherVR/ooxml/issues"
+	},
+	"license": "Apache-2.0",
+	"author": "ChristopherVR",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ChristopherVR/ooxml.git",
+		"directory": "viewers/pptx/packages/react"
+	},
+	"files": [
+		"dist/",
+		"src/styles/theme.css",
+		"CHANGELOG.md",
+		"LICENSE",
+		"NOTICE",
+		"README.md"
+	],
+	"main": "dist/index.mjs",
+	"module": "dist/index.mjs",
+	"types": "dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.mjs",
+			"require": "./dist/index.js"
+		},
+		"./no-i18next": {
+			"types": "./dist/no-i18next.d.ts",
+			"import": "./dist/no-i18next.mjs",
+			"require": "./dist/no-i18next.js"
+		},
+		"./viewer": {
+			"types": "./dist/viewer/index.d.ts",
+			"import": "./dist/viewer/index.mjs",
+			"require": "./dist/viewer/index.js"
+		},
+		"./i18n": {
+			"types": "./dist/i18n.d.ts",
+			"import": "./dist/i18n.mjs",
+			"require": "./dist/i18n.js"
+		},
+		"./internals": {
+			"types": "./dist/internals.d.ts",
+			"import": "./dist/internals.mjs",
+			"require": "./dist/internals.js"
+		},
+		"./ai": {
+			"types": "./dist/ai.d.ts",
+			"import": "./dist/ai.mjs",
+			"require": "./dist/ai.js"
+		},
+		"./styles": "./dist/pptx-viewer.css",
+		"./styles.css": "./dist/pptx-viewer.css",
+		"./canvas.css": "./dist/pptx-viewer-canvas.css",
+		"./theme.css": "./src/styles/theme.css",
+		"./i18n/fr": {
+			"import": {
+				"types": "./dist/i18n/fr.d.mts",
+				"default": "./dist/i18n/fr.mjs"
+			},
+			"require": {
+				"types": "./dist/i18n/fr.d.cts",
+				"default": "./dist/i18n/fr.cjs"
+			}
+		},
+		"./i18n/es": {
+			"import": {
+				"types": "./dist/i18n/es.d.mts",
+				"default": "./dist/i18n/es.mjs"
+			},
+			"require": {
+				"types": "./dist/i18n/es.d.cts",
+				"default": "./dist/i18n/es.cjs"
+			}
+		},
+		"./i18n/de": {
+			"import": {
+				"types": "./dist/i18n/de.d.mts",
+				"default": "./dist/i18n/de.mjs"
+			},
+			"require": {
+				"types": "./dist/i18n/de.d.cts",
+				"default": "./dist/i18n/de.cjs"
+			}
+		},
+		"./i18n/zh-CN": {
+			"import": {
+				"types": "./dist/i18n/zh-CN.d.mts",
+				"default": "./dist/i18n/zh-CN.mjs"
+			},
+			"require": {
+				"types": "./dist/i18n/zh-CN.d.cts",
+				"default": "./dist/i18n/zh-CN.cjs"
+			}
+		},
+		"./i18n/ja": {
+			"import": {
+				"types": "./dist/i18n/ja.d.mts",
+				"default": "./dist/i18n/ja.mjs"
+			},
+			"require": {
+				"types": "./dist/i18n/ja.d.cts",
+				"default": "./dist/i18n/ja.cjs"
+			}
+		},
+		"./i18n/ko": {
+			"import": {
+				"types": "./dist/i18n/ko.d.mts",
+				"default": "./dist/i18n/ko.mjs"
+			},
+			"require": {
+				"types": "./dist/i18n/ko.d.cts",
+				"default": "./dist/i18n/ko.cjs"
+			}
+		}
+	},
+	"dependencies": {
+		"clsx": "^2.1.1",
+		"dompurify": "^3.5.1",
+		"html2canvas-pro": "^2.6.6",
+		"ooxml-core": "^2.22.0",
+		"ooxml-ui": "^2.21.0",
+		"opentype.js": "^2.0.1",
+		"tailwind-merge": "^3.7.3"
+	},
+	"peerDependencies": {
+		"@ai-sdk/react": "^4.0.76",
+		"ai": ">=6 <8",
+		"fast-xml-parser": "^5.10.1",
+		"framer-motion": "^12.42.2 || ^13.1.1 || ^14.1.0 || ^15.0.1",
+		"i18next": "^26.3.6 || ^27.0.0",
+		"jspdf": "^4.2.1",
+		"jszip": "^3.10.1",
+		"lucide-react": "^1.24.0",
+		"react": "^18.2.0 || ^19.0.0",
+		"react-dom": "^18.2.0 || ^19.0.0",
+		"react-i18next": "^17.0.9 || ^18.0.0",
+		"react-icons": "^5.7.0",
+		"yjs": "^13.6.32"
+	},
+	"peerDependenciesMeta": {
+		"@ai-sdk/react": {
+			"optional": true
+		},
+		"ai": {
+			"optional": true
+		},
+		"yjs": {
+			"optional": true
+		}
+	},
+	"optionalDependencies": {
+		"three": "^0.187.0",
+		"y-webrtc": "^10.3.0",
+		"y-websocket": "^3.1.0"
+	},
+	"engines": {
+		"node": ">=22.3"
+	}
+}
