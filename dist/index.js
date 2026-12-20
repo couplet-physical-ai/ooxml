@@ -2,9 +2,9 @@
 
 var chunkSTQJWPDU_js = require('./chunk-STQJWPDU.js');
 require('./chunk-ZJGULUMM.js');
-var chunkCBDSIKOX_js = require('./chunk-CBDSIKOX.js');
+var chunkEK34N4OZ_js = require('./chunk-EK34N4OZ.js');
 require('./chunk-YVDOX2TI.js');
-var chunkR3SYTSQ2_js = require('./chunk-R3SYTSQ2.js');
+var chunkTGRXPUOO_js = require('./chunk-TGRXPUOO.js');
 var chunkK5KZYY7I_js = require('./chunk-K5KZYY7I.js');
 require('./chunk-PIRHQTI4.js');
 
@@ -164,95 +164,95 @@ Object.defineProperty(exports, "writeStoredViewerPrefs", {
 });
 Object.defineProperty(exports, "ExternalContentBar", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.ExternalContentBar; }
+  get: function () { return chunkEK34N4OZ_js.ExternalContentBar; }
 });
 Object.defineProperty(exports, "PowerPointViewer", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.PowerPointViewer; }
+  get: function () { return chunkEK34N4OZ_js.PowerPointViewer; }
 });
 Object.defineProperty(exports, "SlideCanvas", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.SlideCanvas; }
+  get: function () { return chunkEK34N4OZ_js.SlideCanvas; }
 });
 Object.defineProperty(exports, "SlideTemplateGalleryDialog", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.SlideTemplateGalleryDialog; }
+  get: function () { return chunkEK34N4OZ_js.SlideTemplateGalleryDialog; }
 });
 Object.defineProperty(exports, "SlideTemplatePreview", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.SlideTemplatePreview; }
+  get: function () { return chunkEK34N4OZ_js.SlideTemplatePreview; }
 });
 Object.defineProperty(exports, "SlideThumbnail", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.SlideThumbnail; }
+  get: function () { return chunkEK34N4OZ_js.SlideThumbnail; }
 });
 Object.defineProperty(exports, "SlidesPane", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.SlidesPaneSidebar; }
+  get: function () { return chunkEK34N4OZ_js.SlidesPaneSidebar; }
 });
 Object.defineProperty(exports, "THEME_CATALOG", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.THEME_CATALOG; }
+  get: function () { return chunkEK34N4OZ_js.THEME_CATALOG; }
 });
 Object.defineProperty(exports, "Toolbar", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.Toolbar; }
+  get: function () { return chunkEK34N4OZ_js.Toolbar; }
 });
 Object.defineProperty(exports, "ViewerThemeProvider", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.ViewerThemeProvider; }
+  get: function () { return chunkEK34N4OZ_js.ViewerThemeProvider; }
 });
 Object.defineProperty(exports, "defaultCssVars", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.defaultCssVars; }
+  get: function () { return chunkEK34N4OZ_js.defaultCssVars; }
 });
 Object.defineProperty(exports, "defaultRadius", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.defaultRadius; }
+  get: function () { return chunkEK34N4OZ_js.defaultRadius; }
 });
 Object.defineProperty(exports, "defaultThemeColors", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.defaultThemeColors; }
+  get: function () { return chunkEK34N4OZ_js.defaultThemeColors; }
 });
 Object.defineProperty(exports, "resolveThemeCatalogEntry", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.resolveThemeCatalogEntry; }
+  get: function () { return chunkEK34N4OZ_js.resolveThemeCatalogEntry; }
 });
 Object.defineProperty(exports, "themeToCssVars", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.themeToCssVars; }
+  get: function () { return chunkEK34N4OZ_js.themeToCssVars; }
 });
 Object.defineProperty(exports, "useViewerTheme", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.useViewerTheme; }
+  get: function () { return chunkEK34N4OZ_js.useViewerTheme; }
 });
 Object.defineProperty(exports, "vermilionDarkColors", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.vermilionDarkColors; }
+  get: function () { return chunkEK34N4OZ_js.vermilionDarkColors; }
 });
 Object.defineProperty(exports, "vermilionDarkTheme", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.vermilionDarkTheme; }
+  get: function () { return chunkEK34N4OZ_js.vermilionDarkTheme; }
 });
 Object.defineProperty(exports, "vermilionLightColors", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.vermilionLightColors; }
+  get: function () { return chunkEK34N4OZ_js.vermilionLightColors; }
 });
 Object.defineProperty(exports, "vermilionLightTheme", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.vermilionLightTheme; }
+  get: function () { return chunkEK34N4OZ_js.vermilionLightTheme; }
 });
 Object.defineProperty(exports, "vermilionRadius", {
   enumerable: true,
-  get: function () { return chunkCBDSIKOX_js.vermilionRadius; }
+  get: function () { return chunkEK34N4OZ_js.vermilionRadius; }
 });
 Object.defineProperty(exports, "renderToCanvas", {
   enumerable: true,
-  get: function () { return chunkR3SYTSQ2_js.renderToCanvas; }
+  get: function () { return chunkTGRXPUOO_js.renderToCanvas; }
 });
 Object.defineProperty(exports, "useViewerBuildingBlocks", {
   enumerable: true,
-  get: function () { return chunkR3SYTSQ2_js.useViewerBuildingBlocks; }
+  get: function () { return chunkTGRXPUOO_js.useViewerBuildingBlocks; }
 });
 Object.defineProperty(exports, "PptxI18nProvider", {
   enumerable: true,

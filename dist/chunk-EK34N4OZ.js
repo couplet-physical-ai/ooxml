@@ -1,7 +1,7 @@
 'use strict';
 
 var chunkYVDOX2TI_js = require('./chunk-YVDOX2TI.js');
-var chunkR3SYTSQ2_js = require('./chunk-R3SYTSQ2.js');
+var chunkTGRXPUOO_js = require('./chunk-TGRXPUOO.js');
 var chunkK5KZYY7I_js = require('./chunk-K5KZYY7I.js');
 var pptx = require('ooxml-ui/pptx');
 var React110 = require('react');
@@ -67,7 +67,7 @@ function SlideThumbnailImpl({
   );
   const { height: previewHeight, scale } = layout;
   const previewElements = pptx.buildPreviewElements(slide, templateElements);
-  const backgroundSlide = chunkR3SYTSQ2_js.useLinkedContentView(slide);
+  const backgroundSlide = chunkTGRXPUOO_js.useLinkedContentView(slide);
   const slideFieldContext = pptx.deriveSlideFieldContext(fieldContext, slide);
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const transitionBadge = pptx.slideThumbnailTransitionBadge(slide, t);
@@ -95,9 +95,9 @@ function SlideThumbnailImpl({
               ...pptx.deviceStrokeStageStyle(scale)
             },
             children: [
-              /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.SlideBackgroundImageLayer, { slide }),
+              /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.SlideBackgroundImageLayer, { slide }),
               previewElements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-                chunkR3SYTSQ2_js.StaticElementRenderer,
+                chunkTGRXPUOO_js.StaticElementRenderer,
                 {
                   element,
                   activeSlide: slide,
@@ -153,7 +153,7 @@ function slideThumbnailPropsEqual(prev, next) {
   return true;
 }
 function SlideThumbnailScoped({ linkedContent, ...props }) {
-  return /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.LinkedContentScope, { allowed: linkedContent, children: /* @__PURE__ */ jsxRuntime.jsx(SlideThumbnailImpl, { ...props }) });
+  return /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.LinkedContentScope, { allowed: linkedContent, children: /* @__PURE__ */ jsxRuntime.jsx(SlideThumbnailImpl, { ...props }) });
 }
 var SlideThumbnail = /* @__PURE__ */ React110__default.default.memo(
   SlideThumbnailScoped,
@@ -891,7 +891,7 @@ function useSlidePaneCallbacks(onMoveSlide, onRenameSection, onToggleSectionColl
     null
   );
   const [rail] = React110.useState(() => pptx.createSlideRailController({ canEdit: () => true }));
-  const railState = chunkR3SYTSQ2_js.useController(rail);
+  const railState = chunkTGRXPUOO_js.useController(rail);
   const selectedSlideIds = railState.selectedIds;
   const slideCtxMenu = React110.useMemo(
     () => railState.menu ? {
@@ -1011,10 +1011,10 @@ function useSlidePaneCallbacks(onMoveSlide, onRenameSection, onToggleSectionColl
 var EMPTY_TEMPLATE_ELEMENTS = [];
 var VIRTUALIZATION_THRESHOLD = pptx.SLIDE_VIRTUALIZATION_THRESHOLD;
 function SlidesPaneSidebar(props) {
-  const inherited = React110.useContext(chunkR3SYTSQ2_js.ElementRenderErrorReportingContext);
+  const inherited = React110.useContext(chunkTGRXPUOO_js.ElementRenderErrorReportingContext);
   const reporter = props.onElementRenderError ?? inherited?.onElementRenderError;
   const errorReporting = React110.useMemo(() => ({ onElementRenderError: reporter }), [reporter]);
-  return /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.ElementRenderErrorReportingContext.Provider, { value: errorReporting, children: /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.LinkedContentScope, { allowed: props.linkedContent, children: /* @__PURE__ */ jsxRuntime.jsx(SlidesPaneSidebarContent, { ...props }) }) });
+  return /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.ElementRenderErrorReportingContext.Provider, { value: errorReporting, children: /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.LinkedContentScope, { allowed: props.linkedContent, children: /* @__PURE__ */ jsxRuntime.jsx(SlidesPaneSidebarContent, { ...props }) }) });
 }
 function SlidesPaneSidebarContent({
   slides,
@@ -1046,7 +1046,7 @@ function SlidesPaneSidebarContent({
   tableStyleContext
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
+  const collab = chunkTGRXPUOO_js.useCollaboration();
   const slideRefs = React110.useRef(/* @__PURE__ */ new Map());
   const renameInputRef = React110.useRef(null);
   const slidePresenceMap = React110.useMemo(() => {
@@ -1142,7 +1142,7 @@ function SlidesPaneSidebarContent({
     scrollToIndex,
     syncRows,
     readyRows
-  } = chunkR3SYTSQ2_js.useVirtualizedSlides({
+  } = chunkTGRXPUOO_js.useVirtualizedSlides({
     totalItems: shouldVirtualize ? flatItems.length : 0,
     itemHeight: estimatedItemHeight
   });
@@ -1491,7 +1491,7 @@ function SlideTemplatePreview({
             transformOrigin: "top left"
           },
           children: previewSlide.elements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-            chunkR3SYTSQ2_js.StaticElementRenderer,
+            chunkTGRXPUOO_js.StaticElementRenderer,
             {
               element,
               activeSlide: previewSlide,
@@ -1511,7 +1511,7 @@ function useModalFocus(open, panelRef, onClose, initialFocusRef) {
   React110.useEffect(() => {
     onCloseRef.current = onClose;
   }, [onClose]);
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => {
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => {
     const panel = panelRef.current;
     if (!open || !panel) {
       return;
@@ -1561,7 +1561,7 @@ function SlideTemplateGalleryDialog({
   scheme
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { panelStyle, handlers: dragHandlers } = chunkR3SYTSQ2_js.useModalDismissDrag(onClose);
+  const { panelStyle, handlers: dragHandlers } = chunkTGRXPUOO_js.useModalDismissDrag(onClose);
   const [selected, setSelected] = React110.useState(null);
   const dialogRef = React110.useRef(null);
   useModalFocus(isOpen, dialogRef, onClose);
@@ -2230,7 +2230,7 @@ function MobileSheet({
 }) {
   const sheetRef = React110.useRef(null);
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { dragY, dragging, handlers } = chunkR3SYTSQ2_js.useSheetDismissDrag(onClose);
+  const { dragY, dragging, handlers } = chunkTGRXPUOO_js.useSheetDismissDrag(onClose);
   useModalFocus(open, sheetRef, onClose);
   if (!open) {
     return null;
@@ -2513,7 +2513,7 @@ function WebHomeControls({
 function ShapeArrangeExtras(p) {
   const commands = useShapeFormatContext();
   const crop = commands?.crop;
-  const { isHidden } = chunkR3SYTSQ2_js.useToolbarVisibility(p.hiddenActions);
+  const { isHidden } = chunkTGRXPUOO_js.useToolbarVisibility(p.hiddenActions);
   const { onGroupElements, onUngroupElement, onUpdateElementStyle } = p;
   const controls = React110.useMemo(
     () => pptx.arrangeShapeHomeControls({
@@ -3337,7 +3337,7 @@ function FileSection(p) {
   const page = offered(requestedPage) ? requestedPage : offered("home") ? "home" : nav.find((item) => item.id !== "save" && item.id !== "close")?.id ?? "home";
   const [query, setQuery] = React110.useState("");
   const [recent, setRecent] = React110.useState([]);
-  const { isHidden } = chunkR3SYTSQ2_js.useToolbarVisibility(p.hiddenActions);
+  const { isHidden } = chunkTGRXPUOO_js.useToolbarVisibility(p.hiddenActions);
   const exportHidden = isHidden("export");
   const storage = useViewerStorage();
   const cloud = useViewerCloudFiles();
@@ -3348,7 +3348,7 @@ function FileSection(p) {
   React110.useEffect(() => {
     onCloseRef.current = p.onClose;
   }, [p.onClose]);
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => {
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => {
     const panel = panelRef.current;
     return panel ? pptx.activateBackstage(panel, () => onCloseRef.current()) : void 0;
   }, []);
@@ -3716,9 +3716,9 @@ function LayoutArtwork({
     ...background
   };
   return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
-    /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.SlideBackgroundImageLayer, { slide }),
+    /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.SlideBackgroundImageLayer, { slide }),
     (preview?.elements ?? []).slice(0, MAX_PREVIEW_ELEMENTS).map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-      chunkR3SYTSQ2_js.StaticElementRenderer,
+      chunkTGRXPUOO_js.StaticElementRenderer,
       {
         element,
         activeSlide: slide,
@@ -4086,7 +4086,7 @@ function SlideShowOptions({
 }
 function SubtitleSettingsControl() {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const supplied = React110.useContext(chunkR3SYTSQ2_js.ViewerOptionsStoreContext);
+  const supplied = React110.useContext(chunkTGRXPUOO_js.ViewerOptionsStoreContext);
   const fallback = React110.useRef(null);
   if (!supplied) {
     fallback.current ??= pptx.createViewerOptionsStore({ persist: false });
@@ -4120,7 +4120,7 @@ function SubtitleSettingsControl() {
 }
 function SlideShowSection(p) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { isHidden } = chunkR3SYTSQ2_js.useToolbarVisibility(p.hiddenActions);
+  const { isHidden } = chunkTGRXPUOO_js.useToolbarVisibility(p.hiddenActions);
   const actions = {
     "slideShow.startSlideShow.fromBeginning": p.onPresentFromBeginning ?? (() => p.onSetMode("present")),
     "slideShow.startSlideShow.fromCurrent": p.onPresent,
@@ -4658,7 +4658,7 @@ function MobileMenuSheet(props) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const { open, onClose } = props;
   const [active, setActive] = React110.useState("home");
-  const { isTabVisible } = chunkR3SYTSQ2_js.useToolbarVisibility(props.hiddenActions);
+  const { isTabVisible } = chunkTGRXPUOO_js.useToolbarVisibility(props.hiddenActions);
   return /* @__PURE__ */ jsxRuntime.jsx(
     MobileSheet,
     {
@@ -4955,7 +4955,7 @@ function MobileToolbar(props) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const { mode, canUndo, canRedo, onUndo, onRedo, onSetMode, onSaveAsPptx } = props;
   const [menuOpen, setMenuOpen] = React110.useState(false);
-  const { isHidden } = chunkR3SYTSQ2_js.useToolbarVisibility(props.hiddenActions);
+  const { isHidden } = chunkTGRXPUOO_js.useToolbarVisibility(props.hiddenActions);
   const showEdit = mode === "edit" || mode === "master";
   const hidden = [];
   if (isHidden("undo")) {
@@ -5002,7 +5002,7 @@ function MobileToolbar(props) {
 }
 function ChartSelectionStrip() {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const commands = chunkR3SYTSQ2_js.useChartFormatContext();
+  const commands = chunkTGRXPUOO_js.useChartFormatContext();
   const chart = commands?.chart;
   const chartData = chart?.type === "chart" ? chart.chartData : void 0;
   const controls = React110.useMemo(
@@ -5033,7 +5033,7 @@ function PictureSizeStrip({
   hiddenActions
 }) {
   const crop = useShapeFormatContext()?.crop;
-  const { isHidden } = chunkR3SYTSQ2_js.useToolbarVisibility(hiddenActions);
+  const { isHidden } = chunkTGRXPUOO_js.useToolbarVisibility(hiddenActions);
   const controls = React110.useMemo(
     () => pptx.pictureSizeHomeControls({
       editable: Boolean(crop),
@@ -5361,7 +5361,7 @@ function RibbonDisplayMenu({
 }
 function RibbonTabBar(p) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const viewerOptions = chunkR3SYTSQ2_js.useViewerOptionsContext();
+  const viewerOptions = chunkTGRXPUOO_js.useViewerOptionsContext();
   const ref = React110.useRef(null);
   const handlers = React110.useRef(p);
   handlers.current = p;
@@ -5407,9 +5407,9 @@ function RibbonTabBar(p) {
 }
 function TabRowActions(p) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
+  const collab = chunkTGRXPUOO_js.useCollaboration();
   const isCollaborating = Boolean(collab && collab.status === "connected");
-  const { isHidden } = chunkR3SYTSQ2_js.useToolbarVisibility(p.hiddenActions);
+  const { isHidden } = chunkTGRXPUOO_js.useToolbarVisibility(p.hiddenActions);
   const customization = useViewerCustomizationContext();
   const ref = React110.useRef(null);
   const handlers = React110.useRef(p);
@@ -5464,7 +5464,7 @@ function TabRowActions(p) {
 }
 function TitleBarElement(p) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const options = chunkR3SYTSQ2_js.useViewerOptionsContext();
+  const options = chunkTGRXPUOO_js.useViewerOptionsContext();
   const customization = useViewerCustomizationContext();
   const ref = React110.useRef(null);
   const stripVisible = options.quickAccess.visible && pptx.isPanelVisible(customization, "quickAccessToolbar");
@@ -5910,7 +5910,7 @@ function ToolbarPrimaryRow(p) {
     onToggleSidebar,
     onToggleInspector
   } = p;
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
+  const collab = chunkTGRXPUOO_js.useCollaboration();
   const customization = useViewerCustomizationContext();
   const showSlidesToggle = pptx.isPanelVisible(customization, "slidesPane");
   const showInspectorToggle = pptx.isPanelVisible(customization, "inspector");
@@ -6263,7 +6263,7 @@ function ToolbarLateTabs({
 function Toolbar(p) {
   const { mode, isNarrowViewport, isCompactToolbarOpen, toolbarSection, onSetToolbarSection } = p;
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const viewerOptions = chunkR3SYTSQ2_js.useViewerOptionsContext();
+  const viewerOptions = chunkTGRXPUOO_js.useViewerOptionsContext();
   const customization = useViewerCustomizationContext();
   const belowInput = React110.useMemo(
     () => ({
@@ -6279,7 +6279,7 @@ function Toolbar(p) {
   const contextual = useContextualRibbonTab(p.selectedElement, customization, fallBackHome);
   const addIns = useRibbonAddInTabs(fallBackHome);
   const ribbon = useRibbonDisplayFallback(p.ribbonDisplay);
-  const ribbonState = chunkR3SYTSQ2_js.useController(ribbon);
+  const ribbonState = chunkTGRXPUOO_js.useController(ribbon);
   const { layout, effectiveMode, peek } = ribbonState;
   const detachOverflow = React110.useRef(null);
   const formatPane = useFormatPane();
@@ -7290,7 +7290,7 @@ function DrawingOverlaySvg({
       onPointerDown,
       onPointerMove,
       onPointerUp,
-      children: isStrokeActive && liveStrokeView ? chunkR3SYTSQ2_js.renderStrokeView(liveStrokeView, true, void 0, "ink-live-preview") : isStrokeActive && liveStrokeD && /* @__PURE__ */ jsxRuntime.jsx(
+      children: isStrokeActive && liveStrokeView ? chunkTGRXPUOO_js.renderStrokeView(liveStrokeView, true, void 0, "ink-live-preview") : isStrokeActive && liveStrokeD && /* @__PURE__ */ jsxRuntime.jsx(
         "path",
         {
           d: liveStrokeD,
@@ -7840,7 +7840,7 @@ function PictureCropOverlay({
     };
   };
   const { ghost, frame, handles } = overlay;
-  const src = chunkR3SYTSQ2_js.useLinkedContentUrl(chunkR3SYTSQ2_js.imgSrc(element));
+  const src = chunkTGRXPUOO_js.useLinkedContentUrl(chunkTGRXPUOO_js.imgSrc(element));
   return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
@@ -8017,7 +8017,7 @@ function HorizontalRulerView({ ticks, widthPx, highlight }) {
     }
   );
 }
-var HorizontalRuler = /* @__PURE__ */ chunkR3SYTSQ2_js.withDisplayName(
+var HorizontalRuler = /* @__PURE__ */ chunkTGRXPUOO_js.withDisplayName(
   /* @__PURE__ */ React110__default.default.memo(HorizontalRulerView),
   "HorizontalRuler"
 );
@@ -8091,7 +8091,7 @@ function VerticalRulerView({ ticks, heightPx, highlight }) {
     }
   );
 }
-var VerticalRuler = /* @__PURE__ */ chunkR3SYTSQ2_js.withDisplayName(
+var VerticalRuler = /* @__PURE__ */ chunkTGRXPUOO_js.withDisplayName(
   /* @__PURE__ */ React110__default.default.memo(VerticalRulerView),
   "VerticalRuler"
 );
@@ -8285,7 +8285,7 @@ function SelectionHandleOverlay({
       onDoubleClick: (e) => onDoubleClick(element.id, e),
       onContextMenu: (e) => onContextMenu(element.id, e),
       children: /* @__PURE__ */ jsxRuntime.jsx(
-        chunkR3SYTSQ2_js.ResizeHandles,
+        chunkTGRXPUOO_js.ResizeHandles,
         {
           elementId: element.id,
           adjustmentHandles,
@@ -8937,10 +8937,10 @@ function SlideCanvas(props) {
       props.registerInlineEditReader
     ]
   );
-  const inherited = React110.useContext(chunkR3SYTSQ2_js.ElementRenderErrorReportingContext);
+  const inherited = React110.useContext(chunkTGRXPUOO_js.ElementRenderErrorReportingContext);
   const reporter = props.onElementRenderError ?? inherited?.onElementRenderError;
   const errorReporting = React110.useMemo(() => ({ onElementRenderError: reporter }), [reporter]);
-  return /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.ElementRenderErrorReportingContext.Provider, { value: errorReporting, children: /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.InlineCollaborationContext.Provider, { value, children: /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.LinkedContentScope, { allowed: props.linkedContent, children: /* @__PURE__ */ jsxRuntime.jsx(SlideCanvasContent, { ...props }) }) }) });
+  return /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.ElementRenderErrorReportingContext.Provider, { value: errorReporting, children: /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.InlineCollaborationContext.Provider, { value, children: /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.LinkedContentScope, { allowed: props.linkedContent, children: /* @__PURE__ */ jsxRuntime.jsx(SlideCanvasContent, { ...props }) }) }) });
 }
 function SlideCanvasContent({
   imagePaste,
@@ -9015,7 +9015,7 @@ function SlideCanvasContent({
   aiActive = false,
   outlineAuthoring
 }) {
-  const backgroundSlide = chunkR3SYTSQ2_js.useLinkedContentView(activeSlide);
+  const backgroundSlide = chunkTGRXPUOO_js.useLinkedContentView(activeSlide);
   const isEditableCanvas = (mode === "edit" || mode === "master") && canEdit;
   const crop = useShapeFormatContext()?.crop;
   const cropElement = isEditableCanvas ? crop?.element ?? null : null;
@@ -9216,7 +9216,7 @@ function SlideCanvasContent({
                 onPointerMove: handleStagePointerMove,
                 onPointerUp: handleStagePointerUp,
                 children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.SlideBackgroundImageLayer, { slide: activeSlide }),
+                  /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.SlideBackgroundImageLayer, { slide: activeSlide }),
                   presentationKeyframesCss && /* @__PURE__ */ jsxRuntime.jsx("style", { children: presentationKeyframesCss }),
                   /* @__PURE__ */ jsxRuntime.jsx(GridOverlay, { canvasSize, gridSpacingPx, visible: showGrid }),
                   /* @__PURE__ */ jsxRuntime.jsx(
@@ -9228,7 +9228,7 @@ function SlideCanvasContent({
                     }
                   ),
                   templateElements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-                    chunkR3SYTSQ2_js.ElementRenderer,
+                    chunkTGRXPUOO_js.ElementRenderer,
                     {
                       element,
                       activeSlide,
@@ -9274,7 +9274,7 @@ function SlideCanvasContent({
                     `tpl-${element.id}`
                   )),
                   activeSlide?.elements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-                    chunkR3SYTSQ2_js.ElementRenderer,
+                    chunkTGRXPUOO_js.ElementRenderer,
                     {
                       element,
                       activeSlide,
@@ -9342,7 +9342,7 @@ function SlideCanvasContent({
                   editingMember && /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
                     /* @__PURE__ */ jsxRuntime.jsx("style", { children: `${pptx.elementIdSelector(editingMember.parentId)} ${pptx.elementIdSelector(editingMember.member.id)}{visibility:hidden}` }),
                     /* @__PURE__ */ jsxRuntime.jsx(
-                      chunkR3SYTSQ2_js.ElementRenderer,
+                      chunkTGRXPUOO_js.ElementRenderer,
                       {
                         element: editingMember.member,
                         activeSlide,
@@ -9871,7 +9871,7 @@ function ContextMenu(props) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const customization = useViewerCustomizationContext();
   const shapeFormat = useShapeFormatContext();
-  const chartFormat = chunkR3SYTSQ2_js.useChartFormatContext();
+  const chartFormat = chunkTGRXPUOO_js.useChartFormatContext();
   const open = Boolean(contextMenuState) && mode === "edit";
   const handlers = {
     ...contextMenuHandlers(props, shapeFormat),
@@ -10012,7 +10012,7 @@ function FindReplacePanel({
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const searchInputRef = React110.useRef(null);
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => {
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => {
     searchInputRef.current?.focus();
   }, []);
   React110.useEffect(() => {
@@ -11207,7 +11207,7 @@ var MAX_ZOOM = pptx.SORTER_MAX_ZOOM;
 var ZOOM_STEP = pptx.SORTER_ZOOM_STEP;
 function useSlideSorterFocus(panelRef) {
   const closeRef = React110.useRef(null);
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => {
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => {
     const panel = panelRef.current;
     const close = closeRef.current;
     if (!panel || !close) {
@@ -11257,11 +11257,11 @@ function useSlideSorterState(params) {
       onClose: () => latest.current.onClose()
     })
   );
-  const state = chunkR3SYTSQ2_js.useController(controller);
+  const state = chunkTGRXPUOO_js.useController(controller);
   const canCopy = params.canCopy !== false;
   const view = React110.useMemo(() => pptx.slideSorterView(state, slides, { canCopy }), [state, slides, canCopy]);
   const backdropRef = React110.useRef(null);
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => {
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => {
     const handleKeyDown = (event) => {
       controller.handleKeydown(event);
     };
@@ -11600,7 +11600,7 @@ function OutlineViewOverlay({
     setActiveSlideIndex,
     bumpHistory
   });
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => pptx.listenForOutlineViewDismiss(document, onClose), [onClose]);
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => pptx.listenForOutlineViewDismiss(document, onClose), [onClose]);
   return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
@@ -11665,7 +11665,7 @@ function ReadingViewStage({
   scale,
   onElementRenderError
 }) {
-  const slide = chunkR3SYTSQ2_js.useLinkedContentView(modelSlide);
+  const slide = chunkTGRXPUOO_js.useLinkedContentView(modelSlide);
   if (scale <= 0) {
     return null;
   }
@@ -11704,7 +11704,7 @@ function ReadingViewStage({
             className: "absolute left-0 top-0 origin-top-left",
             style: { width, height, transform: `scale(${scale})`, ...pptx.deviceStrokeStageStyle(scale) },
             children: elements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-              chunkR3SYTSQ2_js.StaticElementRenderer,
+              chunkTGRXPUOO_js.StaticElementRenderer,
               {
                 element,
                 activeSlide: slide,
@@ -11742,7 +11742,7 @@ function useReadingView(input) {
     },
     [slideCount]
   );
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => {
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => {
     const buffer = pptx.createPresentationKeyBuffer();
     const handle = (event) => {
       const { command, swallow, preventDefault } = pptx.handleReadingViewKey(event, buffer);
@@ -12337,7 +12337,7 @@ function SlideNotesPanel({
   });
   const hasNotes = draft.trim().length > 0;
   const slideLabel = activeSlide ? t("pptx.notes.slideN", { n: activeSlide.slideNumber }) : t("pptx.notes.noSlide");
-  const { dragY, handlers: dragHandlers } = chunkR3SYTSQ2_js.useSheetDismissDrag(onToggle);
+  const { dragY, handlers: dragHandlers } = chunkTGRXPUOO_js.useSheetDismissDrag(onToggle);
   return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
     isExpanded && /* @__PURE__ */ jsxRuntime.jsx(
       "button",
@@ -13355,7 +13355,7 @@ function DocumentPropertiesDialog({
   const handleClose = React110.useCallback(() => {
     onClose();
   }, [onClose]);
-  const { panelStyle, handlers: dragHandlers } = chunkR3SYTSQ2_js.useModalDismissDrag(handleClose);
+  const { panelStyle, handlers: dragHandlers } = chunkTGRXPUOO_js.useModalDismissDrag(handleClose);
   if (!isOpen) {
     return null;
   }
@@ -13640,7 +13640,7 @@ function SignatureRow({
   signedAtCaption
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const Icon = chunkR3SYTSQ2_js.SIGNATURE_ICONS[row.icon];
+  const Icon = chunkTGRXPUOO_js.SIGNATURE_ICONS[row.icon];
   return /* @__PURE__ */ jsxRuntime.jsxs(
     "li",
     {
@@ -13652,7 +13652,7 @@ function SignatureRow({
           /* @__PURE__ */ jsxRuntime.jsxs(
             "span",
             {
-              className: `inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] font-semibold ${chunkR3SYTSQ2_js.SIGNATURE_BADGE_TONE[row.tone]}`,
+              className: `inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] font-semibold ${chunkTGRXPUOO_js.SIGNATURE_BADGE_TONE[row.tone]}`,
               children: [
                 /* @__PURE__ */ jsxRuntime.jsx(Icon, { className: "w-3 h-3", "aria-hidden": "true" }),
                 row.label
@@ -13680,11 +13680,11 @@ function DigitalSignaturesDialog({
   signatures
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const view = chunkR3SYTSQ2_js.useSignatureStatusView(signatures);
+  const view = chunkTGRXPUOO_js.useSignatureStatusView(signatures);
   if (!isOpen) {
     return null;
   }
-  const Icon = chunkR3SYTSQ2_js.SIGNATURE_ICONS[view.icon];
+  const Icon = chunkTGRXPUOO_js.SIGNATURE_ICONS[view.icon];
   return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
     /* @__PURE__ */ jsxRuntime.jsx(
       "button",
@@ -13709,7 +13709,7 @@ function DigitalSignaturesDialog({
             children: [
               /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex items-center justify-between px-5 py-4 border-b border-border/60", children: [
                 /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "flex items-center gap-2", children: [
-                  /* @__PURE__ */ jsxRuntime.jsx(Icon, { className: `w-5 h-5 ${chunkR3SYTSQ2_js.SIGNATURE_ICON_TONE[view.tone]}`, "aria-hidden": "true" }),
+                  /* @__PURE__ */ jsxRuntime.jsx(Icon, { className: `w-5 h-5 ${chunkTGRXPUOO_js.SIGNATURE_ICON_TONE[view.tone]}`, "aria-hidden": "true" }),
                   /* @__PURE__ */ jsxRuntime.jsx("h2", { className: "text-sm font-semibold text-foreground", children: view.heading })
                 ] }),
                 /* @__PURE__ */ jsxRuntime.jsx(
@@ -13727,12 +13727,12 @@ function DigitalSignaturesDialog({
                 /* @__PURE__ */ jsxRuntime.jsxs(
                   "div",
                   {
-                    className: `flex items-start gap-3 rounded-lg border px-4 py-3 ${chunkR3SYTSQ2_js.SIGNATURE_BANNER_TONE[view.tone]}`,
+                    className: `flex items-start gap-3 rounded-lg border px-4 py-3 ${chunkTGRXPUOO_js.SIGNATURE_BANNER_TONE[view.tone]}`,
                     children: [
                       /* @__PURE__ */ jsxRuntime.jsx(
                         Icon,
                         {
-                          className: `w-5 h-5 shrink-0 mt-0.5 ${chunkR3SYTSQ2_js.SIGNATURE_ICON_TONE[view.tone]}`,
+                          className: `w-5 h-5 shrink-0 mt-0.5 ${chunkTGRXPUOO_js.SIGNATURE_ICON_TONE[view.tone]}`,
                           "aria-hidden": "true"
                         }
                       ),
@@ -13778,17 +13778,17 @@ function SignatureStatusBadge({
   signatures,
   onClick
 }) {
-  const view = chunkR3SYTSQ2_js.useSignatureStatusView(signatures);
+  const view = chunkTGRXPUOO_js.useSignatureStatusView(signatures);
   if (!view.present) {
     return null;
   }
-  const Icon = chunkR3SYTSQ2_js.SIGNATURE_ICONS[view.icon];
+  const Icon = chunkTGRXPUOO_js.SIGNATURE_ICONS[view.icon];
   return /* @__PURE__ */ jsxRuntime.jsx("div", { className: "flex items-center px-3 py-1 z-10", children: /* @__PURE__ */ jsxRuntime.jsxs(
     "button",
     {
       type: "button",
       onClick,
-      className: `inline-flex items-center gap-1 px-2 py-0.5 text-[11px] font-medium rounded-md border transition-colors ${chunkR3SYTSQ2_js.SIGNATURE_BADGE_TONE[view.tone]}`,
+      className: `inline-flex items-center gap-1 px-2 py-0.5 text-[11px] font-medium rounded-md border transition-colors ${chunkTGRXPUOO_js.SIGNATURE_BADGE_TONE[view.tone]}`,
       "data-pptx-signature-state": view.state,
       title: view.description,
       "aria-label": view.description,
@@ -13806,7 +13806,7 @@ function SignatureStrippedDialog({
   onCancel
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const view = chunkR3SYTSQ2_js.useSignatureStatusView(signatures);
+  const view = chunkTGRXPUOO_js.useSignatureStatusView(signatures);
   if (!isOpen) {
     return null;
   }
@@ -14046,7 +14046,7 @@ function PresentationSubtitleBar({
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const language = pptx.subtitleRecognitionLanguage(
-    pptx.subtitleSettingsFromOptions(chunkR3SYTSQ2_js.useViewerOptionsContext()),
+    pptx.subtitleSettingsFromOptions(chunkTGRXPUOO_js.useViewerOptionsContext()),
     typeof navigator === "undefined" ? "en-US" : navigator.language
   );
   const [captionText, setCaptionText] = React110.useState("");
@@ -14179,7 +14179,7 @@ function ScaledSlidePreviewImpl({
   className,
   onElementRenderError
 }) {
-  const slide = chunkR3SYTSQ2_js.useLinkedContentView(modelSlide);
+  const slide = chunkTGRXPUOO_js.useLinkedContentView(modelSlide);
   const { backgroundImage } = slide;
   const containerRef = React110.useRef(null);
   const [containerWidth, setContainerWidth] = React110.useState(0);
@@ -14243,7 +14243,7 @@ function ScaledSlidePreviewImpl({
               ...pptx.deviceStrokeStageStyle(scale)
             },
             children: previewElements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-              chunkR3SYTSQ2_js.StaticElementRenderer,
+              chunkTGRXPUOO_js.StaticElementRenderer,
               {
                 element,
                 activeSlide: slide,
@@ -14666,7 +14666,7 @@ var UNMEASURED = { width: 0, height: 0 };
 function useElementClientSize() {
   const [node, setNode] = React110.useState(null);
   const [size, setSize] = React110.useState(UNMEASURED);
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => {
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => {
     if (!node) {
       setSize(UNMEASURED);
       return void 0;
@@ -15012,7 +15012,7 @@ function SelectionPane({
       })
     })
   );
-  const paneState = chunkR3SYTSQ2_js.useController(pane);
+  const paneState = chunkTGRXPUOO_js.useController(pane);
   const handleSelect = React110.useCallback(
     (elementId2) => {
       setSelectedElementId(elementId2);
@@ -16042,7 +16042,7 @@ function AnimationPanel({
   onUpdateSlide
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { viewportWidth } = chunkR3SYTSQ2_js.useIsMobile();
+  const { viewportWidth } = chunkTGRXPUOO_js.useIsMobile();
   const directionBtnPx = Math.max(28, pptx.getDensePanelTouchTargetPx(viewportWidth));
   const fieldStyle = { minHeight: pptx.getDensePanelTouchTargetPx(viewportWidth) };
   const handlers = useAnimationHandlers({
@@ -16460,7 +16460,7 @@ function InspectorFields({
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const views = pptx.resolveInspectorSections(sections, target);
-  const linkedContent = React110.useContext(chunkR3SYTSQ2_js.LinkedContentContext);
+  const linkedContent = React110.useContext(chunkTGRXPUOO_js.LinkedContentContext);
   const change = (sectionId, fieldId, raw) => {
     const patch = pptx.inspectorFieldPatch(sections, sectionId, fieldId, target, raw);
     if (patch !== void 0) {
@@ -18286,8 +18286,8 @@ function ChartUserShapeOptions({
 }
 function ChartDataPanel({ selectedElement, canEdit, onUpdateElement }) {
   const chartData = selectedElement.chartData;
-  const followDataPoint = chunkR3SYTSQ2_js.useViewerOptionsContext().advanced.chartPropertiesFollowDataPoint;
-  const { selection: partSelection } = chunkR3SYTSQ2_js.useChartPartSelection();
+  const followDataPoint = chunkTGRXPUOO_js.useViewerOptionsContext().advanced.chartPropertiesFollowDataPoint;
+  const { selection: partSelection } = chunkTGRXPUOO_js.useChartPartSelection();
   const canvasPart = partSelection?.elementId === selectedElement.id ? partSelection.part : null;
   const title = chartData?.title;
   const chartType = chartData?.chartType;
@@ -19223,7 +19223,7 @@ function FormatSections({
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const pane = useFormatPane();
-  const state = chunkR3SYTSQ2_js.useController(pane);
+  const state = chunkTGRXPUOO_js.useController(pane);
   const views = React110.useMemo(() => pptx.resolveFormatSections(elements), [elements]);
   const category = pptx.resolveFormatCategory(elements);
   const ref = React110.useRef(null);
@@ -19736,10 +19736,10 @@ function MediaPropertiesPanel({
   const [isPlaying, setIsPlaying] = React110.useState(false);
   const [currentTime, setCurrentTime] = React110.useState(0);
   const [duration, setDuration] = React110.useState(0);
-  const dataUrl = chunkR3SYTSQ2_js.useLinkedContentUrl(
+  const dataUrl = chunkTGRXPUOO_js.useLinkedContentUrl(
     element.mediaData ?? (element.mediaPath ? mediaDataUrls.get(element.mediaPath) : void 0)
   );
-  const posterFrame = chunkR3SYTSQ2_js.useLinkedContentUrl(element.posterFrameData);
+  const posterFrame = chunkTGRXPUOO_js.useLinkedContentUrl(element.posterFrameData);
   const bookmarks = element.bookmarks ?? [];
   const isVideo = element.mediaType === "video";
   React110.useEffect(() => {
@@ -21692,7 +21692,7 @@ function SmartArtPropertiesPanel({
     const reflowed = box ? pptx.rebuildDrawingShapesIfCleared(
       newData,
       newData.layout,
-      chunkR3SYTSQ2_js.resolveSmartArtDataPalette(newData),
+      chunkTGRXPUOO_js.resolveSmartArtDataPalette(newData),
       newData.style ?? "flat",
       "inspector",
       box
@@ -21769,7 +21769,7 @@ function TableDataGrid({
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const grid = pptx.buildTableDataGrid(tableElement);
-  const { viewportWidth } = chunkR3SYTSQ2_js.useIsMobile();
+  const { viewportWidth } = chunkTGRXPUOO_js.useIsMobile();
   const gridPlan = pptx.getDenseGridLayoutPlan(viewportWidth);
   const touchTargetPx = pptx.getDensePanelTouchTargetPx(viewportWidth);
   const stickyGutterClass = gridPlan.stickyFirstColumn ? "sticky left-0 z-10" : "";
@@ -23519,7 +23519,7 @@ function InspectorPaneHeader({
   onClose
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { viewportWidth } = chunkR3SYTSQ2_js.useIsMobile();
+  const { viewportWidth } = chunkTGRXPUOO_js.useIsMobile();
   const touchTargetPx = pptx.getDensePanelTouchTargetPx(viewportWidth);
   const touchBtnStyle = { minWidth: touchTargetPx, minHeight: touchTargetPx };
   return /* @__PURE__ */ jsxRuntime.jsxs(
@@ -24270,7 +24270,7 @@ function TransitionPreview({
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const durationMs = transition.durationMs ?? 500;
   const animations = React110.useMemo(
-    () => chunkR3SYTSQ2_js.getSlideTransitionAnimations(
+    () => chunkTGRXPUOO_js.getSlideTransitionAnimations(
       transition.type,
       durationMs,
       transition.direction,
@@ -24339,7 +24339,7 @@ function TransitionPreview({
         ]
       }
     ),
-    /* @__PURE__ */ jsxRuntime.jsx("style", { children: chunkR3SYTSQ2_js.SLIDE_TRANSITION_KEYFRAMES })
+    /* @__PURE__ */ jsxRuntime.jsx("style", { children: chunkTGRXPUOO_js.SLIDE_TRANSITION_KEYFRAMES })
   ] });
 }
 var DEFAULT_DURATION_MS = 320;
@@ -24747,7 +24747,7 @@ function SlideBackgroundPanel({
   onSetTemplateBackground,
   onGetTemplateBackgroundColor
 }) {
-  const backgroundPreview = chunkR3SYTSQ2_js.useLinkedContentUrl(activeSlide.backgroundImage);
+  const backgroundPreview = chunkTGRXPUOO_js.useLinkedContentUrl(activeSlide.backgroundImage);
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const bgImageInputRef = React110.useRef(null);
   return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
@@ -25009,7 +25009,7 @@ function InspectorPane(props) {
       });
     }
   }, [activeTab, isOpen, t]);
-  const { dragY, handlers: dragHandlers } = chunkR3SYTSQ2_js.useSheetDismissDrag(onClose);
+  const { dragY, handlers: dragHandlers } = chunkTGRXPUOO_js.useSheetDismissDrag(onClose);
   const {
     animationPanelHeight,
     effectiveThemeOptions,
@@ -25436,7 +25436,7 @@ function PresentationTouchControls({
   hideNavigation = false
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { isTouchDevice } = chunkR3SYTSQ2_js.useIsMobile();
+  const { isTouchDevice } = chunkTGRXPUOO_js.useIsMobile();
   if (!isTouchDevice) {
     return null;
   }
@@ -26083,11 +26083,11 @@ function PrintDialog({
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const regionRenderer = useRegionRenderer("dialog.print");
-  const { panelStyle, handlers: dragHandlers } = chunkR3SYTSQ2_js.useModalDismissDrag(onClose);
-  const { viewportWidth } = chunkR3SYTSQ2_js.useIsMobile();
+  const { panelStyle, handlers: dragHandlers } = chunkTGRXPUOO_js.useModalDismissDrag(onClose);
+  const { viewportWidth } = chunkTGRXPUOO_js.useIsMobile();
   const touchTargetPx = pptx.getDensePanelTouchTargetPx(viewportWidth);
   const closeBtnStyle = { minWidth: touchTargetPx, minHeight: touchTargetPx };
-  const printOptionDefaults = pptx.resolveDefaultPrintSettings(chunkR3SYTSQ2_js.useViewerOptionsContext());
+  const printOptionDefaults = pptx.resolveDefaultPrintSettings(chunkTGRXPUOO_js.useViewerOptionsContext());
   const [printWhat, setPrintWhat] = React110.useState(printOptionDefaults?.printWhat ?? "slides");
   const [orientation, setOrientation] = React110.useState("landscape");
   const [colorMode, setColorMode] = React110.useState(
@@ -26570,14 +26570,14 @@ function BroadcastDialog({
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const regionRenderer = useRegionRenderer("dialog.broadcast");
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
+  const collab = chunkTGRXPUOO_js.useCollaboration();
   const isBroadcasting = collab !== null && collab.status !== "disconnected" && collab.status !== "error" && collab.config.role === "owner";
   const [roomId, setRoomId] = React110.useState("");
   const [userName, setUserName] = React110.useState("");
   const [serverUrl, setServerUrl] = React110.useState("");
   const [copied, setCopied] = React110.useState(false);
   const dialogRef = React110.useRef(null);
-  const { panelStyle, handlers: dragHandlers } = chunkR3SYTSQ2_js.useModalDismissDrag(onClose);
+  const { panelStyle, handlers: dragHandlers } = chunkTGRXPUOO_js.useModalDismissDrag(onClose);
   useModalFocus(open, dialogRef, onClose);
   React110.useEffect(() => {
     if (open && !isBroadcasting) {
@@ -26884,7 +26884,7 @@ function ActiveSessionView({
   onCopyRoomId,
   onStopCollaboration
 }) {
-  const { t } = chunkK5KZYY7I_js.useTranslation(), viewerOptions = chunkR3SYTSQ2_js.useViewerOptionsContext(), statusColor = collab.status === "connected" ? "text-green-400" : collab.status === "connecting" ? "text-yellow-400" : "text-red-400", statusIcon = collab.status === "connected" || collab.status === "connecting" ? /* @__PURE__ */ jsxRuntime.jsx(lu.LuWifi, { className: "w-4 h-4" }) : /* @__PURE__ */ jsxRuntime.jsx(lu.LuWifiOff, { className: "w-4 h-4" }), sessionUsers = pptx.buildActiveSessionUsers({
+  const { t } = chunkK5KZYY7I_js.useTranslation(), viewerOptions = chunkTGRXPUOO_js.useViewerOptionsContext(), statusColor = collab.status === "connected" ? "text-green-400" : collab.status === "connecting" ? "text-yellow-400" : "text-red-400", statusIcon = collab.status === "connected" || collab.status === "connecting" ? /* @__PURE__ */ jsxRuntime.jsx(lu.LuWifi, { className: "w-4 h-4" }) : /* @__PURE__ */ jsxRuntime.jsx(lu.LuWifiOff, { className: "w-4 h-4" }), sessionUsers = pptx.buildActiveSessionUsers({
     localUserName: activeCollaboration?.userName ?? collab.config.userName,
     localUserInitials: viewerOptions.general.userInitials,
     localUserColor: collab.config.userColor,
@@ -26983,7 +26983,7 @@ function StartSessionForm({
   onRetry
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { viewportWidth } = chunkR3SYTSQ2_js.useIsMobile();
+  const { viewportWidth } = chunkTGRXPUOO_js.useIsMobile();
   const tabBtnStyle = { minHeight: pptx.getDensePanelTouchTargetPx(viewportWidth) };
   const inputReadOnlyClass = preconfigured ? " opacity-70 cursor-not-allowed" : "";
   return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "space-y-4", children: [
@@ -27117,7 +27117,7 @@ function ShareDialog({
   defaultUserName,
   defaultServerUrl
 }) {
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
+  const collab = chunkTGRXPUOO_js.useCollaboration();
   const isActive = collab !== null && collab.status !== "disconnected" && collab.status !== "error";
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const regionRenderer = useRegionRenderer("dialog.share");
@@ -27128,9 +27128,9 @@ function ShareDialog({
   const [invitation, setInvitation] = React110.useState("");
   const [copied, setCopied] = React110.useState(false);
   const dialogRef = React110.useRef(null);
-  const { panelStyle, handlers: dragHandlers } = chunkR3SYTSQ2_js.useModalDismissDrag(onClose);
+  const { panelStyle, handlers: dragHandlers } = chunkTGRXPUOO_js.useModalDismissDrag(onClose);
   useModalFocus(open, dialogRef, onClose);
-  const { viewportWidth, viewportHeight } = chunkR3SYTSQ2_js.useIsMobile();
+  const { viewportWidth, viewportHeight } = chunkTGRXPUOO_js.useIsMobile();
   const touchTargetPx = pptx.getDensePanelTouchTargetPx(viewportWidth);
   const touchBtnStyle = { minWidth: touchTargetPx, minHeight: touchTargetPx };
   const stickyFooterClass = pptx.shouldStickyActionRow(viewportWidth, viewportHeight) ? "sticky bottom-0 bg-popover" : "";
@@ -27432,14 +27432,14 @@ function HyperlinkEditDialog({
   onCancel
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { panelStyle, handlers: dragHandlers } = chunkR3SYTSQ2_js.useModalDismissDrag(onCancel);
+  const { panelStyle, handlers: dragHandlers } = chunkTGRXPUOO_js.useModalDismissDrag(onCancel);
   const inputRef = React110.useRef(null);
   const panelRef = React110.useRef(null);
   const titleId = React110.useId();
   useModalFocus(open, panelRef, onCancel, inputRef);
-  const detectedType = chunkR3SYTSQ2_js.detectHyperlinkTargetType(initialUrl, initialAction);
-  const emailParts = chunkR3SYTSQ2_js.parseHyperlinkEmailUrl(initialUrl || "");
-  const detectedSlide = chunkR3SYTSQ2_js.parseHyperlinkSlideNumber(initialUrl, initialAction);
+  const detectedType = chunkTGRXPUOO_js.detectHyperlinkTargetType(initialUrl, initialAction);
+  const emailParts = chunkTGRXPUOO_js.parseHyperlinkEmailUrl(initialUrl || "");
+  const detectedSlide = chunkTGRXPUOO_js.parseHyperlinkSlideNumber(initialUrl, initialAction);
   const detectedVerb = initialAction ? pptx.HYPERLINK_ACTION_VERB_MAP[initialAction.toLowerCase()] || "nextSlide" : "nextSlide";
   const [targetType, setTargetType] = React110.useState(detectedType);
   const [url, setUrl] = React110.useState(
@@ -27721,7 +27721,7 @@ function ViewerBottomPanels({
   notesStyle,
   onNotesHeightChange
 }) {
-  const { isHidden } = chunkR3SYTSQ2_js.useToolbarVisibility(hiddenActions);
+  const { isHidden } = chunkTGRXPUOO_js.useToolbarVisibility(hiddenActions);
   const customization = useViewerCustomizationContext();
   const showNotes = pptx.isPanelVisible(customization, "notes");
   const notesRenderer = useRegionRenderer("notes");
@@ -28074,7 +28074,7 @@ function ViewerToolbarSection(props) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
   const customization = useViewerCustomizationContext();
   const ribbon = useRibbonDisplayFallback(ribbonDisplay);
-  const ribbonLayout = chunkR3SYTSQ2_js.useController(ribbon).layout;
+  const ribbonLayout = chunkTGRXPUOO_js.useController(ribbon).layout;
   const handleAddAnimation = React110.useCallback(
     (preset, group) => {
       if (!selectedElement || !activeSlide) {
@@ -28116,7 +28116,7 @@ function ViewerToolbarSection(props) {
     propertyHandlers.handleUpdateSlide({ animations: filtered });
   }, [selectedElement, activeSlide, propertyHandlers]);
   const scopedLayoutOptions = React110__default.default.useMemo(
-    () => chunkR3SYTSQ2_js.scopeLayoutOptionsToActiveSlide(s.layoutOptions, activeSlide),
+    () => chunkTGRXPUOO_js.scopeLayoutOptionsToActiveSlide(s.layoutOptions, activeSlide),
     [s.layoutOptions, activeSlide]
   );
   const handleResetSlide = React110.useCallback(() => {
@@ -28567,7 +28567,7 @@ function ViewerToolbarSection(props) {
         isMobileInsertOpen: s.isMobileInsertOpen,
         onCloseMobileInsert: () => s.setIsMobileInsertOpen(false),
         slideCommentCount: activeSlide?.comments?.length ?? 0,
-        reviewComments: chunkR3SYTSQ2_js.createReviewCommentsHost({
+        reviewComments: chunkTGRXPUOO_js.createReviewCommentsHost({
           state: s,
           activeSlideIndex,
           updateSlides: ops.updateSlides,
@@ -28689,7 +28689,7 @@ function CustomShowsDialog({
     // eslint-disable-next-line react-hooks/exhaustive-deps
     []
   );
-  chunkR3SYTSQ2_js.useController(controller);
+  chunkTGRXPUOO_js.useController(controller);
   const view = controller.view(slides);
   const [active, setActive] = React110.useState(activeCustomShowId ?? "");
   const pickerValue = view.shows.some(({ id }) => id === active) ? active : "";
@@ -28969,7 +28969,7 @@ function EquationEditorDialog({
   existingOmml
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { panelStyle, handlers: dragHandlers } = chunkR3SYTSQ2_js.useModalDismissDrag(onClose);
+  const { panelStyle, handlers: dragHandlers } = chunkTGRXPUOO_js.useModalDismissDrag(onClose);
   const initialLatex = React110.useMemo(() => {
     if (!existingOmml) {
       return "";
@@ -29581,10 +29581,10 @@ function useStageAnimationTriggers(root, slide, triggers, onStageClick) {
   };
 }
 function PresentationStage(props) {
-  const inherited = React110.useContext(chunkR3SYTSQ2_js.ElementRenderErrorReportingContext);
+  const inherited = React110.useContext(chunkTGRXPUOO_js.ElementRenderErrorReportingContext);
   const reporter = props.onElementRenderError ?? inherited?.onElementRenderError;
   const errorReporting = React110.useMemo(() => ({ onElementRenderError: reporter }), [reporter]);
-  return /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.ElementRenderErrorReportingContext.Provider, { value: errorReporting, children: /* @__PURE__ */ jsxRuntime.jsx(PresentationStageContent, { ...props }) });
+  return /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.ElementRenderErrorReportingContext.Provider, { value: errorReporting, children: /* @__PURE__ */ jsxRuntime.jsx(PresentationStageContent, { ...props }) });
 }
 function PresentationStageContent({
   activeSlide,
@@ -29605,7 +29605,7 @@ function PresentationStageContent({
   children,
   screenOverlay
 }) {
-  const backgroundSlide = chunkR3SYTSQ2_js.useLinkedContentView(activeSlide);
+  const backgroundSlide = chunkTGRXPUOO_js.useLinkedContentView(activeSlide);
   const containerRef = React110.useRef(null);
   const triggerHandlers = useStageAnimationTriggers(
     containerRef,
@@ -29697,11 +29697,11 @@ function PresentationStageContent({
                       })
                     },
                     children: [
-                      /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.SlideBackgroundImageLayer, { slide: activeSlide }),
+                      /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.SlideBackgroundImageLayer, { slide: activeSlide }),
                       /* @__PURE__ */ jsxRuntime.jsx("style", { children: pptx.PRESENTATION_HIT_TEST_CSS }),
                       presentationKeyframesCss && /* @__PURE__ */ jsxRuntime.jsx("style", { children: presentationKeyframesCss }),
                       templateElements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-                        chunkR3SYTSQ2_js.ElementRenderer,
+                        chunkTGRXPUOO_js.ElementRenderer,
                         {
                           element,
                           activeSlide,
@@ -29740,7 +29740,7 @@ function PresentationStageContent({
                         `tpl-${element.id}`
                       )),
                       activeSlide?.elements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
-                        chunkR3SYTSQ2_js.ElementRenderer,
+                        chunkTGRXPUOO_js.ElementRenderer,
                         {
                           element,
                           activeSlide,
@@ -29855,7 +29855,7 @@ function PresentationTransitionMount({
     templateElementsBySlideId
   );
   return /* @__PURE__ */ jsxRuntime.jsx(
-    chunkR3SYTSQ2_js.PresentationTransitionOverlay,
+    chunkTGRXPUOO_js.PresentationTransitionOverlay,
     {
       outgoingSlide,
       templateElements: templates.outgoing,
@@ -29901,8 +29901,8 @@ function ViewerCanvasArea(props) {
     aiCanvasActive = false
   } = props;
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { isHidden } = chunkR3SYTSQ2_js.useToolbarVisibility(hiddenActions);
-  const viewerOptions = chunkR3SYTSQ2_js.useViewerOptionsContext();
+  const { isHidden } = chunkTGRXPUOO_js.useToolbarVisibility(hiddenActions);
+  const viewerOptions = chunkTGRXPUOO_js.useViewerOptionsContext();
   const outlineAuthoring = useOutlineAuthoring({
     state: s,
     updateElement: canvasHandlers.handleUpdateSmartArtElement,
@@ -30037,7 +30037,7 @@ function ViewerCanvasArea(props) {
       s.setActiveSlideIndex((i) => Math.max(0, i - 1));
     }
   }, [mode, presentation, s]);
-  const swipe = chunkR3SYTSQ2_js.useSwipeNavigation({
+  const swipe = chunkTGRXPUOO_js.useSwipeNavigation({
     enabled: swipeEnabled,
     onNext: handleSwipeNext,
     onPrev: handleSwipePrev
@@ -30226,14 +30226,14 @@ function ViewerCanvasArea(props) {
               outlineAuthoring,
               collaborationOverlay: /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
                 /* @__PURE__ */ jsxRuntime.jsx(
-                  chunkR3SYTSQ2_js.RemoteSelectionOverlay,
+                  chunkTGRXPUOO_js.RemoteSelectionOverlay,
                   {
                     elements: effectiveSlide?.elements ?? [],
                     activeSlideIndex
                   }
                 ),
                 /* @__PURE__ */ jsxRuntime.jsx(
-                  chunkR3SYTSQ2_js.CollaborationCursorOverlay,
+                  chunkTGRXPUOO_js.CollaborationCursorOverlay,
                   {
                     activeSlideIndex,
                     canvasWidth: canvasSize.width,
@@ -30490,7 +30490,7 @@ function AiChangeOverlay({ batch, activeSlideIndex }) {
 }
 function ChartFormatPanel() {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const commands = chunkR3SYTSQ2_js.useChartFormatContext();
+  const commands = chunkTGRXPUOO_js.useChartFormatContext();
   const ref = React110.useRef(null);
   const chart = commands?.chart;
   const chartData = chart?.type === "chart" ? chart.chartData : void 0;
@@ -30563,7 +30563,7 @@ function MobileDismissSheet({
   children
 }) {
   const { t } = chunkK5KZYY7I_js.useTranslation();
-  const { dragY, handlers } = chunkR3SYTSQ2_js.useSheetDismissDrag(onClose);
+  const { dragY, handlers } = chunkTGRXPUOO_js.useSheetDismissDrag(onClose);
   return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
     /* @__PURE__ */ jsxRuntime.jsx(
       "button",
@@ -31355,7 +31355,7 @@ function ViewerMainContent(props) {
   );
   const layoutGalleryAnchorRef = React110.useRef(null);
   const layoutGalleryPreviews = useLayoutPreviews(loadLayoutPreviews, layoutGalleryAnchor !== null);
-  return /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.ChartPartSelectionProvider, { children: /* @__PURE__ */ jsxRuntime.jsxs("div", { "data-pptx-chrome": "body", className: "relative z-10 flex flex-1 min-h-0", children: [
+  return /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.ChartPartSelectionProvider, { children: /* @__PURE__ */ jsxRuntime.jsxs("div", { "data-pptx-chrome": "body", className: "relative z-10 flex flex-1 min-h-0", children: [
     showSlidesPane && /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
       slidesPaneRenderer ? (
         // The rail's slot (width, collapse, resize handle) stays the viewer's.
@@ -31862,7 +31862,7 @@ function MobileChromeOverlay(props) {
     slideSectionGroups,
     canEdit,
     commentCount
-  } = props, { keyboardInset, isKeyboardOpen } = chunkR3SYTSQ2_js.useKeyboardInsets(), activeSheet = s.isMobileInsertOpen ? "insert" : s.isSlidesPaneOpen ? "slides" : s.isInspectorPaneOpen ? s.sidebarPanelMode === "comments" ? "comments" : "inspector" : !s.isSlideNotesCollapsed ? "notes" : null, closeAllSheets = () => {
+  } = props, { keyboardInset, isKeyboardOpen } = chunkTGRXPUOO_js.useKeyboardInsets(), activeSheet = s.isMobileInsertOpen ? "insert" : s.isSlidesPaneOpen ? "slides" : s.isInspectorPaneOpen ? s.sidebarPanelMode === "comments" ? "comments" : "inspector" : !s.isSlideNotesCollapsed ? "notes" : null, closeAllSheets = () => {
     s.setIsSlidesPaneOpen(false);
     s.setIsMobileInsertOpen(false);
     s.setIsInspectorPaneOpen(false);
@@ -32339,7 +32339,7 @@ async function exportAiChatLogs(options) {
     chats,
     { format: options?.format, detailed: options?.detailed, now: options?.now },
     (filename, content, mime) => {
-      chunkR3SYTSQ2_js.downloadBlob(new Blob([content], { type: mime }), filename);
+      chunkTGRXPUOO_js.downloadBlob(new Blob([content], { type: mime }), filename);
     }
   );
 }
@@ -32692,7 +32692,7 @@ function ViewerOptionsProvider({
   store,
   children
 }) {
-  return /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.ViewerOptionsStoreContext.Provider, { value: store, children: /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.ViewerOptionsContext.Provider, { value: options, children }) });
+  return /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.ViewerOptionsStoreContext.Provider, { value: store, children: /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.ViewerOptionsContext.Provider, { value: options, children }) });
 }
 
 // src/viewer/hooks/ai/pending-deck-writes.ts
@@ -32846,7 +32846,7 @@ function useAiPanelController(input) {
       getSelectedElement: () => inputRef.current.selectedElement
     })
   );
-  const state = chunkR3SYTSQ2_js.useController(controller);
+  const state = chunkTGRXPUOO_js.useController(controller);
   React110.useEffect(() => () => controller.dispose(), [controller]);
   const liveFocusTargets = React110.useMemo(
     () => host.computeFocusTargets({ activeSlideIndex, selectedElementIds, selectedElementId }),
@@ -33400,7 +33400,7 @@ function usePictureCropMode(input) {
     }
   }, [activeSlideIndex, commit, cropSessionRef, editable, selectionKey]);
   const active = cropSession !== null;
-  chunkR3SYTSQ2_js.useIsomorphicLayoutEffect(() => {
+  chunkTGRXPUOO_js.useIsomorphicLayoutEffect(() => {
     if (!active) {
       return;
     }
@@ -33630,7 +33630,7 @@ var PowerPointViewerComponent = /* @__PURE__ */ React110.forwardRef(
         defaultLocale: props.defaultLocale,
         availableLocales: props.availableLocales,
         onLocaleChange: props.onLocaleChange,
-        children: /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.ElementRenderErrorScope, { onElementRenderError: props.onElementRenderError, children: /* @__PURE__ */ jsxRuntime.jsx(PowerPointViewerBody, { ...props, ref }) })
+        children: /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.ElementRenderErrorScope, { onElementRenderError: props.onElementRenderError, children: /* @__PURE__ */ jsxRuntime.jsx(PowerPointViewerBody, { ...props, ref }) })
       }
     );
   }
@@ -33700,7 +33700,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       presenterSession
     } = props;
     const cloudDocument = React110.useMemo(() => pptx.createCloudDocumentController(), []);
-    const cloudFile = chunkR3SYTSQ2_js.useController(cloudDocument).file;
+    const cloudFile = chunkTGRXPUOO_js.useController(cloudDocument).file;
     const {
       storage: viewerStorage,
       fileName,
@@ -33714,7 +33714,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       filePath: hostFilePath
     });
     const saveProgress = React110.useMemo(() => pptx.createSaveProgressController(), []);
-    const saveProgressState = chunkR3SYTSQ2_js.useController(saveProgress);
+    const saveProgressState = chunkTGRXPUOO_js.useController(saveProgress);
     const storage = React110.useMemo(
       () => viewerStorage ? saveProgress.wrap(viewerStorage) : viewerStorage,
       [viewerStorage, saveProgress]
@@ -33824,7 +33824,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       },
       [hostStorage, cloudDocument]
     );
-    const { optionsStore, options: viewerOptions } = chunkR3SYTSQ2_js.useViewerOptions();
+    const { optionsStore, options: viewerOptions } = chunkTGRXPUOO_js.useViewerOptions();
     const custom = useViewerCustomization(
       customization,
       legacyHiddenActions,
@@ -33844,8 +33844,8 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
     const handleEnableEditing = React110.useCallback(() => {
       setProtectedViewOverridden(true);
     }, []);
-    const readOnlyRec = chunkR3SYTSQ2_js.useReadOnlyRecommendationState(content);
-    const compatToastsState = chunkR3SYTSQ2_js.useCompatibilityToastsState();
+    const readOnlyRec = chunkTGRXPUOO_js.useReadOnlyRecommendationState(content);
+    const compatToastsState = chunkTGRXPUOO_js.useCompatibilityToastsState();
     const [notesBarHeight, setNotesBarHeight] = React110.useState(0);
     const runProgramNoticesState = useRunProgramNoticesState();
     const [collaborationReadOnly, setCollaborationReadOnly] = React110.useState(Boolean(collaboration));
@@ -33868,8 +33868,8 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       filePath
     });
     const [isShareDialogOpen, setIsShareDialogOpen] = React110.useState(false);
-    const { reducedMotion, toggleReducedMotion } = chunkR3SYTSQ2_js.useReducedMotion();
-    const state = chunkR3SYTSQ2_js.useViewerState({
+    const { reducedMotion, toggleReducedMotion } = chunkTGRXPUOO_js.useReducedMotion();
+    const state = chunkTGRXPUOO_js.useViewerState({
       content,
       canEdit,
       inspectorInitiallyOpen: props.inspectorInitiallyOpen
@@ -33889,14 +33889,14 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       activeSlide,
       selectedElement
     } = state;
-    const externalContent = chunkR3SYTSQ2_js.useExternalContentConsent(
+    const externalContent = chunkTGRXPUOO_js.useExternalContentConsent(
       content,
       allowExternalContent,
       viewerOptions,
       [slides, templateElementsBySlideId, state.tableStyleMap]
     );
-    chunkR3SYTSQ2_js.useRemoteValueToast(slides, compatToastsState.setToasts);
-    const noticeStack = chunkR3SYTSQ2_js.useSignatureNotice(state.signatures, compatToastsState);
+    chunkTGRXPUOO_js.useRemoteValueToast(slides, compatToastsState.setToasts);
+    const noticeStack = chunkTGRXPUOO_js.useSignatureNotice(state.signatures, compatToastsState);
     const ribbonDisplayController = useRibbonDisplayController({
       ribbonDisplay,
       onRibbonDisplayChange,
@@ -34013,16 +34013,16 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       }
     }, [settings, optionsStore]);
     const handleClearOptionsCache = useAutosaveCacheMaintenance(viewerOptions, storage, filePath);
-    const mobile = chunkR3SYTSQ2_js.useIsMobile();
+    const mobile = chunkTGRXPUOO_js.useIsMobile();
     const { isMobile, isTouchDevice, isVirtualKeyboardOpen } = mobile;
-    const resizablePanels = chunkR3SYTSQ2_js.useResizablePanels();
+    const resizablePanels = chunkTGRXPUOO_js.useResizablePanels();
     const {
       gridSpacingPx,
       visibleSlideIndexes,
       slideSectionGroups,
       masterPseudoSlide,
       authoredRange
-    } = chunkR3SYTSQ2_js.useDerivedSlideState({
+    } = chunkTGRXPUOO_js.useDerivedSlideState({
       slides,
       sections: state.sections,
       customShows: state.customShows,
@@ -34047,7 +34047,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
         state.cropSessionRef
       ]
     );
-    const zoom = chunkR3SYTSQ2_js.useZoomViewport({
+    const zoom = chunkTGRXPUOO_js.useZoomViewport({
       canvasSize,
       selectedElements: state.selectedElements,
       fitPadding: props.fitPadding,
@@ -34066,7 +34066,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       onChangeCallback.current?.();
     }, [setIsDirty]);
     const restoreHistoryThemeRef = React110.useRef(void 0);
-    const history = chunkR3SYTSQ2_js.useEditorHistory({
+    const history = chunkTGRXPUOO_js.useEditorHistory({
       slides,
       slidesRef: state.slidesRef,
       canvasSize,
@@ -34141,7 +34141,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
         )
       );
     }, [containerRef, selectDrawElement, selectDrawElements]);
-    const { presentation, annotations, actionSoundHandlerRef, setExitModeHandler } = chunkR3SYTSQ2_js.usePresentationSetup({
+    const { presentation, annotations, actionSoundHandlerRef, setExitModeHandler } = chunkTGRXPUOO_js.usePresentationSetup({
       mode,
       slides,
       templateElementsBySlideId: state.templateElementsBySlideId,
@@ -34238,7 +34238,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       loading,
       error
     ]);
-    chunkR3SYTSQ2_js.useTouchGestures({
+    chunkTGRXPUOO_js.useTouchGestures({
       targetRef: zoom.canvasViewportRef,
       currentScale: zoom.scale,
       callbacks: {
@@ -34251,7 +34251,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       const root = containerRef.current;
       return root ? pptx.installTouchPress(root) : void 0;
     }, [containerRef, loading, error]);
-    const dialogs = chunkR3SYTSQ2_js.useViewerDialogs({
+    const dialogs = chunkTGRXPUOO_js.useViewerDialogs({
       mode,
       slides,
       activeSlide,
@@ -34279,7 +34279,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       history,
       embeddedFontFamilies: state.embeddedFonts.map((font) => font.name)
     });
-    chunkR3SYTSQ2_js.useClearSelectionOnSlideChange(state, activeSlideIndex);
+    chunkTGRXPUOO_js.useClearSelectionOnSlideChange(state, activeSlideIndex);
     const zoomBeforePresentRef = React110.useRef(null);
     React110.useEffect(() => {
       if (mode !== "present") {
@@ -34297,7 +34297,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       zoom.handleZoomToFit();
       zoom.canvasViewportRef.current?.scrollTo({ left: 0, top: 0 });
     }, [mode]);
-    const editorOps = chunkR3SYTSQ2_js.useEditorOperations({
+    const editorOps = chunkTGRXPUOO_js.useEditorOperations({
       state,
       history,
       zoom,
@@ -34343,7 +34343,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       hostFontFamilies,
       viewerApi,
       loadVersion
-    } = chunkR3SYTSQ2_js.useViewerIntegration({
+    } = chunkTGRXPUOO_js.useViewerIntegration({
       transformCommittedText: (text, previous) => pptx.applyAutoCorrectToEdit(text, previous, viewerOptions.proofing),
       state,
       zoom,
@@ -34526,7 +34526,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       updateElementById: editorOps.ops.updateElementById
     });
     const ribbonScope = useRibbonScopeToken();
-    const viewPreferencesSync = chunkR3SYTSQ2_js.useViewPreferencesSync({
+    const viewPreferencesSync = chunkTGRXPUOO_js.useViewPreferencesSync({
       loadVersion,
       viewProperties: state.viewProperties,
       setViewProperties: state.setViewProperties,
@@ -34577,7 +34577,7 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       },
       [state]
     );
-    const layoutSwitching = chunkR3SYTSQ2_js.useLayoutSwitching({
+    const layoutSwitching = chunkTGRXPUOO_js.useLayoutSwitching({
       handler: handlerRef.current,
       slides,
       activeSlideIndex,
@@ -35123,8 +35123,8 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
       // Nothing previously provided it, so every one of those consumers was
       // silently reading `DEFAULT_VIEWER_OPTIONS` forever, no matter what
       // the user changed in the Options dialog.
-      /* @__PURE__ */ jsxRuntime.jsx(ViewerOptionsProvider, { options: viewerOptions, store: optionsStore, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerCustomizationContext.Provider, { value: customizationResolved, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerStorageContext.Provider, { value: hostStorage, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerCloudFilesContext.Provider, { value: cloudFiles, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerRegionBaseContext.Provider, { value: regionBase, children: /* @__PURE__ */ jsxRuntime.jsx(RibbonAddInsContext.Provider, { value: ribbonAddIns ?? NO_RIBBON_ADD_INS, children: /* @__PURE__ */ jsxRuntime.jsx(AccountAuthContext.Provider, { value: accountAuth, children: /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.Rendering3DFlagsContext.Provider, { value: effective3D, children: /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.LinkedContentContext.Provider, { value: externalContent.allowed, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerThemeProvider, { theme: effectiveTheme, children: /* @__PURE__ */ jsxRuntime.jsxs(
-        chunkR3SYTSQ2_js.CollaborationProvider,
+      /* @__PURE__ */ jsxRuntime.jsx(ViewerOptionsProvider, { options: viewerOptions, store: optionsStore, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerCustomizationContext.Provider, { value: customizationResolved, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerStorageContext.Provider, { value: hostStorage, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerCloudFilesContext.Provider, { value: cloudFiles, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerRegionBaseContext.Provider, { value: regionBase, children: /* @__PURE__ */ jsxRuntime.jsx(RibbonAddInsContext.Provider, { value: ribbonAddIns ?? NO_RIBBON_ADD_INS, children: /* @__PURE__ */ jsxRuntime.jsx(AccountAuthContext.Provider, { value: accountAuth, children: /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.Rendering3DFlagsContext.Provider, { value: effective3D, children: /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.LinkedContentContext.Provider, { value: externalContent.allowed, children: /* @__PURE__ */ jsxRuntime.jsx(ViewerThemeProvider, { theme: effectiveTheme, children: /* @__PURE__ */ jsxRuntime.jsxs(
+        chunkTGRXPUOO_js.CollaborationProvider,
         {
           config: collaboration,
           canvasWidth: canvasSize.width,
@@ -35186,19 +35186,19 @@ var PowerPointViewerBody = /* @__PURE__ */ React110.forwardRef(
                 showBar: rootOptions.showToolbar
               }
             ),
-            /* @__PURE__ */ jsxRuntime.jsx(ShapeFormatContext.Provider, { value: shapeFormat, children: /* @__PURE__ */ jsxRuntime.jsx(RibbonGalleryCommandsContext.Provider, { value: ribbonGalleries, children: /* @__PURE__ */ jsxRuntime.jsx(chunkR3SYTSQ2_js.ChartFormatContext.Provider, { value: chartFormat, children: viewerContent }) }) })
+            /* @__PURE__ */ jsxRuntime.jsx(ShapeFormatContext.Provider, { value: shapeFormat, children: /* @__PURE__ */ jsxRuntime.jsx(RibbonGalleryCommandsContext.Provider, { value: ribbonGalleries, children: /* @__PURE__ */ jsxRuntime.jsx(chunkTGRXPUOO_js.ChartFormatContext.Provider, { value: chartFormat, children: viewerContent }) }) })
           ]
         }
       ) }) }) }) }) }) }) }) }) }) })
     );
   }
 );
-var PowerPointViewer2 = /* @__PURE__ */ chunkR3SYTSQ2_js.withDisplayName(
+var PowerPointViewer2 = /* @__PURE__ */ chunkTGRXPUOO_js.withDisplayName(
   PowerPointViewerComponent,
   "PowerPointViewer"
 );
 function CollaborationStatusStrip() {
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
+  const collab = chunkTGRXPUOO_js.useCollaboration();
   if (!collab) {
     return null;
   }
@@ -35217,10 +35217,10 @@ function CollaborationStateReporter({
   onStatus,
   setToasts
 }) {
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
+  const collab = chunkTGRXPUOO_js.useCollaboration();
   useCollaborationStateReport(collab, onChange);
-  chunkR3SYTSQ2_js.useCollaborationRefusalToast(collab?.refusal, setToasts);
-  chunkR3SYTSQ2_js.useReportOnChange(collab?.status ?? "disconnected", onStatus, "disconnected");
+  chunkTGRXPUOO_js.useCollaborationRefusalToast(collab?.refusal, setToasts);
+  chunkTGRXPUOO_js.useReportOnChange(collab?.status ?? "disconnected", onStatus, "disconnected");
   return null;
 }
 function CollaborationDocumentSync({
@@ -35237,8 +35237,8 @@ function CollaborationDocumentSync({
   history,
   mediaDataUrls
 }) {
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
-  chunkR3SYTSQ2_js.useCollaborationDocumentSync({
+  const collab = chunkTGRXPUOO_js.useCollaboration();
+  chunkTGRXPUOO_js.useCollaborationDocumentSync({
     collaboration: collab,
     history,
     slides,
@@ -35261,15 +35261,15 @@ function CollaborationFollowLayer({
   slideCount,
   showBar
 }) {
-  const collab = chunkR3SYTSQ2_js.useCollaboration();
+  const collab = chunkTGRXPUOO_js.useCollaboration();
   useActiveSlidePresence(collab, activeSlideIndex);
-  const { followedClientId, followUser } = chunkR3SYTSQ2_js.useFollowMode({
+  const { followedClientId, followUser } = chunkTGRXPUOO_js.useFollowMode({
     collab,
     activeSlideIndex,
     setActiveSlideIndex,
     slideCount
   });
-  chunkR3SYTSQ2_js.useBroadcastFollower({
+  chunkTGRXPUOO_js.useBroadcastFollower({
     collab,
     activeSlideIndex,
     setActiveSlideIndex,

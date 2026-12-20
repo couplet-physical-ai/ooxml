@@ -1,29 +1,34 @@
-import { cloneTemplateElementsBySlideId, cloneSlide, cloneHistorySnapshot, DEFAULT_CANVAS_HEIGHT, DEFAULT_CANVAS_WIDTH, useTranslation, partitionTemplateElements, isTemplateElementId, DEFAULT_TABLE_ROWS, DEFAULT_TABLE_COLUMNS, comparePresentation, UNGROUPED_SECTION_ID, DEFAULT_SECTION_GROUP_ID, stopAllPersistentAudio, buildSaveSlides, MAX_ZOOM_SCALE, MIN_ZOOM_SCALE, getImageEffectsOpacity, getImageEffectsFilter, getImageRenderStyle, cn, isEditableTextElement, getShapeVisualStyle, getTextStyleForElement, DEFAULT_TEXT_COLOR, renderVectorShape, isConnectorOrLineElement, build3DExtrusionData, getImageSurfaceStyle, getTextLayoutStyle, renderTableElement, renderMediaElement, shouldRenderFallbackLabel, getElementLabel, normalizeHexColor, makeCloneId, DEFAULT_TEXT_FONT_SIZE, MIN_ELEMENT_SIZE, GRID_SIZE, copyFormatFromElement, hasCopyableFormat, isImageTiled, getDuotoneColors, DEFAULT_STROKE_COLOR, DEFAULT_FILL_COLOR, buildCssGradientFromShapeStyle, getCropShapeClipPath, getElementTransform, hasDagDuotoneEffect, renderDagDuotoneSvgFilter, rendersCustomVectorPath, rendersWedgeCalloutVector, getImageSurfaceMaskStyle, renderTextSegments, getTextWarpStyle, getTextCompensationTransform, getTextCompensationOrigin, buildReactChartViewModel, renderChartElement, buildInkGroupStrokes, getInkReplayStyles, INK_REPLAY_KEYFRAMES, buildContentPartStrokes, getContentPartReplayStyles, buildTextBody3DSceneStyle, rerouteConnectorsForMovedElements, applyReroutedConnectors, updateCellTextInRawXml, splitCell, updateMergeAttrsInRawXml, mergeCells, buildNotesPdf, buildPdfFromTiledImageData, applyFormatToElement, isPpactionUrl, parsePpactionUrl, getImageTilingStyle, buildCacheKey, DEFAULT_COLOR_CHANGE_TOLERANCE, getCachedResult, applyColorChange, setCachedResult, colorWithOpacity, normalizeStrokeDashType, getSvgStrokeDasharray, getCompoundLineOffsets, getCompoundLineWidths, getConnectorPathGeometry, buildLineShadowCss, buildLineGlowFilter, renderConnectorMarker, getAriaRoleDescription as getAriaRoleDescription$1, getAriaLabel as getAriaLabel$1, getAriaRole, DEFAULT_FONT_FAMILY, ACTION_BUTTON_PRESETS, isUrlSafe, canvasToJpegData, substituteFieldText } from './chunk-AGLAMOAU.mjs';
-import { reportElementRenderError, elementRenderErrorContext, defineThreeViewElement, MIN_TOUCH_TARGET_PX, createVirtualWindow, DEFAULT_VIRTUAL_OVERSCAN, createDeferredRows, createCollaborationSessionController, registerCollaborationTeardown, createPresenceProjector, BROADCAST_THROTTLE_MS, sanitizeColor, createEditorHistoryController, historyTheme, crossedHistoryTheme, createViewerZoomStore, selectionScrollTarget, clampZoomScale, selectionZoomBounds, zoomToSelectionScale, resetViewportScroll, createActiveAnimationGroup, stopDeckSound, playDeckSound, BUILT_IN_SOUNDS, cancelBuildReveal, clearPlaybackTimers, PresentationAnimationController, resolveMediaTimeNodeElementIds, resolveMediaBookmarkTimesMs, advanceMainSequence, playGroup, parseAudienceNonce as parseAudienceNonce$1, PRESENTATION_HASH, createPresenterSessionController, presenterSessionHostDeps, endAudienceDisplay, createWheelStepBuffer, createPresentationKeyBuffer, acceptsPresentationInput, mapPresentationKey, lastShowSlideIndex, firstShowSlideIndex, mapPresentationWheel, createPresentationRehearsalController, resolveAutoAdvanceDelayMs, resolveShowBackward, resolveShowForward, beginZoomExcursion, buildZoomTransitionOverride, createPresenterShowGuard, attachPresentationVisibilityPause, presentationEntrySlideIndex, buildMorphTransitionPlan, morphOptionToMode, buildMorphAnimationRules, createPresentationInkController, presentationInkBySlide, presentationInkOnSlide, createFindReplaceController, createCommentsPanelController, visibleTemplateElements, createCollaborationLivePatcher, reportInlineTextDraft, initialInspectorOpen, createFormatPaneController, resolveGoogleFontsCss2Base, createEmbeddedFontsSheet, collectReferencedFontFamilies, resolveGoogleWebfontHref, syncGoogleWebfontStylesheet, loadDeckWebfontOutlines, GlyphOutlineFontCache, createPresentationLoadResources, createProgressiveSlidePreview, prepareDeckWebfonts, prefetchDeckWebfonts, isRecoveredPresentation, resolveMediaUrls, collectImagePaths, applyImagePathPatches, resolveTableCellImageUrls, resolveTableStyleImageUrls, resolveTextFillBlipUrls, seedRecentColors, resolveAuthoredCustomShowId, buildInitialGuides, readOnlyRecommendation, compatibilityWarningToasts, resolveInitialSlideIndex, pptxLoadErrorMessage, resolveAutosaveIntervalMs, createAutosaveController, saveAutosaveSnapshot, updateMasterViewElement, updateElement, updateMasterViewElements, masterViewElements, replaceMasterViewElements, addSection, renameSection, deleteSection, moveSectionUp, moveSectionDown, moveSlidesToSection, prepareHtml2CanvasClone, html2canvasCaptureScope, canMergeShapes, canInteractWithElement, locateInsertedSlide, choosePdfExportSelection, slideProgressPercent, slideStatusLabel, EXPORT_ASSEMBLING_PERCENT, EXPORT_DONE_PERCENT, isExportAbortError, DEFAULT_VIEWER_OPTIONS, resolveImageResolutionScale, applyAcceptSlide, applyAcceptAllSlides, collectUsedFonts, describeFontEmbedding, isMobileViewport, signatureStatusView, resolveAuthoredSlideRange, applyPresentationInk, mayLeaveSlideShow, buildDeckSaveOptions, resolveSlideSizeSelection, saveDeckWithPassword, createAutosaveRecoveryController, discardAutosaveRecovery, probeAutosaveRecovery, shouldLoopContinuously, applyRehearsalTimings, elementIdSelector, rasterResultToPngBlob, downloadBlob, elementPictureFilename, canEditElementPoints, dispatchEditorKey, isFeatureEnabled, editSlideObjectText, parentSelection, elementAtLiveSelection, textFontSizePtToPx, stepFontSizePt, textFontSizePxToPt, cycleSelectableElement, announceSlideObject, createCustomizationController, gateViewerEdits, prepareElementForInsertion, slideSpaceElement, resolveReportedViewerMode, autosaveStatusKind, createViewerOptionsStore, configureCollaborationMedia, createRoomJoinTracker, observeYDocSlides, LOCAL_SYNC_ORIGIN, readSlidesFromYDoc, shouldRoomSlidesReplaceLoad, reconcileSlidesInYDoc, createBroadcastFollower, detectTouchDevice, detectOrientation, deriveViewportBreakpoints, createTouchGestureRecognizer, isKeyboardOpen, scopeLayoutOptionsToSlide, collaborationHistoryReady, bindCollaborationHistory, createRemoteValueNotifier, collaborationRefusalToast, signatureLoadNotice, resolveExternalContentView, INITIAL_READ_ONLY_SESSION, readOnlySessionActions, applyReadOnlySessionEvent, readOnlyBannerVisible, readOnlyLocked, viewerPreferencesFromViewProperties, DEFAULT_VIEWER_PREFERENCES, viewPropertiesPatchFromPreferences, resolveCollaborationConfig, openPptxFile, readBackstageRecentFile, resolveCollaborationShellEditability, describeBuildingBlockShell, writeBackReport, resolveBuildingBlockMode, linkedContentView, linkedContentUrl, isSafeImageSrc, getResizeHandleHitAreaStyle, probeElementRenderFault, resolveElementInteractivity, getBackgroundAnimationState, getShapeEffectLayerPlacement, buildTextStyleOverrideCss, isElementRendered, resolveElementAriaAttributes, isMediaFullscreenActive, shouldRenderHitTarget, elementHitTargetStyle, getShapeEffectAnimationLayerStyle, tableFrameCss, inlineElementPointerEvents, passesClicksThroughBox, LINK_TOOLTIP_HOST_CLASS, resolvePalette as resolvePalette$1, mediaControlBarEnabled, mediaTransportVisible, oleActionsVisible, getGroupChildParentFill, deviceStrokeStageStyle, morphOverlayElementSlots, buildMorphOutlineRules, MORPH_CROSSFADE_GROUP_STYLE, MORPH_CROSSFADE_HALF_STYLE, getSlideTransitionAnimations, getFragmentedTransitionDescriptor, SLIDE_TRANSITION_KEYFRAMES, isActionHidden, buildInlineTextCommitPatch, resolveInlineEditAutoFitHeight, resolveInlineEditNormAutofitShrink, setPendingCaretPoint, resolveGroupDoubleClickTarget, filterInteractableIds, beginShapeAdjustment, buildElementClipboardPayload, copyElementsToSystemClipboard, presentationVbaRevision, promptNameDialog, generateCustomShowId, confirmDeleteDialog, contextMenuInspectorAnchor, savedPresentationFileName, deliverPresentationResult, exportDeckJson, mapCustomizedEditorKey, isEditorTextInputTarget, groupElements, generateElementId, ungroupElements, alignElements, distributeElements, insertTextBoxForEditing, newTableElement, createDefaultChartElement, readViewportMetrics, computeKeyboardInset, planMergeShapes, applyMergeShapesPlan, slideWithTemplateElements, mergeSlidePatch, mergeSlideTransition, createBlankSlide, remapZoomTargets, insertSlidePaste, applySlidePasteTemplates, makeSlideId, placeInsertedLayout, buildSlideTemplateSlide, templateSchemeFromTheme, queueThemeWrite, attachViewportNavigation, needsOwnedSession, openOwnedCollaboration, collaborationFailureOf, resolveViewportFitOptions, editorViewportFitFor, calculateViewportFit, observeViewportClientSize, scheduleAutoAdvanceChain, computeEntranceAnimationDelay, resolveTransitionDurationMs, resolveTransitionSoundAction, runPresentationAction, ShowAutoAdvanceTimer, toggleShowAutoAdvance, showAutoAdvanceState, safeOpenUrl, buildRunProgramNotice, toggleStageElementMedia, resolveOleVerbTarget, openOrDownloadPayload, createPresenterTimer, createInitialPresentationSnapshot, mergePresentationSnapshot, resetPresenterTimer, presenterElapsed, stepPresenterZoom, togglePresenterTimer, slideSpaceMembers, remapTextToSegments, deferWhileComposing, getInlineEditorSelectionResult, liveTextFormatPatch, wholeTextStylePatch, buildInlineListStylePatch, applyActiveInlineListFormatting, applyListStyleUpdate, setPendingSelectionRestore, applyTextStyleUpdate, toggleSelectionBullets, readLiveTextSelection, transformInlineListCase, applyCaseTransformToSegments, inlineListBodyText, transformTextCase, createGestureController, resolveExportCaptureDecision, recordProgressPercent, videoFileName, runPdfExport, measureExportRoot, untransformExportClone, copyPngToClipboard, computeGridSpacingPx as computeGridSpacingPx$1, resolveShowSlideIndexes, groupSlidesBySection, masterViewPseudoSlide, overlayMasterViewInlineSnapshot, overlayInlineTextSnapshot, rasterizeElement, cloneElementForPaste, applyPasteSpecialFormat, buildRasterPictureElement, attachTableCellsPaste, createPptxHostFonts, cloneElementUpdates, assertElementUpdateTarget, prepareElementUpdateBatch, mountPowerPointVba, createSaveRevisionController, createWriteBackScheduler, createSyncGate, observeExternalCollaborationReadiness, resolveHistoryDepth, resolvePdfExportSettings, hostFontDownloadLock, lockExternalContentSetting, FONT_DOWNLOAD_SETTING_ID, resolveEffectiveGoogleFonts, resetSlideLayoutPath, selectionEquation, createPptxBuildingBlockSession, registerBuildingBlockGroups, createBackstagePresentation, buildFieldSubstitutionContext, buildSlidesPaneFieldContext, buildSlidesPaneTableStyleContext, slidesPaneRehearsalTimings, openSlidesPaneLayoutGallery, getImageColorWashStyle, attachRotateHandlePlacement, getSelectionControlArtworkStyle, getSelectionOutlineColor, paintedStrokeWidth, ensureActionAffordanceStyles, resolveElementActionAffordance, actionAffordanceLabels, paintedElementSize, MEDIA_FULLSCREEN_OVERLAY_STYLE, elementContainerHeightStyle, getAnimationOpacity, abuttingEdgeBleedStyle, resolveElementHighlightClick, applyHighlightClickStyle, getComputedEffectStyle, getShapeEffectFilterDefs, getBevelLightingSvgFilter, buildStrokeOutline, buildHollowHitOutline, getSilhouetteFillLayer, buildSubpathFillOverlay, strokeOutlineViewBox, buildSummaryZoomView, zoomTargetInfo, zoomPreviewSource, readEditableText, spaceBeforeCaretRange, placeCaretAt, takePendingCaretPoint, syncLiveText, trackLiveText, getPendingSelectionRestore, restoreSegmentSelection, mapInlineTextFormatKey, mapInlineEditorChord, handleInlineEditorTab, restoreEditorKeyboardFocus, isChoosingInlineSymbol, subscribeBarFacePicturePixelSamples, getBarFacePicturePixelSampleVersion, ensureChartInteractionStyles, applyChartPartHighlight, resolveRevealedChartData, formatAxisValue, chartFormatTargetFromEvent, resolveOleType, getOleAriaLabel, getOleTypeColor, getOleTypeLabel, filterRenderedElements, resolveGroupChildFill, isLinkedTextBox, getOverflowSegments, shouldUseSvgWarp, getTextBodyRotationTransform, getTextCompensationStyle, placeholderPromptDescriptor, getAriaRoleDescription, getAriaLabel, TOOLBAR_TABS, resolveGroupPressTarget, rasterResultToPngDataUrl, formatSectionForAnchor, computeScrollDelta, buildOutlinePrintJobDocument, printJobRasterFallback, applyThemeByPath, withHistoryTheme, withHistoryMasterThemes, writeThemeParts, loadedThemeName, showLiveText, removeTableElementColumn, insertTableElementColumn, removeTableElementRow, insertTableElementRow, tableCellsChangeCasePatch, tableCellsTextStylePatch, resolveTableCellEditEnd, getCellText, setCellText, downloadDataUrl, requireVideoRecordingFormat, fpsToFrameIntervalMs, segmentFrameCount, stopCaptureStream, GIF_POST_CAPTURE_MAX_SIDE, encodeGif, createSnapshotTextPositions, resolvePresentationAction, getImageSvgFilters, getImageDuotoneFilterId, getCachedNativeImageSize, probeNativeImageSize, buildDuotoneCacheKey, getDuotoneCachedResult, applyDuotone, setDuotoneCachedResult, restoreLinkedContent, svgIdToken, svgLineCap, connectorSquareCapPath, connectorSnapTransform, connectorNeedsPath, connectorStrandScreenWidth, connectorWrapperTransform, ACTION_INDICATOR_CLASS, ACTION_INDICATOR_ICON_PATH, LINK_TOOLTIP_CLASS, LINK_TOOLTIP_PANEL_CLASS, LINK_TOOLTIP_LABEL_CLASS, LINK_TOOLTIP_HINT_CLASS, modelDataToBlobUrl, resolveZoomNavigationTarget, createInlineListSeed, readListActivationSelection, createInlineListModelObserver, attachCollaborationInlineEditor, bindInlineListParagraph, bindInlineListRun, attachInlineListController, restoreInlineListBodySelection, isBulletMarkerSegment, resolveChartThreeViewSpec, applyChart3DDrag, applyChart3DSelect, canDrillDown, findChartPartTarget, withChartTitle, resolveSmartArtThreeViewSpec, measureSvgViewportRect, embeddedOleDataUrl, formatBytes, getOleDisplayName, getOleBadgeLabel, isBrowserOpenableDataUrl, openUrlInNewTab, isEquationOnlyText, convertOmmlToMathMl, EQUATION_FONT_FAMILY, sanitizeMathMl, buildEquationBlockStyle, buildTextBlockStyle, hasGlyphEnvelope, buildGlyphEnvelopeBlock, warpParagraphLayouts, resolveFontItalic, resolveFontWeight, isWedgeCalloutPresetShape, getAriaRole as getAriaRole$1, isElementActionable, buildingBlockFailure, BUILDING_BLOCK_OK, resolveHyperlinkEditResult, buildSmartArtPresetData, classifyMediaType, getDraggedShapeAdjustments, computeMarqueeHitIds, mergeAdditiveSelection, planPrintJob, openPrintWindow, buildVectorPrintJobDocument, openPendingPrintWindow, borrowExternalCollaborationAwareness, observeExternalCollaborationSession, publishLiveGeometry, rasterizeElementTiledToCanvas, clampGifDimensions, rasterizeElementTiles, placeTileOnPage, PDF_SLIDES_PAGE_WIDTH_PT, PDF_SLIDES_PAGE_HEIGHT_PT, applyMotionPathPreset, openExternalHyperlinkConfirmed, model3dPosterSrc, advanceChartMarkDrag, advanceChartValueDrag, resolveChartKind, buildChartMarkDragGeometry, beginChartMarkDrag, beginChartValueDrag, findSmartArtNodeText, commitSmartArtNodeFill, commitSmartArtNodeText, groupIntoParagraphs as groupIntoParagraphs$1, createGlyphOutlineLookup, resolveWarpRunPaint, finishPrintWindow, buildRasterPrintJobDocument, resolveRevealedSmartArtNodes, resolveRevealedDrawingShapes, buildSmartArtA11y, computeSmartArtElementLayout, flattenNodes, computeInlineEditorRect, smartArtNodeSwatches, smartArtNodeAtPoint, SMARTART_DEFAULT_PALETTE, computeDrawingViewBox, projectDrawingShapes, resolveRevealedDrawingShapeNodeIds, styleShadowFilter, buildChromeStyle, refreshSmartArtPictureImage, centeredSvgTextLines, rebuildDrawingShapesIfCleared, shouldCommitSmartArtNodeText, bringForward, sendBackward, bringToFront, sendToBack } from 'ooxml-ui/pptx';
-export { MOBILE_BREAKPOINT, SLIDE_TRANSITION_KEYFRAMES, TABLET_BREAKPOINT, clearAudienceContent, computeVirtualRange, detectHyperlinkTargetType, downloadBlob, getSlideTransitionAnimations, loadAudienceContent, parseHyperlinkEmailUrl, parseHyperlinkSlideNumber, storeAudienceContent } from 'ooxml-ui/pptx';
-import React19, { createContext, useEffect, useLayoutEffect, useState, useRef, useCallback, useSyncExternalStore, useMemo, useContext, useImperativeHandle, Suspense } from 'react';
-import { jsx, jsxs, Fragment } from 'react/jsx-runtime';
-import { PptxHandler, EncryptedFileError, hasShapeProperties, applyThemeToData, THEME_PRESETS, themeColorSchemesEqual, guidePxToEmu, hasTextProperties, isInkElement, duplicateSlide, buildThemeColorMap, reResolveSlideColors, reResolveElementColors, reResolveSlideFonts, reResolveElementFonts, isImageLikeElement, getSubstituteFontFamily, elementActionToPptxAction, SvgExporter, setSmartArtNodeStyle, updateSmartArtNodeText } from 'ooxml-core/pptx';
-import { flushSync } from 'react-dom';
-import { translationsEn } from 'ooxml-ui/pptx/i18n';
-import { LuShieldQuestion, LuShieldX, LuShieldAlert, LuShieldCheck, LuRotateCw } from 'react-icons/lu';
+'use strict';
 
-var useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+var chunkK5KZYY7I_js = require('./chunk-K5KZYY7I.js');
+var pptx = require('ooxml-ui/pptx');
+var React19 = require('react');
+var jsxRuntime = require('react/jsx-runtime');
+var pptx$1 = require('ooxml-core/pptx');
+var reactDom = require('react-dom');
+var i18n = require('ooxml-ui/pptx/i18n');
+var lu = require('react-icons/lu');
+
+function _interopDefault (e) { return e && e.__esModule ? e : { default: e }; }
+
+var React19__default = /*#__PURE__*/_interopDefault(React19);
+
+var useIsomorphicLayoutEffect = typeof window === "undefined" ? React19.useEffect : React19.useLayoutEffect;
 function useVirtualizedSlides({
   totalItems,
   itemHeight,
-  overscan = DEFAULT_VIRTUAL_OVERSCAN
+  overscan = pptx.DEFAULT_VIRTUAL_OVERSCAN
 }) {
-  const [range, setRange] = useState(null);
-  const viewRef = useRef(null);
-  viewRef.current ??= createVirtualWindow({ totalItems, itemHeight, overscan }, setRange);
+  const [range, setRange] = React19.useState(null);
+  const viewRef = React19.useRef(null);
+  viewRef.current ??= pptx.createVirtualWindow({ totalItems, itemHeight, overscan }, setRange);
   const view = viewRef.current;
-  const [readyRows, setReadyRows] = useState(() => /* @__PURE__ */ new Set());
-  const rowsRef = useRef(null);
-  rowsRef.current ??= createDeferredRows(view, setReadyRows);
+  const [readyRows, setReadyRows] = React19.useState(() => /* @__PURE__ */ new Set());
+  const rowsRef = React19.useRef(null);
+  rowsRef.current ??= pptx.createDeferredRows(view, setReadyRows);
   const deferredRows = rowsRef.current;
-  const [container, setContainer] = useState(null);
-  const scrollContainerRef = useCallback((el) => setContainer(el), []);
+  const [container, setContainer] = React19.useState(null);
+  const scrollContainerRef = React19.useCallback((el) => setContainer(el), []);
   useIsomorphicLayoutEffect(() => {
     view.setShape({ totalItems, itemHeight, overscan });
   }, [view, totalItems, itemHeight, overscan]);
@@ -31,18 +36,18 @@ function useVirtualizedSlides({
     view.attach(container);
     return () => view.attach(null);
   }, [view, container]);
-  useEffect(
+  React19.useEffect(
     () => () => {
       deferredRows.destroy();
       view.destroy();
     },
     [deferredRows, view]
   );
-  const syncRows = useCallback(
+  const syncRows = React19.useCallback(
     (keys) => deferredRows.sync(keys),
     [deferredRows]
   );
-  const scrollToIndex = useCallback(
+  const scrollToIndex = React19.useCallback(
     (index, behavior = "smooth") => view.reveal(index, behavior),
     [view]
   );
@@ -55,32 +60,32 @@ function useVirtualizedSlides({
   };
 }
 function useController(controller) {
-  return useSyncExternalStore(controller.subscribe, controller.getSnapshot, controller.getSnapshot);
+  return React19.useSyncExternalStore(controller.subscribe, controller.getSnapshot, controller.getSnapshot);
 }
 
 // src/viewer/hooks/collaboration/collaboration-modules.ts
 var collabModules = {
   loadYjs: () => import('yjs'),
-  loadWebsocket: () => import('./y-websocket-CS4ALOVV.mjs'),
-  loadWebrtc: () => import('./y-webrtc-KBCLQ633.mjs')
+  loadWebsocket: () => import('./y-websocket-GUXF5QQE.js'),
+  loadWebrtc: () => import('./y-webrtc-4G3JOJFR.js')
 };
 
 // src/viewer/hooks/collaboration/useYjsProvider.ts
 function useYjsProvider({ config: inputConfig }) {
   const config = inputConfig?.externalSession ? void 0 : inputConfig;
-  const [controller] = useState(
-    () => createCollaborationSessionController({ modules: collabModules, registerTeardown: false })
+  const [controller] = React19.useState(
+    () => pptx.createCollaborationSessionController({ modules: collabModules, registerTeardown: false })
   );
   const state = useController(controller);
   const signalingKey = config?.signaling?.join("\n");
   const enabled = Boolean(config);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!config) {
       controller.stop();
       return;
     }
     void controller.start(config);
-    const disposeTeardown = registerCollaborationTeardown({
+    const disposeTeardown = pptx.registerCollaborationTeardown({
       leave: () => controller.stop(),
       rejoin: () => void controller.retry(),
       leaveMessageOrigin: () => controller.getSnapshot().config?.leaveMessageOrigin
@@ -122,14 +127,14 @@ function usePresenceTracking({
   canvasWidth,
   canvasHeight
 }) {
-  const [remoteUsers, setRemoteUsers] = useState([]);
-  const projectorRef = useRef(null);
-  projectorRef.current ??= createPresenceProjector();
+  const [remoteUsers, setRemoteUsers] = React19.useState([]);
+  const projectorRef = React19.useRef(null);
+  projectorRef.current ??= pptx.createPresenceProjector();
   const projector = projectorRef.current;
-  const lastBroadcastRef = useRef(0);
-  const pendingBroadcastRef = useRef(null);
-  const latestLocalState = useRef({});
-  const broadcastPresence = useCallback(
+  const lastBroadcastRef = React19.useRef(0);
+  const pendingBroadcastRef = React19.useRef(null);
+  const latestLocalState = React19.useRef({});
+  const broadcastPresence = React19.useCallback(
     (update) => {
       if (!awareness) {
         return;
@@ -149,7 +154,7 @@ function usePresenceTracking({
         awareness.setLocalStateField("presence", state);
         lastBroadcastRef.current = Date.now();
       };
-      if (elapsed >= BROADCAST_THROTTLE_MS) {
+      if (elapsed >= pptx.BROADCAST_THROTTLE_MS) {
         if (pendingBroadcastRef.current) {
           clearTimeout(pendingBroadcastRef.current);
           pendingBroadcastRef.current = null;
@@ -159,12 +164,12 @@ function usePresenceTracking({
         pendingBroadcastRef.current = setTimeout(() => {
           pendingBroadcastRef.current = null;
           flush();
-        }, BROADCAST_THROTTLE_MS - elapsed);
+        }, pptx.BROADCAST_THROTTLE_MS - elapsed);
       }
     },
     [awareness, userName, userColor, userAvatar, role]
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!awareness) {
       return;
     }
@@ -179,7 +184,7 @@ function usePresenceTracking({
       lastUpdated: (/* @__PURE__ */ new Date()).toISOString()
     });
   }, [awareness, userName, userColor, userAvatar, role]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!awareness || localClientId === null) {
       return;
     }
@@ -203,7 +208,7 @@ function usePresenceTracking({
       awareness.off("update", handleChange);
     };
   }, [awareness, localClientId, canvasWidth, canvasHeight, projector]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!awareness) {
       return;
     }
@@ -219,7 +224,7 @@ function usePresenceTracking({
     }, 1e4);
     return () => clearInterval(interval);
   }, [awareness, userName, userColor, userAvatar, role]);
-  useEffect(() => {
+  React19.useEffect(() => {
     return () => {
       if (pendingBroadcastRef.current) {
         clearTimeout(pendingBroadcastRef.current);
@@ -242,10 +247,10 @@ var inactive = {
   refusal: null
 };
 function useExternalYjsSession(session, leaveMessageOrigin) {
-  const origin = useRef(leaveMessageOrigin);
+  const origin = React19.useRef(leaveMessageOrigin);
   origin.current = leaveMessageOrigin;
-  const [binding, setBinding] = useState(null);
-  useEffect(() => {
+  const [binding, setBinding] = React19.useState(null);
+  React19.useEffect(() => {
     if (!session) {
       return;
     }
@@ -257,9 +262,9 @@ function useExternalYjsSession(session, leaveMessageOrigin) {
     };
     const attach = () => {
       leave();
-      const borrowed = borrowExternalCollaborationAwareness(session.awareness);
+      const borrowed = pptx.borrowExternalCollaborationAwareness(session.awareness);
       try {
-        const unsubscribe = observeExternalCollaborationSession(session, (snapshot) => {
+        const unsubscribe = pptx.observeExternalCollaborationSession(session, (snapshot) => {
           setBinding({
             session,
             value: {
@@ -283,7 +288,7 @@ function useExternalYjsSession(session, leaveMessageOrigin) {
       }
     };
     attach();
-    const unregister = registerCollaborationTeardown({
+    const unregister = pptx.registerCollaborationTeardown({
       leave,
       rejoin: attach,
       leaveOnBeforeUnload: false,
@@ -304,13 +309,13 @@ function useCollaborationSession({ config }) {
   return config?.externalSession ? external : owned;
 }
 function useOwnedCollaboration(config) {
-  const needs = Boolean(config && needsOwnedSession(config));
-  const [opened, setOpened] = useState(null);
-  useEffect(() => {
-    if (!config || !needsOwnedSession(config)) {
+  const needs = Boolean(config && pptx.needsOwnedSession(config));
+  const [opened, setOpened] = React19.useState(null);
+  React19.useEffect(() => {
+    if (!config || !pptx.needsOwnedSession(config)) {
       return;
     }
-    const owned = openOwnedCollaboration(config);
+    const owned = pptx.openOwnedCollaboration(config);
     let live = true;
     let refusal = null;
     owned.onRefused((code) => {
@@ -329,7 +334,7 @@ function useOwnedCollaboration(config) {
       },
       (error) => {
         if (live) {
-          setOpened({ failed: collaborationFailureOf(error) });
+          setOpened({ failed: pptx.collaborationFailureOf(error) });
         }
       }
     );
@@ -349,7 +354,7 @@ function useOwnedCollaboration(config) {
     config?.userColor,
     config?.userAvatar
   ]);
-  return useMemo(() => {
+  return React19.useMemo(() => {
     if (!needs) {
       return { config, holding: false, status: void 0, failure: null, refusal: null };
     }
@@ -374,7 +379,7 @@ function useCollaborativeState({
 }) {
   const ownedSession = useOwnedCollaboration(requested);
   const config = ownedSession.config;
-  const userColor = sanitizeColor(config?.userColor, "#6366f1");
+  const userColor = pptx.sanitizeColor(config?.userColor, "#6366f1");
   const session = useCollaborationSession({ config: ownedSession.holding ? void 0 : config });
   const { awareness, doc, clientId, synced, retry } = session;
   const refusal = ownedSession.refusal ?? session.refusal;
@@ -390,9 +395,9 @@ function useCollaborativeState({
     canvasWidth,
     canvasHeight
   });
-  const [writeBack, reportWriteBack] = useState();
+  const [writeBack, reportWriteBack] = React19.useState();
   const connectedCount = status === "connected" ? remoteUsers.length + 1 : remoteUsers.length;
-  return useMemo(
+  return React19.useMemo(
     () => config ? {
       status,
       failure,
@@ -424,9 +429,9 @@ function useCollaborativeState({
     ]
   );
 }
-var CollaborationContext = /* @__PURE__ */ createContext(null);
+var CollaborationContext = /* @__PURE__ */ React19.createContext(null);
 function useCollaboration() {
-  return useContext(CollaborationContext);
+  return React19.useContext(CollaborationContext);
 }
 function CollaborationProvider({
   config,
@@ -439,7 +444,7 @@ function CollaborationProvider({
     canvasWidth,
     canvasHeight
   });
-  return /* @__PURE__ */ jsx(CollaborationContext.Provider, { value, children });
+  return /* @__PURE__ */ jsxRuntime.jsx(CollaborationContext.Provider, { value, children });
 }
 function RemoteUserCursors({
   remoteUsers,
@@ -447,11 +452,13 @@ function RemoteUserCursors({
   canvasWidth,
   canvasHeight
 }) {
-  const visibleUsers = remoteUsers.filter((u) => u.activeSlideIndex === activeSlideIndex);
+  const visibleUsers = remoteUsers.filter(
+    (u) => u.activeSlideIndex === activeSlideIndex && (u.cursorX !== 0 || u.cursorY !== 0)
+  );
   if (visibleUsers.length === 0) {
     return null;
   }
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "svg",
     {
       "data-testid": "remote-user-cursors",
@@ -462,7 +469,7 @@ function RemoteUserCursors({
       height: canvasHeight,
       viewBox: `0 0 ${canvasWidth} ${canvasHeight}`,
       "aria-hidden": "true",
-      children: visibleUsers.map((user) => /* @__PURE__ */ jsxs(
+      children: visibleUsers.map((user) => /* @__PURE__ */ jsxRuntime.jsxs(
         "g",
         {
           style: {
@@ -473,7 +480,7 @@ function RemoteUserCursors({
           "data-testid": `remote-cursor-${user.clientId}`,
           "data-pptx-remote-cursor": user.clientId,
           children: [
-            /* @__PURE__ */ jsx(
+            /* @__PURE__ */ jsxRuntime.jsx(
               "path",
               {
                 d: "M0 0 L0 16 L4.5 12.5 L8 20 L10.5 19 L7 11.5 L12 11 Z",
@@ -483,8 +490,8 @@ function RemoteUserCursors({
                 opacity: 0.9
               }
             ),
-            /* @__PURE__ */ jsxs("g", { transform: "translate(14, 18)", children: [
-              /* @__PURE__ */ jsx(
+            /* @__PURE__ */ jsxRuntime.jsxs("g", { transform: "translate(14, 18)", children: [
+              /* @__PURE__ */ jsxRuntime.jsx(
                 "rect",
                 {
                   rx: 3,
@@ -497,7 +504,7 @@ function RemoteUserCursors({
                   opacity: 0.85
                 }
               ),
-              /* @__PURE__ */ jsx(
+              /* @__PURE__ */ jsxRuntime.jsx(
                 "text",
                 {
                   fill: "#fff",
@@ -519,21 +526,21 @@ function RemoteUserCursors({
   );
 }
 function useSheetDismissDrag(onClose, threshold = 120) {
-  const [dragY, setDragY] = useState(0);
-  const [dragging, setDragging] = useState(false);
-  const startRef = useRef(null);
-  const onPointerDown = useCallback((e) => {
+  const [dragY, setDragY] = React19.useState(0);
+  const [dragging, setDragging] = React19.useState(false);
+  const startRef = React19.useRef(null);
+  const onPointerDown = React19.useCallback((e) => {
     startRef.current = e.clientY;
     setDragging(true);
     e.target.setPointerCapture?.(e.pointerId);
   }, []);
-  const onPointerMove = useCallback((e) => {
+  const onPointerMove = React19.useCallback((e) => {
     if (startRef.current === null) {
       return;
     }
     setDragY(Math.max(0, e.clientY - startRef.current));
   }, []);
-  const onPointerUp = useCallback(
+  const onPointerUp = React19.useCallback(
     (e) => {
       if (startRef.current === null) {
         return;
@@ -608,9 +615,9 @@ function differsOnlyInMasterSet(previous, next) {
 }
 function recordExplicitSlideUpdate(history, previous, before, label) {
   if (previous && serializeHistoryDocument(previous) !== serializeHistoryDocument(before)) {
-    history.record(cloneHistorySnapshot(previous), previous.actionLabel);
+    history.record(chunkK5KZYY7I_js.cloneHistorySnapshot(previous), previous.actionLabel);
   }
-  history.record({ ...cloneHistorySnapshot(before), actionLabel: label }, label);
+  history.record({ ...chunkK5KZYY7I_js.cloneHistorySnapshot(before), actionLabel: label }, label);
 }
 
 // src/viewer/hooks/history-change-tracker.ts
@@ -729,14 +736,14 @@ var HistoryChangeTracker = class {
       activeSlideIndex: baseline?.activeSlideIndex ?? document2.activeSlideIndex,
       editNonce,
       snapshot: () => ({
-        ...baseline ? cloneHistorySnapshot(baseline) : document2.snapshot(),
-        slides: slides.map(cloneSlide)
+        ...baseline ? chunkK5KZYY7I_js.cloneHistorySnapshot(baseline) : document2.snapshot(),
+        slides: slides.map(chunkK5KZYY7I_js.cloneSlide)
       })
     };
   }
   /** The baseline is now `snapshot`, which the render with `editNonce` will show. */
   adopt(snapshot, editNonce) {
-    this.#baseline = cloneHistorySnapshot(snapshot);
+    this.#baseline = chunkK5KZYY7I_js.cloneHistorySnapshot(snapshot);
     this.#serialized = serializeHistoryDocument(snapshot);
     this.#ahead = { nonce: editNonce, shown: true };
   }
@@ -773,13 +780,13 @@ function sameDocumentObjects(a, b) {
 }
 var POLL_INTERVAL_MS = 16;
 function usePointerReleaseWakeup(hasActivePointerInteraction) {
-  const [pointerReleaseNonce, setPointerReleaseNonce] = useState(0);
-  const gateRef = useRef(hasActivePointerInteraction);
-  const timerRef = useRef(null);
-  useEffect(() => {
+  const [pointerReleaseNonce, setPointerReleaseNonce] = React19.useState(0);
+  const gateRef = React19.useRef(hasActivePointerInteraction);
+  const timerRef = React19.useRef(null);
+  React19.useEffect(() => {
     gateRef.current = hasActivePointerInteraction;
   }, [hasActivePointerInteraction]);
-  const deferUntilPointerReleased = useCallback(() => {
+  const deferUntilPointerReleased = React19.useCallback(() => {
     if (timerRef.current !== null) {
       return;
     }
@@ -793,7 +800,7 @@ function usePointerReleaseWakeup(hasActivePointerInteraction) {
     };
     timerRef.current = setTimeout(poll, POLL_INTERVAL_MS);
   }, []);
-  useEffect(() => {
+  React19.useEffect(() => {
     return () => {
       if (timerRef.current !== null) {
         clearTimeout(timerRef.current);
@@ -830,29 +837,29 @@ function useEditorHistory(input) {
     setSelectedElementId,
     setSelectedElementIds
   } = input;
-  const [history] = useState(() => createEditorHistoryController());
+  const [history] = React19.useState(() => pptx.createEditorHistoryController());
   const historyState = useController(history);
-  const trackingHeldRef = useRef(false);
-  const [editCommitNonce, setEditCommitNonce] = useState(0);
-  const editNonceRef = useRef(0);
+  const trackingHeldRef = React19.useRef(false);
+  const [editCommitNonce, setEditCommitNonce] = React19.useState(0);
+  const editNonceRef = React19.useRef(0);
   const { pointerReleaseNonce, deferUntilPointerReleased } = usePointerReleaseWakeup(
     hasActivePointerInteraction
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     if (maxHistoryEntries !== void 0) {
       history.setMaxDepth(maxHistoryEntries);
     }
   }, [history, maxHistoryEntries]);
-  const buildHistorySnapshot = useCallback(
+  const buildHistorySnapshot = React19.useCallback(
     (actionLabel) => {
-      const recordedTheme = historyTheme(theme, slideMasters);
+      const recordedTheme = pptx.historyTheme(theme, slideMasters);
       return {
         width: canvasSize.width,
         height: canvasSize.height,
         activeSlideIndex,
-        slides: slides.map(cloneSlide),
+        slides: slides.map(chunkK5KZYY7I_js.cloneSlide),
         ...sections ? { sections: structuredClone(sections) } : {},
-        templateElementsBySlideId: cloneTemplateElementsBySlideId(templateElementsBySlideId),
+        templateElementsBySlideId: chunkK5KZYY7I_js.cloneTemplateElementsBySlideId(templateElementsBySlideId),
         ...recordedTheme ? { theme: recordedTheme } : {},
         ...actionLabel ? { actionLabel } : {}
       };
@@ -867,17 +874,17 @@ function useEditorHistory(input) {
       theme
     ]
   );
-  const applyHistorySnapshot = useCallback(
+  const applyHistorySnapshot = React19.useCallback(
     (snapshot) => {
       const maxSlideIndex = Math.max(snapshot.slides.length - 1, 0);
       setCanvasSize({
         width: snapshot.width,
         height: snapshot.height
       });
-      setSlides(snapshot.slides.map(cloneSlide));
+      setSlides(snapshot.slides.map(chunkK5KZYY7I_js.cloneSlide));
       if (snapshot.sections) setSections?.(structuredClone(snapshot.sections));
       setTemplateElementsBySlideId(
-        cloneTemplateElementsBySlideId(snapshot.templateElementsBySlideId)
+        chunkK5KZYY7I_js.cloneTemplateElementsBySlideId(snapshot.templateElementsBySlideId)
       );
       setActiveSlideIndex(Math.min(snapshot.activeSlideIndex, maxSlideIndex));
       setSelectedElementIds([]);
@@ -893,24 +900,24 @@ function useEditorHistory(input) {
       setTemplateElementsBySlideId
     ]
   );
-  const onDirtyRef = useRef(onDirty);
-  useEffect(() => {
+  const onDirtyRef = React19.useRef(onDirty);
+  React19.useEffect(() => {
     onDirtyRef.current = onDirty;
   }, [onDirty]);
-  const untrackedDepthRef = useRef(0);
-  const nextEditNonce = useCallback(() => {
+  const untrackedDepthRef = React19.useRef(0);
+  const nextEditNonce = React19.useCallback(() => {
     editNonceRef.current += 1;
     setEditCommitNonce(editNonceRef.current);
     return editNonceRef.current;
   }, []);
-  const markDirty = useCallback(() => {
+  const markDirty = React19.useCallback(() => {
     if (untrackedDepthRef.current > 0) {
       return;
     }
     nextEditNonce();
     onDirtyRef.current?.();
   }, [nextEditNonce]);
-  const [tracker] = useState(
+  const [tracker] = React19.useState(
     () => new HistoryChangeTracker({ history, onDirty: () => onDirtyRef.current?.() })
   );
   const rendered = {
@@ -926,24 +933,24 @@ function useEditorHistory(input) {
     snapshot: buildHistorySnapshot
   };
   const untracked = loading || Boolean(error);
-  const renderedRef = useRef({ document: rendered, untracked });
+  const renderedRef = React19.useRef({ document: rendered, untracked });
   useIsomorphicLayoutEffect(() => {
     renderedRef.current = { document: rendered, untracked };
   });
-  const onRestoreThemeRef = useRef(onRestoreTheme);
-  useEffect(() => {
+  const onRestoreThemeRef = React19.useRef(onRestoreTheme);
+  React19.useEffect(() => {
     onRestoreThemeRef.current = onRestoreTheme;
   }, [onRestoreTheme]);
-  const restoreTheme = useCallback(
+  const restoreTheme = React19.useCallback(
     (current, target) => {
-      const crossed = crossedHistoryTheme(current.theme, target.theme);
+      const crossed = pptx.crossedHistoryTheme(current.theme, target.theme);
       if (crossed) {
         onRestoreThemeRef.current?.(crossed);
       }
     },
     []
   );
-  const withoutUndoStep = useCallback((apply) => {
+  const withoutUndoStep = React19.useCallback((apply) => {
     untrackedDepthRef.current += 1;
     try {
       apply();
@@ -951,7 +958,7 @@ function useEditorHistory(input) {
       untrackedDepthRef.current -= 1;
     }
   }, []);
-  const stepHistory = useCallback(
+  const stepHistory = React19.useCallback(
     (direction) => {
       const { document: document2, untracked: blocked } = renderedRef.current;
       const live = slidesRef?.current;
@@ -966,7 +973,7 @@ function useEditorHistory(input) {
       if (!result) {
         return;
       }
-      const target = cloneHistorySnapshot(result.snapshot);
+      const target = chunkK5KZYY7I_js.cloneHistorySnapshot(result.snapshot);
       tracker.adopt(target, nextEditNonce());
       applyHistorySnapshot(target);
       restoreTheme(currentSnapshot, target);
@@ -974,16 +981,16 @@ function useEditorHistory(input) {
     },
     [applyHistorySnapshot, history, nextEditNonce, restoreTheme, slidesRef, tracker]
   );
-  const handleUndo = useCallback(() => stepHistory("undo"), [stepHistory]);
-  const handleRedo = useCallback(() => stepHistory("redo"), [stepHistory]);
-  const resetHistory = useCallback(
+  const handleUndo = React19.useCallback(() => stepHistory("undo"), [stepHistory]);
+  const handleRedo = React19.useCallback(() => stepHistory("redo"), [stepHistory]);
+  const resetHistory = React19.useCallback(
     (initialSnapshot) => {
       history.clear();
-      tracker.reset(initialSnapshot ? cloneHistorySnapshot(initialSnapshot) : null);
+      tracker.reset(initialSnapshot ? chunkK5KZYY7I_js.cloneHistorySnapshot(initialSnapshot) : null);
     },
     [history, tracker]
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     if (untracked || !tracker.arrived(rendered) || trackingHeldRef.current) {
       return;
     }
@@ -1010,12 +1017,12 @@ function useEditorHistory(input) {
     untracked
   ]);
   const recordSlidesCommit = (nextSlides, label, beforeSlides = slides, nextSlideMasters) => {
-    const before = { ...buildHistorySnapshot(), slides: beforeSlides.map(cloneSlide) };
+    const before = { ...buildHistorySnapshot(), slides: beforeSlides.map(chunkK5KZYY7I_js.cloneSlide) };
     const { theme: beforeTheme, ...unthemed } = before;
-    const afterTheme = nextSlideMasters ? historyTheme(theme, nextSlideMasters) : beforeTheme;
+    const afterTheme = nextSlideMasters ? pptx.historyTheme(theme, nextSlideMasters) : beforeTheme;
     const after = {
       ...unthemed,
-      slides: nextSlides.map(cloneSlide),
+      slides: nextSlides.map(chunkK5KZYY7I_js.cloneSlide),
       ...afterTheme ? { theme: afterTheme } : {}
     };
     tracker.commit(before, after, label, nextEditNonce());
@@ -1025,10 +1032,10 @@ function useEditorHistory(input) {
     setSlides(nextSlides);
     onDirtyRef.current?.();
   };
-  const holdTracking = useCallback((held) => {
+  const holdTracking = React19.useCallback((held) => {
     trackingHeldRef.current = held;
   }, []);
-  const markSaved = useCallback(() => {
+  const markSaved = React19.useCallback(() => {
     tracker.saved(renderedRef.current.document, slidesRef?.current, editNonceRef.current);
   }, [slidesRef, tracker]);
   return {
@@ -1051,8 +1058,8 @@ function useEditorHistory(input) {
   };
 }
 function useViewerStore(store, selector, isEqual = Object.is) {
-  const cache = useRef(null);
-  const getSnapshot2 = useCallback(() => {
+  const cache = React19.useRef(null);
+  const getSnapshot2 = React19.useCallback(() => {
     const state = store.getState();
     const last = cache.current;
     if (last && Object.is(last.state, state)) {
@@ -1063,19 +1070,19 @@ function useViewerStore(store, selector, isEqual = Object.is) {
     cache.current = { state, value };
     return value;
   }, [store, selector, isEqual]);
-  const subscribe2 = useCallback(
+  const subscribe2 = React19.useCallback(
     (onStoreChange) => store.subscribe(onStoreChange),
     [store]
   );
-  return useSyncExternalStore(subscribe2, getSnapshot2, getSnapshot2);
+  return React19.useSyncExternalStore(subscribe2, getSnapshot2, getSnapshot2);
 }
-var useBeforePaintEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+var useBeforePaintEffect = typeof window === "undefined" ? React19.useEffect : React19.useLayoutEffect;
 function useViewportFit(canvasSize, viewportRef, options, viewportNode) {
-  const [editorDimensions, setEditorDimensions] = useState(null);
-  const { maxFitScale } = resolveViewportFitOptions(options, editorViewportFitFor(Infinity));
+  const [editorDimensions, setEditorDimensions] = React19.useState(null);
+  const { maxFitScale } = pptx.resolveViewportFitOptions(options, pptx.editorViewportFitFor(Infinity));
   const hostPadding = options.fitPadding;
   const effectiveEditorDimensions = editorDimensions ?? canvasSize;
-  const { scale: fitScale } = calculateViewportFit({
+  const { scale: fitScale } = pptx.calculateViewportFit({
     viewportWidth: effectiveEditorDimensions.width,
     viewportHeight: effectiveEditorDimensions.height,
     canvasWidth: canvasSize.width,
@@ -1089,15 +1096,15 @@ function useViewportFit(canvasSize, viewportRef, options, viewportNode) {
     let stopObserving = null;
     let raf = 0;
     const measure = (client) => {
-      const { availableWidth: width, availableHeight: height } = calculateViewportFit({
+      const { availableWidth: width, availableHeight: height } = pptx.calculateViewportFit({
         viewportWidth: client.width,
         viewportHeight: client.height,
         canvasWidth: canvasSize.width,
         canvasHeight: canvasSize.height,
         // The host's padding when it gave one, else the width-aware editor default.
-        ...resolveViewportFitOptions(
+        ...pptx.resolveViewportFitOptions(
           { fitPadding: hostPadding },
-          editorViewportFitFor(client.width)
+          pptx.editorViewportFitFor(client.width)
         )
       });
       if (width > 0 && height > 0) {
@@ -1110,7 +1117,7 @@ function useViewportFit(canvasSize, viewportRef, options, viewportNode) {
         raf = requestAnimationFrame(attach);
         return;
       }
-      stopObserving = observeViewportClientSize(element, measure);
+      stopObserving = pptx.observeViewportClientSize(element, measure);
     };
     attach();
     return () => {
@@ -1121,17 +1128,17 @@ function useViewportFit(canvasSize, viewportRef, options, viewportNode) {
   return { editorDimensions, setEditorDimensions, effectiveEditorDimensions, fitScale };
 }
 function useViewportNode() {
-  const viewportRef = useRef(null);
-  const [viewportNode, setViewportNode] = useState(void 0);
-  const previousNode = useRef(void 0);
-  const setCanvasViewportNode = useCallback((node) => {
+  const viewportRef = React19.useRef(null);
+  const [viewportNode, setViewportNode] = React19.useState(void 0);
+  const previousNode = React19.useRef(void 0);
+  const setCanvasViewportNode = React19.useCallback((node) => {
     viewportRef.current = node;
     if (previousNode.current !== node) {
       previousNode.current = node;
       setViewportNode(node);
     }
   }, []);
-  useLayoutEffect(() => {
+  React19.useLayoutEffect(() => {
     if (viewportRef.current !== null || previousNode.current !== void 0) {
       setCanvasViewportNode(viewportRef.current);
     }
@@ -1149,36 +1156,36 @@ function useZoomViewport({
   dragPans = false,
   activeSlideId
 }) {
-  const editWrapperRef = useRef(null);
-  const canvasStageRef = useRef(null);
+  const editWrapperRef = React19.useRef(null);
+  const canvasStageRef = React19.useRef(null);
   const { viewportRef: canvasViewportRef, viewportNode, setCanvasViewportNode } = useViewportNode();
-  const renderScaleRef = useRef(1);
-  const storeRef = useRef(null);
-  storeRef.current ??= createViewerZoomStore();
+  const renderScaleRef = React19.useRef(1);
+  const storeRef = React19.useRef(null);
+  storeRef.current ??= pptx.createViewerZoomStore();
   const store = storeRef.current;
   const scale = useViewerStore(store, selectZoom);
-  const setScale = useCallback(
+  const setScale = React19.useCallback(
     (next) => store.dispatch({ type: "set-zoom", zoom: next }),
     [store]
   );
   const { editorDimensions, setEditorDimensions, effectiveEditorDimensions, fitScale } = useViewportFit(canvasSize, canvasViewportRef, { fitPadding, maxFitScale }, viewportNode);
   const editorScale = fitScale * scale;
-  useEffect(() => {
+  React19.useEffect(() => {
     renderScaleRef.current = editorScale;
   }, [editorScale]);
-  useEffect(() => {
+  React19.useEffect(() => {
     store.dispatch({ type: "set-fit-scale", fitScale });
   }, [store, fitScale]);
-  const centerBoundsInViewport = useCallback(
+  const centerBoundsInViewport = React19.useCallback(
     (bounds, nextScale) => {
       const wrapper = editWrapperRef.current;
       const canvasViewport = canvasViewportRef.current;
       if (!wrapper || !canvasViewport) {
         return;
       }
-      const target = selectionScrollTarget(
+      const target = pptx.selectionScrollTarget(
         bounds,
-        fitScale * clampZoomScale(nextScale),
+        fitScale * pptx.clampZoomScale(nextScale),
         { left: canvasViewport.offsetLeft, top: canvasViewport.offsetTop },
         { width: wrapper.clientWidth, height: wrapper.clientHeight }
       );
@@ -1186,24 +1193,24 @@ function useZoomViewport({
     },
     [canvasViewportRef, fitScale]
   );
-  const handleZoomIn = useCallback(() => {
+  const handleZoomIn = React19.useCallback(() => {
     store.dispatch({ type: "zoom-in" });
   }, [store]);
-  const handleZoomOut = useCallback(() => {
+  const handleZoomOut = React19.useCallback(() => {
     store.dispatch({ type: "zoom-out" });
   }, [store]);
-  const handleResetZoom = useCallback(() => {
+  const handleResetZoom = React19.useCallback(() => {
     store.dispatch({ type: "zoom-to-fit" });
   }, [store]);
-  const handleZoomToFit = useCallback(() => {
+  const handleZoomToFit = React19.useCallback(() => {
     store.dispatch({ type: "zoom-to-fit" });
   }, [store]);
-  const handleZoomToSelection = useCallback(() => {
-    const selectionBounds = selectionZoomBounds(selectedElements);
+  const handleZoomToSelection = React19.useCallback(() => {
+    const selectionBounds = pptx.selectionZoomBounds(selectedElements);
     if (!selectionBounds) {
       return;
     }
-    const nextScale = zoomToSelectionScale(selectionBounds, effectiveEditorDimensions, fitScale);
+    const nextScale = pptx.zoomToSelectionScale(selectionBounds, effectiveEditorDimensions, fitScale);
     setScale(nextScale);
     window.requestAnimationFrame(() => {
       window.requestAnimationFrame(() => {
@@ -1211,11 +1218,11 @@ function useZoomViewport({
       });
     });
   }, [centerBoundsInViewport, effectiveEditorDimensions, fitScale, selectedElements, setScale]);
-  const dragPansRef = useRef(dragPans);
-  useEffect(() => {
+  const dragPansRef = React19.useRef(dragPans);
+  React19.useEffect(() => {
     dragPansRef.current = dragPans;
   }, [dragPans]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (viewportNode === null) {
       return;
     }
@@ -1227,7 +1234,7 @@ function useZoomViewport({
         raf = requestAnimationFrame(attach);
         return;
       }
-      detach = attachViewportNavigation(viewport, {
+      detach = pptx.attachViewportNavigation(viewport, {
         getZoom: () => store.getState().zoom,
         setZoom: (zoom) => store.dispatch({ type: "set-zoom", zoom }),
         dragPans: () => dragPansRef.current
@@ -1239,13 +1246,13 @@ function useZoomViewport({
       detach?.();
     };
   }, [canvasViewportRef, viewportNode, store]);
-  useEffect(() => {
+  React19.useEffect(() => {
     const viewport = viewportNode ?? canvasViewportRef.current;
     if (viewport) {
-      resetViewportScroll(viewport);
+      pptx.resetViewportScroll(viewport);
     }
   }, [activeSlideId]);
-  const getCanvasPointFromClient = useCallback(
+  const getCanvasPointFromClient = React19.useCallback(
     (clientX, clientY) => {
       const canvasStage = canvasStageRef.current;
       if (!canvasStage) {
@@ -1300,8 +1307,8 @@ function scheduleOpeningAutoPlayGroup(controller, ctx) {
     if (!group) {
       return;
     }
-    playGroup(controller, group, ctx);
-    scheduleAutoAdvanceChain(controller, ctx);
+    pptx.playGroup(controller, group, ctx);
+    pptx.scheduleAutoAdvanceChain(controller, ctx);
   }, firstGroup.autoAdvanceDelayMs ?? 0);
   ctx.timers.push(timer);
 }
@@ -1320,7 +1327,7 @@ function scheduleEntranceAnimationTimers(slide, setPresentationAnimations, prese
     }))
   );
   entranceAnimations.forEach((animation, animationIndex) => {
-    const delay = computeEntranceAnimationDelay(animation.delayMs, animationIndex);
+    const delay = pptx.computeEntranceAnimationDelay(animation.delayMs, animationIndex);
     const timer = window.setTimeout(() => {
       setPresentationAnimations(
         (previousAnimations) => previousAnimations.map(
@@ -1343,50 +1350,50 @@ function useAnimationPlayback(input) {
     pixelateMosaicAnimation
   } = input;
   const animationsEnabled = showWithAnimation !== false;
-  const [presentationAnimations, setPresentationAnimations] = useState([]);
-  const [presentationElementStates, setPresentationElementStates] = useState(/* @__PURE__ */ new Map());
-  const [presentationKeyframesCss, setPresentationKeyframesCss] = useState("");
-  const [interactiveTriggerShapeIds, setInteractiveTriggerShapeIds] = useState(
+  const [presentationAnimations, setPresentationAnimations] = React19.useState([]);
+  const [presentationElementStates, setPresentationElementStates] = React19.useState(/* @__PURE__ */ new Map());
+  const [presentationKeyframesCss, setPresentationKeyframesCss] = React19.useState("");
+  const [interactiveTriggerShapeIds, setInteractiveTriggerShapeIds] = React19.useState(
     /* @__PURE__ */ new Set()
   );
-  const [hoverTriggerShapeIds, setHoverTriggerShapeIds] = useState(/* @__PURE__ */ new Set());
-  const presentationTimersRef = useRef([]);
-  const controllerRef = useRef(null);
-  const buildRafRef = useRef(null);
-  const activeAnimationGroupRef = useRef(createActiveAnimationGroup());
-  const seededCompletedRef = useRef(false);
-  const mediaTimeNodeElementIdsRef = useRef(/* @__PURE__ */ new Map());
-  const mediaBookmarkTimesMsRef = useRef(
+  const [hoverTriggerShapeIds, setHoverTriggerShapeIds] = React19.useState(/* @__PURE__ */ new Set());
+  const presentationTimersRef = React19.useRef([]);
+  const controllerRef = React19.useRef(null);
+  const buildRafRef = React19.useRef(null);
+  const activeAnimationGroupRef = React19.useRef(pptx.createActiveAnimationGroup());
+  const seededCompletedRef = React19.useRef(false);
+  const mediaTimeNodeElementIdsRef = React19.useRef(/* @__PURE__ */ new Map());
+  const mediaBookmarkTimesMsRef = React19.useRef(
     /* @__PURE__ */ new Map()
   );
-  const lastSeedCompletedRef = useRef(false);
-  const buildPlaybackContext = useCallback(() => {
+  const lastSeedCompletedRef = React19.useRef(false);
+  const buildPlaybackContext = React19.useCallback(() => {
     return {
       setStates: setPresentationElementStates,
       timers: presentationTimersRef.current,
       buildHandle: buildRafRef,
       onPlayActionSound,
       // Without the viewer's sound handler only sounds that need no media map or consent play.
-      playSound: (soundPath) => playDeckSound(soundPath, BUILT_IN_SOUNDS),
-      stopSound: stopDeckSound,
+      playSound: (soundPath) => pptx.playDeckSound(soundPath, pptx.BUILT_IN_SOUNDS),
+      stopSound: pptx.stopDeckSound,
       mediaTimeNodeElementIds: mediaTimeNodeElementIdsRef.current,
       mediaBookmarkTimesMs: mediaBookmarkTimesMsRef.current
     };
   }, [onPlayActionSound]);
-  useEffect(() => {
+  React19.useEffect(() => {
     const timers = presentationTimersRef.current;
     return () => {
       for (const timer of timers) window.clearTimeout(timer);
       timers.length = 0;
-      cancelBuildReveal(buildRafRef);
+      pptx.cancelBuildReveal(buildRafRef);
     };
   }, []);
-  const clearPresentationTimers = useCallback(() => {
-    clearPlaybackTimers(buildPlaybackContext(), activeAnimationGroupRef.current);
+  const clearPresentationTimers = React19.useCallback(() => {
+    pptx.clearPlaybackTimers(buildPlaybackContext(), activeAnimationGroupRef.current);
   }, [buildPlaybackContext]);
-  const resetSlideTimeline = useCallback(
+  const resetSlideTimeline = React19.useCallback(
     (slideIndex) => {
-      cancelBuildReveal(buildRafRef);
+      pptx.cancelBuildReveal(buildRafRef);
       const slide = slides[slideIndex];
       if (!slide) {
         controllerRef.current = null;
@@ -1398,17 +1405,17 @@ function useAnimationPlayback(input) {
         setHoverTriggerShapeIds(/* @__PURE__ */ new Set());
         return;
       }
-      const controller = PresentationAnimationController.fromSlide(slide, {
+      const controller = pptx.PresentationAnimationController.fromSlide(slide, {
         slideHeightPx: canvasSize?.height,
         slideWidthPx: canvasSize?.width,
         themeColorMap,
         pixelateMosaic: pixelateMosaicAnimation
       });
       controllerRef.current = controller;
-      mediaTimeNodeElementIdsRef.current = resolveMediaTimeNodeElementIds(
+      mediaTimeNodeElementIdsRef.current = pptx.resolveMediaTimeNodeElementIds(
         slide.nativeAnimations ?? []
       );
-      mediaBookmarkTimesMsRef.current = resolveMediaBookmarkTimesMs(slide.elements);
+      mediaBookmarkTimesMsRef.current = pptx.resolveMediaBookmarkTimesMs(slide.elements);
       setPresentationKeyframesCss(controller.keyframesCss);
       setInteractiveTriggerShapeIds(controller.interactiveTriggerShapeIds);
       setHoverTriggerShapeIds(controller.hoverTriggerShapeIds);
@@ -1416,17 +1423,17 @@ function useAnimationPlayback(input) {
     },
     [slides, canvasSize, themeColorMap, pixelateMosaicAnimation]
   );
-  const playNextAnimationGroup = useCallback(() => {
+  const playNextAnimationGroup = React19.useCallback(() => {
     if (!animationsEnabled) {
       return false;
     }
-    return advanceMainSequence(
+    return pptx.advanceMainSequence(
       controllerRef.current,
       buildPlaybackContext(),
       activeAnimationGroupRef.current
     );
   }, [animationsEnabled, buildPlaybackContext]);
-  const handleInteractiveShapeClick = useCallback(
+  const handleInteractiveShapeClick = React19.useCallback(
     (shapeId) => {
       const controller = controllerRef.current;
       if (!controller || !controller.hasInteractiveSequence(shapeId)) {
@@ -1436,12 +1443,12 @@ function useAnimationPlayback(input) {
       if (!group) {
         return false;
       }
-      playGroup(controller, group, buildPlaybackContext());
+      pptx.playGroup(controller, group, buildPlaybackContext());
       return true;
     },
     [buildPlaybackContext]
   );
-  const handleHoverStart = useCallback(
+  const handleHoverStart = React19.useCallback(
     (shapeId) => {
       if (!animationsEnabled) {
         return false;
@@ -1455,19 +1462,19 @@ function useAnimationPlayback(input) {
       if (!group) {
         return false;
       }
-      playGroup(controller, group, buildPlaybackContext());
+      pptx.playGroup(controller, group, buildPlaybackContext());
       return true;
     },
     [animationsEnabled, buildPlaybackContext]
   );
-  const handleHoverEnd = useCallback((shapeId) => {
+  const handleHoverEnd = React19.useCallback((shapeId) => {
     const controller = controllerRef.current;
     if (!controller || !controller.hasHoverSequence(shapeId)) {
       return;
     }
     controller.resetHover(shapeId);
   }, []);
-  const seedSlideAnimations = useCallback(
+  const seedSlideAnimations = React19.useCallback(
     (slideIndex, options) => {
       clearPresentationTimers();
       setPresentationAnimations([]);
@@ -1493,7 +1500,7 @@ function useAnimationPlayback(input) {
     },
     [animationsEnabled, clearPresentationTimers, resetSlideTimeline]
   );
-  const startSlideAnimations = useCallback(
+  const startSlideAnimations = React19.useCallback(
     (slideIndex) => {
       if (!animationsEnabled || lastSeedCompletedRef.current) {
         return;
@@ -1511,7 +1518,7 @@ function useAnimationPlayback(input) {
     },
     [animationsEnabled, slides, buildPlaybackContext]
   );
-  const runPresentationEntranceAnimations = useCallback(
+  const runPresentationEntranceAnimations = React19.useCallback(
     (slideIndex, options) => {
       seedSlideAnimations(slideIndex, options);
       startSlideAnimations(slideIndex);
@@ -1536,22 +1543,22 @@ function useAnimationPlayback(input) {
     presentationTimersRef
   };
 }
-var AUDIENCE_HASH = PRESENTATION_HASH;
+var AUDIENCE_HASH = pptx.PRESENTATION_HASH;
 function parseAudienceNonce() {
-  return parseAudienceNonce$1();
+  return pptx.parseAudienceNonce();
 }
 function isAudienceTab() {
   return window.location.hash.startsWith(AUDIENCE_HASH);
 }
 function usePresenterWindow(input) {
   const { isPresenterMode, content, snapshot } = input;
-  const contentRef = useRef(content);
+  const contentRef = React19.useRef(content);
   contentRef.current = content;
-  const onHandoffErrorRef = useRef(input.onHandoffError);
+  const onHandoffErrorRef = React19.useRef(input.onHandoffError);
   onHandoffErrorRef.current = input.onHandoffError;
-  const [session] = useState(
-    () => createPresenterSessionController({
-      ...presenterSessionHostDeps(input.presenterSession),
+  const [session] = React19.useState(
+    () => pptx.createPresenterSessionController({
+      ...pptx.presenterSessionHostDeps(input.presenterSession),
       getSource: () => contentRef.current,
       onHandoffError: (error) => {
         const report = onHandoffErrorRef.current;
@@ -1561,22 +1568,22 @@ function usePresenterWindow(input) {
     })
   );
   const { audienceOpen } = useController(session);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (isPresenterMode) {
       session.setSnapshot(snapshot);
     }
   }, [session, snapshot, isPresenterMode]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!isPresenterMode) {
       session.closeAudience();
     }
   }, [session, isPresenterMode]);
-  useEffect(() => () => session.dispose(), [session]);
+  React19.useEffect(() => () => session.dispose(), [session]);
   return {
     openAudienceWindow: session.openAudience,
     closeAudienceWindow: session.closeAudience,
-    isAudienceWindowOpen: useCallback(() => audienceOpen, [audienceOpen]),
-    syncSlideToAudience: useCallback(
+    isAudienceWindowOpen: React19.useCallback(() => audienceOpen, [audienceOpen]),
+    syncSlideToAudience: React19.useCallback(
       (slideIndex) => session.updateSnapshot({ slideIndex }),
       [session]
     ),
@@ -1593,8 +1600,8 @@ function useAudienceMode(input) {
     onSnapshot,
     onPresenterEnded
   } = input;
-  const initialised = useRef(false);
-  useEffect(() => {
+  const initialised = React19.useRef(false);
+  React19.useEffect(() => {
     if (!isAudienceTab()) {
       return;
     }
@@ -1616,22 +1623,22 @@ function useAudienceMode(input) {
       document.removeEventListener("keydown", requestAudienceFullscreen);
     };
   }, [containerRef, onSetMode]);
-  const handlersRef = useRef({ onSetActiveSlideIndex, onSnapshot, onPresenterEnded });
-  const presenterSessionRef = useRef(input.presenterSession);
+  const handlersRef = React19.useRef({ onSetActiveSlideIndex, onSnapshot, onPresenterEnded });
+  const presenterSessionRef = React19.useRef(input.presenterSession);
   handlersRef.current = { onSetActiveSlideIndex, onSnapshot, onPresenterEnded };
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!isAudienceTab()) {
       return;
     }
-    const session = createPresenterSessionController({
-      ...presenterSessionHostDeps(presenterSessionRef.current),
+    const session = pptx.createPresenterSessionController({
+      ...pptx.presenterSessionHostDeps(presenterSessionRef.current),
       onAudienceSnapshot: (snapshot) => handlersRef.current.onSnapshot?.(snapshot),
       onAudienceSlide: (index) => handlersRef.current.onSetActiveSlideIndex(index),
       // Never fall back to edit mode: a tab the browser refuses to close
       // would otherwise show the full editing chrome to the room. Raise the
       // end-of-slide-show screen instead.
       onAudienceExit: () => {
-        if (endAudienceDisplay(window)) {
+        if (pptx.endAudienceDisplay(window)) {
           handlersRef.current.onPresenterEnded?.();
         }
       }
@@ -1641,7 +1648,7 @@ function useAudienceMode(input) {
   }, []);
 }
 function usePresentationKeyboard(input) {
-  const wheelBufferRef = useRef(createWheelStepBuffer());
+  const wheelBufferRef = React19.useRef(pptx.createWheelStepBuffer());
   const {
     mode,
     movePresentationSlide,
@@ -1660,14 +1667,14 @@ function usePresentationKeyboard(input) {
     onToggleWhiteScreen,
     finishRehearsal
   } = input;
-  const keyBufferRef = useRef(createPresentationKeyBuffer());
+  const keyBufferRef = React19.useRef(pptx.createPresentationKeyBuffer());
   useIsomorphicLayoutEffect(() => {
-    if (mode !== "present" || !acceptsPresentationInput()) {
-      keyBufferRef.current = createPresentationKeyBuffer();
+    if (mode !== "present" || !pptx.acceptsPresentationInput()) {
+      keyBufferRef.current = pptx.createPresentationKeyBuffer();
       return;
     }
     const handleKeyDown = (event) => {
-      const mapped = mapPresentationKey(event, keyBufferRef.current);
+      const mapped = pptx.mapPresentationKey(event, keyBufferRef.current);
       if (mapped.action === "none") {
         return;
       }
@@ -1684,12 +1691,12 @@ function usePresentationKeyboard(input) {
           movePresentationSlide(-1);
           return;
         case "first": {
-          const first = firstShowSlideIndex(showSlideIndexes);
+          const first = pptx.firstShowSlideIndex(showSlideIndexes);
           navigateToSlide(first ?? 0);
           return;
         }
         case "last": {
-          const last = lastShowSlideIndex(showSlideIndexes);
+          const last = pptx.lastShowSlideIndex(showSlideIndexes);
           navigateToSlide(last ?? Math.max(0, slideCount - 1));
           return;
         }
@@ -1730,10 +1737,10 @@ function usePresentationKeyboard(input) {
       }
     };
     const handleWheel = (event) => {
-      if (mode !== "present" || !acceptsPresentationInput()) {
+      if (mode !== "present" || !pptx.acceptsPresentationInput()) {
         return;
       }
-      const mapped = mapPresentationWheel(event, wheelBufferRef.current);
+      const mapped = pptx.mapPresentationWheel(event, wheelBufferRef.current);
       if (mapped.intent === "next-slide") {
         event.preventDefault();
         movePresentationSlide(1);
@@ -1775,15 +1782,15 @@ function useRehearsalTimings(input) {
     setPresentationStartTime,
     setPresenterMode
   } = input;
-  const [controller] = useState(
-    () => createPresentationRehearsalController()
+  const [controller] = React19.useState(
+    () => pptx.createPresentationRehearsalController()
   );
   const state = useController(controller);
-  const pendingRef = useRef(false);
-  useEffect(() => () => controller.dispose(), [controller]);
-  const saveRef = useRef(onSaveRehearsalTimings);
+  const pendingRef = React19.useRef(false);
+  React19.useEffect(() => () => controller.dispose(), [controller]);
+  const saveRef = React19.useRef(onSaveRehearsalTimings);
   saveRef.current = onSaveRehearsalTimings;
-  const enterRehearsalMode = useCallback(() => {
+  const enterRehearsalMode = React19.useCallback(() => {
     setPresenterMode(false);
     controller.discard();
     pendingRef.current = true;
@@ -1807,11 +1814,11 @@ function useRehearsalTimings(input) {
     totalElapsedMs: state.totalElapsedMs,
     moveRehearsal: controller.moveTo,
     finishRehearsal: controller.finish,
-    cancelRehearsal: useCallback(() => {
+    cancelRehearsal: React19.useCallback(() => {
       pendingRef.current = false;
       controller.discard();
     }, [controller]),
-    beginPendingRehearsal: useCallback(
+    beginPendingRehearsal: React19.useCallback(
       (slideIndex) => {
         if (pendingRef.current) {
           pendingRef.current = false;
@@ -1821,7 +1828,7 @@ function useRehearsalTimings(input) {
       [controller]
     ),
     dismissRehearsalSummary: controller.discard,
-    saveRehearsalTimings: useCallback(
+    saveRehearsalTimings: React19.useCallback(
       () => saveRef.current?.({ ...controller.save() }),
       [controller]
     ),
@@ -1830,7 +1837,7 @@ function useRehearsalTimings(input) {
   };
 }
 function handlePresentationActionImpl(action, deps) {
-  runPresentationAction(
+  pptx.runPresentationAction(
     action,
     { slideCount: deps.slidesLength, ...deps.elementId ? { elementId: deps.elementId } : {} },
     {
@@ -1857,13 +1864,13 @@ function handlePresentationActionImpl(action, deps) {
 function executeSlideTransition(nextSlideIndex, deps) {
   const incomingSlide = deps.slides[nextSlideIndex];
   const transition = deps.transitionOverride ?? (deps.reverse ? deps.slides[deps.currentSlideIndex]?.transition : incomingSlide?.transition);
-  const durationMs = deps.playTransition ? resolveTransitionDurationMs(transition) : 0;
+  const durationMs = deps.playTransition ? pptx.resolveTransitionDurationMs(transition) : 0;
   deps.clearPresentationTimers();
   deps.setPresentationSlideIndex(nextSlideIndex);
   deps.onSetActiveSlideIndex(nextSlideIndex);
   deps.setPresentationSlideVisible(true);
   deps.seedSlideAnimations(nextSlideIndex, { completed: deps.seedCompleted });
-  const soundAction = resolveTransitionSoundAction(transition);
+  const soundAction = pptx.resolveTransitionSoundAction(transition);
   if (soundAction.kind === "play" && deps.onPlayActionSound) {
     deps.onPlayActionSound(soundAction.soundPath, { loop: soundAction.loop });
   } else if (soundAction.kind === "stop" && deps.onStopActionSound) {
@@ -1921,13 +1928,13 @@ function useSlideNavigation(input) {
     onRunProgram,
     zoomExcursionRef
   } = input;
-  const scheduleAutoAdvanceForSlide = useCallback(
+  const scheduleAutoAdvanceForSlide = React19.useCallback(
     (slideIndex) => {
-      autoAdvanceTimer.schedule(resolveAutoAdvanceDelayMs(slides[slideIndex], { useTimings }));
+      autoAdvanceTimer.schedule(pptx.resolveAutoAdvanceDelayMs(slides[slideIndex], { useTimings }));
     },
     [slides, autoAdvanceTimer, useTimings]
   );
-  const movePresentationSlide = useCallback(
+  const movePresentationSlide = React19.useCallback(
     (direction, trigger = "explicit") => {
       const showOrder = visibleSlideIndexes.length > 0 ? visibleSlideIndexes : slides.map((_slide, slideIndex) => slideIndex);
       const current = presentationSlideIndex;
@@ -1952,7 +1959,7 @@ function useSlideNavigation(input) {
         ...options
       });
       if (direction === -1) {
-        const step2 = resolveShowBackward({
+        const step2 = pptx.resolveShowBackward({
           currentIndex: current,
           showOrder,
           endOfShow: false,
@@ -1963,7 +1970,7 @@ function useSlideNavigation(input) {
         }
         return;
       }
-      const step = resolveShowForward({
+      const step = pptx.resolveShowForward({
         currentIndex: current,
         currentSlide: slides[current],
         showOrder,
@@ -2027,7 +2034,7 @@ function useSlideNavigation(input) {
       zoomExcursionRef
     ]
   );
-  const navigateToSlide = useCallback(
+  const navigateToSlide = React19.useCallback(
     (targetIndex, transitionOverride) => {
       if (targetIndex < 0 || targetIndex >= slides.length) {
         return;
@@ -2079,7 +2086,7 @@ function useSlideNavigation(input) {
       setTransitionOverlay
     ]
   );
-  const handlePresentationAction = useCallback(
+  const handlePresentationAction = React19.useCallback(
     (action, elementId) => {
       handlePresentationActionImpl(action, {
         elementId,
@@ -2121,17 +2128,17 @@ function useSlideNavigation(input) {
 }
 function useZoomNavigation(input) {
   const { slides, navigateToSlide, zoomExcursionRef } = input;
-  const handleZoomClick = useCallback(
+  const handleZoomClick = React19.useCallback(
     (target, returnSlideIndex) => {
-      zoomExcursionRef.current = beginZoomExcursion(target, returnSlideIndex, slides);
+      zoomExcursionRef.current = pptx.beginZoomExcursion(target, returnSlideIndex, slides);
       navigateToSlide(
         target.targetSlideIndex,
-        buildZoomTransitionOverride(target.transitionDurationMs)
+        pptx.buildZoomTransitionOverride(target.transitionDurationMs)
       );
     },
     [navigateToSlide, slides, zoomExcursionRef]
   );
-  const clearZoomReturn = useCallback(() => {
+  const clearZoomReturn = React19.useCallback(() => {
     zoomExcursionRef.current = void 0;
   }, [zoomExcursionRef]);
   return {
@@ -2148,7 +2155,7 @@ function createCustomShowRunner(deps) {
         return;
       }
       origin = returnAfter ? { showId: deps.getActiveCustomShowId(), slideIndex: deps.getPresentationSlideIndex() } : null;
-      const first = firstShowSlideIndex(resolveShowSlideIndexes(deps.getSlides(), target));
+      const first = pptx.firstShowSlideIndex(pptx.resolveShowSlideIndexes(deps.getSlides(), target));
       deps.setActiveCustomShowId(customShowId);
       if (first !== void 0) {
         deps.navigateToSlide(first);
@@ -2167,9 +2174,9 @@ function createCustomShowRunner(deps) {
   };
 }
 function useCustomShowRunner(deps) {
-  const depsRef = useRef(deps);
+  const depsRef = React19.useRef(deps);
   depsRef.current = deps;
-  const runnerRef = useRef(null);
+  const runnerRef = React19.useRef(null);
   runnerRef.current ??= createCustomShowRunner({
     getSlides: () => depsRef.current.getSlides(),
     getCustomShows: () => depsRef.current.getCustomShows(),
@@ -2195,8 +2202,8 @@ function usePresentationActionExtensions(input) {
     setEndOfShowVisible,
     onAddRunProgramNotice
   } = input;
-  const navigateToSlideRef = useRef(null);
-  const navigateToSlideViaRef = useCallback((index) => {
+  const navigateToSlideRef = React19.useRef(null);
+  const navigateToSlideViaRef = React19.useCallback((index) => {
     navigateToSlideRef.current?.(index);
   }, []);
   const customShowRunner = useCustomShowRunner({
@@ -2207,49 +2214,49 @@ function usePresentationActionExtensions(input) {
     navigateToSlide: navigateToSlideViaRef,
     getPresentationSlideIndex: () => presentationSlideIndex
   });
-  const previousSlideRef = useRef(presentationSlideIndex);
-  const lastViewedSlideRef = useRef(null);
-  useEffect(() => {
+  const previousSlideRef = React19.useRef(presentationSlideIndex);
+  const lastViewedSlideRef = React19.useRef(null);
+  React19.useEffect(() => {
     lastViewedSlideRef.current = previousSlideRef.current;
     previousSlideRef.current = presentationSlideIndex;
   }, [presentationSlideIndex]);
-  const onCustomShow = useCallback(
+  const onCustomShow = React19.useCallback(
     (customShowId, returnAfter) => {
       customShowRunner.runCustomShow(customShowId, returnAfter);
     },
     [customShowRunner]
   );
-  const onLastViewed = useCallback(() => {
+  const onLastViewed = React19.useCallback(() => {
     const previous = lastViewedSlideRef.current;
     if (previous !== null) {
       navigateToSlideViaRef(previous);
     }
   }, [navigateToSlideViaRef]);
-  const onOpenFile = useCallback((target) => {
-    safeOpenUrl(target);
+  const onOpenFile = React19.useCallback((target) => {
+    pptx.safeOpenUrl(target);
   }, []);
-  const onOpenPresentation = useCallback((target) => {
-    safeOpenUrl(target);
+  const onOpenPresentation = React19.useCallback((target) => {
+    pptx.safeOpenUrl(target);
   }, []);
-  const onRunProgram = useCallback(
+  const onRunProgram = React19.useCallback(
     (target) => {
-      onAddRunProgramNotice?.(buildRunProgramNotice(target));
+      onAddRunProgramNotice?.(pptx.buildRunProgramNotice(target));
     },
     [onAddRunProgramNotice]
   );
-  const onPlayMedia = useCallback(
+  const onPlayMedia = React19.useCallback(
     (elementId) => {
-      toggleStageElementMedia(containerRef.current, elementId);
+      pptx.toggleStageElementMedia(containerRef.current, elementId);
     },
     [containerRef]
   );
-  const onOleVerb = useCallback(
+  const onOleVerb = React19.useCallback(
     (verb, elementId) => {
-      const target = resolveOleVerbTarget(slides[presentationSlideIndex], elementId, verb);
+      const target = pptx.resolveOleVerbTarget(slides[presentationSlideIndex], elementId, verb);
       if (!target) {
         return;
       }
-      openOrDownloadPayload(
+      pptx.openOrDownloadPayload(
         target.url,
         target.fileName ?? "download",
         target.action === "download"
@@ -2257,7 +2264,7 @@ function usePresentationActionExtensions(input) {
     },
     [slides, presentationSlideIndex]
   );
-  const handleAdvancePastLastSlide = useCallback(() => {
+  const handleAdvancePastLastSlide = React19.useCallback(() => {
     if (customShowRunner.tryReturnFromCustomShow()) {
       return;
     }
@@ -2267,7 +2274,7 @@ function usePresentationActionExtensions(input) {
       onSetMode("edit");
     }
   }, [customShowRunner, endWithBlackSlide, onSetMode, setEndOfShowVisible]);
-  const bindNavigateToSlide = useCallback((navigateToSlide) => {
+  const bindNavigateToSlide = React19.useCallback((navigateToSlide) => {
     navigateToSlideRef.current = navigateToSlide;
   }, []);
   return {
@@ -2283,22 +2290,22 @@ function usePresentationActionExtensions(input) {
   };
 }
 function usePresenterConsole(slideIndex, active) {
-  const timerRef = useRef(createPresenterTimer());
-  const [snapshot, setSnapshot] = useState(() => createInitialPresentationSnapshot(slideIndex));
-  const patch = useCallback((value) => {
-    setSnapshot((current) => mergePresentationSnapshot(current, value));
+  const timerRef = React19.useRef(pptx.createPresenterTimer());
+  const [snapshot, setSnapshot] = React19.useState(() => pptx.createInitialPresentationSnapshot(slideIndex));
+  const patch = React19.useCallback((value) => {
+    setSnapshot((current) => pptx.mergePresentationSnapshot(current, value));
   }, []);
-  useEffect(() => patch({ slideIndex }), [patch, slideIndex]);
-  useEffect(() => {
+  React19.useEffect(() => patch({ slideIndex }), [patch, slideIndex]);
+  React19.useEffect(() => {
     if (!active) {
       return;
     }
-    timerRef.current = resetPresenterTimer();
+    timerRef.current = pptx.resetPresenterTimer();
     patch({ paused: false, elapsedMs: 0 });
     const timer = window.setInterval(() => {
       patch({
         paused: timerRef.current.paused,
-        elapsedMs: presenterElapsed(timerRef.current)
+        elapsedMs: pptx.presenterElapsed(timerRef.current)
       });
     }, 1e3);
     return () => window.clearInterval(timer);
@@ -2308,19 +2315,19 @@ function usePresenterConsole(slideIndex, active) {
     applyAudienceSnapshot: setSnapshot,
     setBlackout: (blackout) => patch({ blackout }),
     toggleTimer: () => {
-      timerRef.current = togglePresenterTimer(timerRef.current);
+      timerRef.current = pptx.togglePresenterTimer(timerRef.current);
       patch({
         paused: timerRef.current.paused,
-        elapsedMs: presenterElapsed(timerRef.current)
+        elapsedMs: pptx.presenterElapsed(timerRef.current)
       });
     },
     resetTimer: () => {
-      timerRef.current = resetPresenterTimer();
+      timerRef.current = pptx.resetPresenterTimer();
       patch({ paused: false, elapsedMs: 0 });
     },
     stepZoom: (direction) => setSnapshot(
-      (current) => mergePresentationSnapshot(current, {
-        zoom: stepPresenterZoom(
+      (current) => pptx.mergePresentationSnapshot(current, {
+        zoom: pptx.stepPresenterZoom(
           current.zoom ?? { scale: 1, originX: 0.5, originY: 0.5 },
           direction
         )
@@ -2334,13 +2341,13 @@ function usePresenterConsole(slideIndex, active) {
 }
 function useShowAutoAdvance(input) {
   const { presenting, slide, useTimings, endOfShow, rehearsing } = input;
-  const [paused, setPaused] = useState(false);
-  const advanceRef = useRef(() => void 0);
-  const [timer] = useState(() => new ShowAutoAdvanceTimer(() => advanceRef.current()));
+  const [paused, setPaused] = React19.useState(false);
+  const advanceRef = React19.useRef(() => void 0);
+  const [timer] = React19.useState(() => new pptx.ShowAutoAdvanceTimer(() => advanceRef.current()));
   const context = { slide, useTimings, endOfShow: endOfShow || rehearsing, paused };
-  const contextRef = useRef(context);
+  const contextRef = React19.useRef(context);
   contextRef.current = context;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!presenting) {
       return;
     }
@@ -2350,18 +2357,18 @@ function useShowAutoAdvance(input) {
       setPaused(false);
     };
   }, [presenting, timer]);
-  const toggle = useCallback(() => {
-    const next = toggleShowAutoAdvance(contextRef.current);
+  const toggle = React19.useCallback(() => {
+    const next = pptx.toggleShowAutoAdvance(contextRef.current);
     timer.setPaused(next);
     setPaused(next);
   }, [timer]);
-  const bindAdvance = useCallback((advance) => {
+  const bindAdvance = React19.useCallback((advance) => {
     advanceRef.current = advance;
   }, []);
   return {
     timer,
     bindAdvance,
-    state: presenting ? showAutoAdvanceState(context) : void 0,
+    state: presenting ? pptx.showAutoAdvanceState(context) : void 0,
     toggle
   };
 }
@@ -2400,17 +2407,17 @@ function usePresentationMode(input) {
     presenterSession,
     onPresenterSessionError
   } = input;
-  const [presentationSlideIndex, setPresentationSlideIndex] = useState(0);
-  const [presentationSlideVisible, setPresentationSlideVisible] = useState(true);
-  const [transitionOverlay, setTransitionOverlay] = useState(null);
-  const handleTransitionOverlayComplete = useCallback(() => {
+  const [presentationSlideIndex, setPresentationSlideIndex] = React19.useState(0);
+  const [presentationSlideVisible, setPresentationSlideVisible] = React19.useState(true);
+  const [transitionOverlay, setTransitionOverlay] = React19.useState(null);
+  const handleTransitionOverlayComplete = React19.useCallback(() => {
     setTransitionOverlay(null);
   }, []);
-  const [presenterMode, setPresenterMode] = useState(false);
-  const [allSlidesOpen, setAllSlidesOpen] = useState(false);
-  const [endOfShowVisible, setEndOfShowVisible] = useState(false);
-  const [presentationStartTime, setPresentationStartTime] = useState(null);
-  const showGuard = useMemo(() => createPresenterShowGuard(), []);
+  const [presenterMode, setPresenterMode] = React19.useState(false);
+  const [allSlidesOpen, setAllSlidesOpen] = React19.useState(false);
+  const [endOfShowVisible, setEndOfShowVisible] = React19.useState(false);
+  const [presentationStartTime, setPresentationStartTime] = React19.useState(null);
+  const showGuard = React19.useMemo(() => pptx.createPresenterShowGuard(), []);
   const {
     presentationAnimations,
     presentationElementStates,
@@ -2465,16 +2472,16 @@ function usePresentationMode(input) {
     rehearsing
   });
   const autoAdvanceTimer = autoAdvance.timer;
-  const clearPresentationTimers = useCallback(() => {
+  const clearPresentationTimers = React19.useCallback(() => {
     clearPlayback();
     autoAdvanceTimer.schedule(void 0);
   }, [clearPlayback, autoAdvanceTimer]);
-  const beginPendingRehearsalRef = useRef(beginPendingRehearsal);
+  const beginPendingRehearsalRef = React19.useRef(beginPendingRehearsal);
   beginPendingRehearsalRef.current = beginPendingRehearsal;
-  useEffect(() => {
+  React19.useEffect(() => {
     moveRehearsal(presentationSlideIndex);
   }, [moveRehearsal, presentationSlideIndex]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (mode !== "present") {
       setPresenterMode(false);
     }
@@ -2491,7 +2498,7 @@ function usePresentationMode(input) {
     setEndOfShowVisible,
     onAddRunProgramNotice
   });
-  const zoomExcursionRef = useRef(void 0);
+  const zoomExcursionRef = React19.useRef(void 0);
   const {
     movePresentationSlide: moveNavigationSlide,
     navigateToSlide,
@@ -2530,9 +2537,9 @@ function usePresentationMode(input) {
   });
   actionExtensions.bindNavigateToSlide(navigateToSlide);
   autoAdvance.bindAdvance(() => moveNavigationSlide(1));
-  const movePresentationSlide = useCallback(
+  const movePresentationSlide = React19.useCallback(
     (direction, trigger = "explicit") => {
-      if (!acceptsPresentationInput()) {
+      if (!pptx.acceptsPresentationInput()) {
         return;
       }
       if (endOfShowVisible) {
@@ -2562,13 +2569,13 @@ function usePresentationMode(input) {
     navigateToSlide,
     zoomExcursionRef
   });
-  useEffect(() => {
+  React19.useEffect(() => {
     if (mode !== "present") {
       clearZoomReturn();
     }
   }, [mode, clearZoomReturn]);
-  const openAllSlides = useCallback(() => setAllSlidesOpen(true), []);
-  const closeAllSlides = useCallback(() => setAllSlidesOpen(false), []);
+  const openAllSlides = React19.useCallback(() => setAllSlidesOpen(true), []);
+  const closeAllSlides = React19.useCallback(() => setAllSlidesOpen(false), []);
   const presenterConsole = usePresenterConsole(presentationSlideIndex, mode === "present");
   const {
     openAudienceWindow,
@@ -2598,7 +2605,7 @@ function usePresentationMode(input) {
     onPresenterEnded: () => setEndOfShowVisible(true),
     presenterSession
   });
-  const enterPresentMode = useCallback(() => {
+  const enterPresentMode = React19.useCallback(() => {
     setPresenterMode(false);
     cancelRehearsal();
     setPresentationStartTime(Date.now());
@@ -2612,20 +2619,20 @@ function usePresentationMode(input) {
     }
     onSetMode("present");
   }, [containerRef, onSetMode, cancelRehearsal]);
-  const enterPresentModeFromBeginning = useCallback(() => {
-    const first = firstShowSlideIndex(visibleSlideIndexes);
+  const enterPresentModeFromBeginning = React19.useCallback(() => {
+    const first = pptx.firstShowSlideIndex(visibleSlideIndexes);
     if (first !== void 0) {
       onSetActiveSlideIndex(first);
     }
     enterPresentMode();
   }, [visibleSlideIndexes, onSetActiveSlideIndex, enterPresentMode]);
-  const enterPresenterView = useCallback(() => {
+  const enterPresenterView = React19.useCallback(() => {
     setPresenterMode(true);
     cancelRehearsal();
     setPresentationStartTime(Date.now());
     onSetMode("present");
   }, [onSetMode, cancelRehearsal]);
-  const togglePresenterView = useCallback(() => {
+  const togglePresenterView = React19.useCallback(() => {
     if (!presenterMode) {
       showGuard.expectAudienceBounce();
       try {
@@ -2673,27 +2680,27 @@ function usePresentationMode(input) {
     ),
     finishRehearsal
   });
-  const runEntranceAnimationsRef = useRef(runPresentationEntranceAnimations);
+  const runEntranceAnimationsRef = React19.useRef(runPresentationEntranceAnimations);
   runEntranceAnimationsRef.current = runPresentationEntranceAnimations;
-  const scheduleAutoAdvanceRef = useRef(scheduleAutoAdvanceForSlide);
+  const scheduleAutoAdvanceRef = React19.useRef(scheduleAutoAdvanceForSlide);
   scheduleAutoAdvanceRef.current = scheduleAutoAdvanceForSlide;
-  const activeSlideIndexRef = useRef(activeSlideIndex);
+  const activeSlideIndexRef = React19.useRef(activeSlideIndex);
   activeSlideIndexRef.current = activeSlideIndex;
-  const visibleSlideIndexesRef = useRef(visibleSlideIndexes);
+  const visibleSlideIndexesRef = React19.useRef(visibleSlideIndexes);
   visibleSlideIndexesRef.current = visibleSlideIndexes;
-  const onSetActiveSlideIndexRef = useRef(onSetActiveSlideIndex);
+  const onSetActiveSlideIndexRef = React19.useRef(onSetActiveSlideIndex);
   onSetActiveSlideIndexRef.current = onSetActiveSlideIndex;
-  const clearPlaybackRef = useRef(clearPlayback);
+  const clearPlaybackRef = React19.useRef(clearPlayback);
   clearPlaybackRef.current = clearPlayback;
-  const rearmAutoAdvanceRef = useRef(() => void 0);
+  const rearmAutoAdvanceRef = React19.useRef(() => void 0);
   rearmAutoAdvanceRef.current = () => autoAdvanceTimer.rearm(
-    resolveAutoAdvanceDelayMs(slides[presentationSlideIndex], { useTimings })
+    pptx.resolveAutoAdvanceDelayMs(slides[presentationSlideIndex], { useTimings })
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     if (mode !== "present") {
       return;
     }
-    return attachPresentationVisibilityPause({
+    return pptx.attachPresentationVisibilityPause({
       root: containerRef.current ?? void 0,
       onHidden: () => {
         clearPlaybackRef.current();
@@ -2702,9 +2709,9 @@ function usePresentationMode(input) {
       onVisible: () => rearmAutoAdvanceRef.current()
     });
   }, [mode, containerRef, autoAdvanceTimer]);
-  useLayoutEffect(() => {
+  React19.useLayoutEffect(() => {
     if (mode === "present") {
-      const idx = presentationEntrySlideIndex(
+      const idx = pptx.presentationEntrySlideIndex(
         activeSlideIndexRef.current,
         visibleSlideIndexesRef.current
       );
@@ -2720,7 +2727,7 @@ function usePresentationMode(input) {
     }
     setEndOfShowVisible(false);
   }, [mode]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (mode !== "present") {
       return;
     }
@@ -2734,7 +2741,7 @@ function usePresentationMode(input) {
       }
     };
   }, [mode]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (mode !== "present") {
       return;
     }
@@ -2759,7 +2766,7 @@ function usePresentationMode(input) {
       document.removeEventListener("fullscreenchange", handleFullscreenChange);
     };
   }, [mode, onSetMode, presenterMode, finishRehearsal, showGuard]);
-  useEffect(() => {
+  React19.useEffect(() => {
     const timersRef = presentationTimersRef;
     return () => {
       timersRef.current.forEach((timer) => {
@@ -2767,24 +2774,24 @@ function usePresentationMode(input) {
       });
     };
   }, [presentationTimersRef]);
-  const morphPlan = useMemo(() => {
+  const morphPlan = React19.useMemo(() => {
     if (!transitionOverlay || transitionOverlay.transition.type !== "morph") {
       return void 0;
     }
     const painted = (index) => {
       const slide = slides[index];
-      return slide && slideWithTemplateElements(slide, templateElementsBySlideId?.[slide.id]);
+      return slide && pptx.slideWithTemplateElements(slide, templateElementsBySlideId?.[slide.id]);
     };
-    return buildMorphTransitionPlan(
+    return pptx.buildMorphTransitionPlan(
       painted(transitionOverlay.outgoingSlideIndex),
       painted(transitionOverlay.incomingSlideIndex),
       transitionOverlay.durationMs,
-      morphOptionToMode(transitionOverlay.transition.morphOption),
+      pptx.morphOptionToMode(transitionOverlay.transition.morphOption),
       // A turning flip is seen from the slide's centre (shared `morph-flip-turn`).
       canvasSize ? { slideSize: canvasSize } : {}
     );
   }, [transitionOverlay, slides, templateElementsBySlideId, canvasSize]);
-  const morphedElementStates = useMemo(() => {
+  const morphedElementStates = React19.useMemo(() => {
     if (!morphPlan || morphPlan.incomingAnimations.size === 0) {
       return presentationElementStates;
     }
@@ -2798,11 +2805,11 @@ function usePresentationMode(input) {
     }
     return merged;
   }, [morphPlan, presentationElementStates]);
-  const morphedKeyframesCss = useMemo(() => {
+  const morphedKeyframesCss = React19.useMemo(() => {
     if (!morphPlan) {
       return presentationKeyframesCss;
     }
-    const imageRules = buildMorphAnimationRules(morphPlan, "", "incoming", "image");
+    const imageRules = pptx.buildMorphAnimationRules(morphPlan, "", "incoming", "image");
     return `${presentationKeyframesCss ?? ""}
 ${morphPlan.keyframesCss}
 ${imageRules}`;
@@ -2870,11 +2877,11 @@ ${imageRules}`;
 }
 function usePresentationAnnotations(input) {
   const { isActive, activeSlideIndex, popupToolbarEnabled = true } = input;
-  const [ink] = useState(() => createPresentationInkController());
+  const [ink] = React19.useState(() => pptx.createPresentationInkController());
   const state = useController(ink);
-  useEffect(() => ink.setSlide(activeSlideIndex), [ink, activeSlideIndex]);
-  useEffect(() => () => ink.dispose(), [ink]);
-  useEffect(() => {
+  React19.useEffect(() => ink.setSlide(activeSlideIndex), [ink, activeSlideIndex]);
+  React19.useEffect(() => () => ink.dispose(), [ink]);
+  React19.useEffect(() => {
     if (!isActive) {
       ink.reset();
       return;
@@ -2886,7 +2893,7 @@ function usePresentationAnnotations(input) {
     window.addEventListener("mousemove", reveal);
     return () => window.removeEventListener("mousemove", reveal);
   }, [ink, isActive, popupToolbarEnabled]);
-  const whenActive = useCallback(
+  const whenActive = React19.useCallback(
     (action) => (x, y) => {
       if (isActive) {
         action(x, y);
@@ -2894,14 +2901,14 @@ function usePresentationAnnotations(input) {
     },
     [isActive]
   );
-  const allSlideAnnotations = useMemo(
-    () => presentationInkBySlide(state),
+  const allSlideAnnotations = React19.useMemo(
+    () => pptx.presentationInkBySlide(state),
     [state]
   );
-  const annotationStrokes = useMemo(() => presentationInkOnSlide(state), [state]);
+  const annotationStrokes = React19.useMemo(() => pptx.presentationInkOnSlide(state), [state]);
   return {
     presentationTool: state.tool,
-    setPresentationTool: useCallback(
+    setPresentationTool: React19.useCallback(
       (tool) => {
         if (isActive) {
           ink.toggleTool(tool);
@@ -2909,7 +2916,7 @@ function usePresentationAnnotations(input) {
       },
       [ink, isActive]
     ),
-    selectPresentationTool: useCallback(
+    selectPresentationTool: React19.useCallback(
       (tool) => {
         if (isActive) {
           ink.setTool(tool);
@@ -2928,7 +2935,7 @@ function usePresentationAnnotations(input) {
     setToolbarVisible: ink.setToolbarVisible,
     inkMarkupVisible: state.markupVisible,
     setInkMarkupVisible: ink.setMarkupVisible,
-    handlePointerDown: useMemo(
+    handlePointerDown: React19.useMemo(
       () => whenActive((x, y) => {
         if (state.tool === "pen" || state.tool === "highlighter") {
           ink.pointerDown({ x, y });
@@ -2936,7 +2943,7 @@ function usePresentationAnnotations(input) {
       }),
       [ink, state.tool, whenActive]
     ),
-    handlePointerMove: useMemo(
+    handlePointerMove: React19.useMemo(
       () => whenActive((x, y) => {
         if (ink.getSnapshot().current) {
           ink.pointerMove({ x, y });
@@ -2945,7 +2952,7 @@ function usePresentationAnnotations(input) {
       [ink, whenActive]
     ),
     handlePointerUp: ink.pointerUp,
-    handleLaserMove: useMemo(
+    handleLaserMove: React19.useMemo(
       () => whenActive((x, y) => {
         if (ink.getSnapshot().tool === "laser") {
           ink.pointerMove({ x, y });
@@ -2955,7 +2962,7 @@ function usePresentationAnnotations(input) {
     ),
     handleLaserLeave: ink.pointerLeave,
     clearAnnotations: ink.clearSlide,
-    eraseAtPoint: useMemo(() => whenActive((x, y) => ink.eraseAt({ x, y })), [ink, whenActive]),
+    eraseAtPoint: React19.useMemo(() => whenActive((x, y) => ink.eraseAt({ x, y })), [ink, whenActive]),
     allSlideAnnotations,
     hasAnyAnnotations: state.strokes.length > 0,
     clearAllAnnotations: ink.clearAll
@@ -2969,10 +2976,10 @@ function useFindReplace({
   onMarkDirty,
   keyboard
 }) {
-  const latest = useRef({ slides, onShowMatch, onUpdateSlides, onMarkDirty });
+  const latest = React19.useRef({ slides, onShowMatch, onUpdateSlides, onMarkDirty });
   latest.current = { slides, onShowMatch, onUpdateSlides, onMarkDirty };
-  const [actions] = useState(
-    () => createFindReplaceController({
+  const [actions] = React19.useState(
+    () => pptx.createFindReplaceController({
       slides: () => latest.current.slides,
       commit: (next) => {
         latest.current.onUpdateSlides(() => next);
@@ -2982,10 +2989,10 @@ function useFindReplace({
     })
   );
   const { open: findReplaceOpen, session } = useController(actions);
-  useEffect(() => {
+  React19.useEffect(() => {
     actions.slidesChanged();
   }, [slides, actions]);
-  const handlers = useMemo(
+  const handlers = React19.useMemo(
     () => ({
       setFindReplaceOpen: actions.setOpen,
       setFindQuery: (query) => actions.search({ query }),
@@ -3005,13 +3012,13 @@ function useFindReplace({
     }),
     [actions]
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     const handler = (event) => {
-      const { action } = mapCustomizedEditorKey(
+      const { action } = pptx.mapCustomizedEditorKey(
         event,
         {
           canEdit: mode === "edit",
-          isTextInputTarget: isEditorTextInputTarget(event.target)
+          isTextInputTarget: pptx.isEditorTextInputTarget(event.target)
         },
         keyboard
       );
@@ -3037,9 +3044,9 @@ function useFindReplace({
   };
 }
 function useModalDismissDrag(onClose, threshold = 120) {
-  const [dragY, setDragY] = useState(0);
-  const startRef = useRef(null);
-  const onPointerDown = useCallback((e) => {
+  const [dragY, setDragY] = React19.useState(0);
+  const startRef = React19.useRef(null);
+  const onPointerDown = React19.useCallback((e) => {
     if (e.pointerType === "mouse") {
       return;
     }
@@ -3049,13 +3056,13 @@ function useModalDismissDrag(onClose, threshold = 120) {
     startRef.current = e.clientY;
     e.target.setPointerCapture?.(e.pointerId);
   }, []);
-  const onPointerMove = useCallback((e) => {
+  const onPointerMove = React19.useCallback((e) => {
     if (startRef.current === null) {
       return;
     }
     setDragY(Math.max(0, e.clientY - startRef.current));
   }, []);
-  const onPointerUp = useCallback(
+  const onPointerUp = React19.useCallback(
     (e) => {
       if (startRef.current === null) {
         return;
@@ -3076,10 +3083,10 @@ function useModalDismissDrag(onClose, threshold = 120) {
   };
 }
 function useComments(input) {
-  const latest = useRef(input);
+  const latest = React19.useRef(input);
   latest.current = input;
-  const [controller] = useState(
-    () => createCommentsPanelController({
+  const [controller] = React19.useState(
+    () => pptx.createCommentsPanelController({
       slides: () => latest.current.slides,
       canEdit: () => latest.current.canEdit,
       authorName: () => latest.current.userName ?? "You",
@@ -3091,10 +3098,10 @@ function useComments(input) {
     })
   );
   const state = useController(controller);
-  useEffect(() => {
+  React19.useEffect(() => {
     controller.pruneDrafts();
   }, [controller, input.slides]);
-  const handlers = useMemo(
+  const handlers = React19.useMemo(
     () => ({
       handleCommentDraftChange: controller.setDraft,
       handleAddSlideComment: (slideIndex) => {
@@ -3141,7 +3148,7 @@ function buildElementLookup(templateElements, slideElements) {
   for (const el of slideElements) {
     map.set(el.id, el);
   }
-  for (const [id, member] of slideSpaceMembers(slideElements)) {
+  for (const [id, member] of pptx.slideSpaceMembers(slideElements)) {
     if (!map.has(id)) {
       map.set(id, member);
     }
@@ -3183,26 +3190,26 @@ function useDerivedElementState(input) {
     handoutMaster
   } = input;
   const activeSlide = slides[activeSlideIndex];
-  const templateElements = useMemo(() => {
+  const templateElements = React19.useMemo(() => {
     if (!activeSlide) {
       return [];
     }
     return [
-      ...visibleTemplateElements(activeSlide, templateElementsBySlideId[activeSlide.id] ?? [])
+      ...pptx.visibleTemplateElements(activeSlide, templateElementsBySlideId[activeSlide.id] ?? [])
     ];
   }, [activeSlide, templateElementsBySlideId]);
   const activeMaster = slideMasters[activeMasterIndex];
-  const activeLayout = useMemo(
+  const activeLayout = React19.useMemo(
     () => resolveActiveLayout(activeMaster, activeLayoutIndex),
     [activeMaster, activeLayoutIndex]
   );
-  const masterViewElements = useMemo(
+  const masterViewElements = React19.useMemo(
     () => computeMasterViewElements(activeMaster, activeLayout),
     [activeMaster, activeLayout]
   );
-  const notesMasterElements = useMemo(() => notesMaster?.elements ?? [], [notesMaster]);
-  const handoutMasterElements = useMemo(() => handoutMaster?.elements ?? [], [handoutMaster]);
-  const elementLookup = useMemo(
+  const notesMasterElements = React19.useMemo(() => notesMaster?.elements ?? [], [notesMaster]);
+  const handoutMasterElements = React19.useMemo(() => handoutMaster?.elements ?? [], [handoutMaster]);
+  const elementLookup = React19.useMemo(
     () => buildElementLookup(
       [
         ...templateElements,
@@ -3214,18 +3221,18 @@ function useDerivedElementState(input) {
     ),
     [activeSlide, templateElements, masterViewElements, notesMasterElements, handoutMasterElements]
   );
-  const selectedElement = useMemo(() => {
+  const selectedElement = React19.useMemo(() => {
     if (!selectedElementId) {
       return null;
     }
     return elementLookup.get(selectedElementId) ?? null;
   }, [elementLookup, selectedElementId]);
-  const effectiveSelectedIds = useMemo(
+  const effectiveSelectedIds = React19.useMemo(
     () => computeEffectiveSelectedIds(selectedElementId, selectedElementIds),
     [selectedElementId, selectedElementIds]
   );
-  const selectedElementIdSet = useMemo(() => new Set(effectiveSelectedIds), [effectiveSelectedIds]);
-  const selectedElements = useMemo(
+  const selectedElementIdSet = React19.useMemo(() => new Set(effectiveSelectedIds), [effectiveSelectedIds]);
+  const selectedElements = React19.useMemo(
     () => effectiveSelectedIds.map((id) => elementLookup.get(id)).filter(Boolean),
     [effectiveSelectedIds, elementLookup]
   );
@@ -3245,15 +3252,15 @@ function useDerivedElementState(input) {
   };
 }
 function useEditPointsState() {
-  const [editPointsElementId, setEditPointsElementId] = useState(null);
-  const [activeFreeformTool, setActiveFreeformTool] = useState(null);
-  const enterEditPoints = useCallback((id) => {
+  const [editPointsElementId, setEditPointsElementId] = React19.useState(null);
+  const [activeFreeformTool, setActiveFreeformTool] = React19.useState(null);
+  const enterEditPoints = React19.useCallback((id) => {
     setEditPointsElementId(id);
     if (id) {
       setActiveFreeformTool(null);
     }
   }, []);
-  const armFreeformTool = useCallback((tool) => {
+  const armFreeformTool = React19.useCallback((tool) => {
     setActiveFreeformTool(tool);
     if (tool) {
       setEditPointsElementId(null);
@@ -3267,11 +3274,11 @@ function useEditPointsState() {
   };
 }
 function useInlineEditingState(onTextChange) {
-  const inlineEditingElementIdRef = useRef(null);
-  const inlineEditingTextRef = useRef("");
-  const inlineEditingSnapshotRef = useRef(void 0);
-  const inlineEditingReaderRef = useRef(void 0);
-  const registerInlineEditReader = useCallback(
+  const inlineEditingElementIdRef = React19.useRef(null);
+  const inlineEditingTextRef = React19.useRef("");
+  const inlineEditingSnapshotRef = React19.useRef(void 0);
+  const inlineEditingReaderRef = React19.useRef(void 0);
+  const registerInlineEditReader = React19.useCallback(
     (elementId, read) => {
       const entry = { elementId, read };
       inlineEditingReaderRef.current = entry;
@@ -3283,9 +3290,9 @@ function useInlineEditingState(onTextChange) {
     },
     []
   );
-  const [inlineEditingElementId, setElementId] = useState(null);
-  const [inlineEditingText, setText] = useState("");
-  const setInlineEditingElementId = useCallback(
+  const [inlineEditingElementId, setElementId] = React19.useState(null);
+  const [inlineEditingText, setText] = React19.useState("");
+  const setInlineEditingElementId = React19.useCallback(
     (value) => {
       const resolved = typeof value === "function" ? value(inlineEditingElementIdRef.current) : value;
       if (resolved !== inlineEditingElementIdRef.current || resolved === null) {
@@ -3296,7 +3303,7 @@ function useInlineEditingState(onTextChange) {
     },
     []
   );
-  const setInlineEditingText = useCallback(
+  const setInlineEditingText = React19.useCallback(
     (value, snapshot) => {
       const resolved = typeof value === "function" ? value(inlineEditingTextRef.current) : value;
       inlineEditingSnapshotRef.current = snapshot?.elementId === inlineEditingElementIdRef.current && snapshot.text === resolved ? snapshot : void 0;
@@ -3323,8 +3330,8 @@ function useSlideChangeSelection({
   setSelectedElementId,
   setSelectedElementIds
 }) {
-  const slideSelectionRef = useRef(null);
-  const showSlideSelection = useCallback(
+  const slideSelectionRef = React19.useRef(null);
+  const showSlideSelection = React19.useCallback(
     (slideIndex, elementId) => {
       slideSelectionRef.current = slideIndex;
       setActiveSlideIndex(slideIndex);
@@ -3336,7 +3343,7 @@ function useSlideChangeSelection({
   return { slideSelectionRef, showSlideSelection };
 }
 function useClearSelectionOnSlideChange(state, activeSlideIndex) {
-  useEffect(() => {
+  React19.useEffect(() => {
     const kept = state.slideSelectionRef.current === activeSlideIndex;
     state.slideSelectionRef.current = null;
     state.setInlineEditingElementId(null);
@@ -3348,9 +3355,9 @@ function useClearSelectionOnSlideChange(state, activeSlideIndex) {
   }, [activeSlideIndex]);
 }
 function useSlideState() {
-  const [renderedSlides, setRenderedSlides] = useState([]);
-  const slidesRef = useRef(renderedSlides);
-  const setSlides = useCallback((update) => {
+  const [renderedSlides, setRenderedSlides] = React19.useState([]);
+  const slidesRef = React19.useRef(renderedSlides);
+  const setSlides = React19.useCallback((update) => {
     const next = typeof update === "function" ? update(slidesRef.current) : update;
     slidesRef.current = next;
     setRenderedSlides(next);
@@ -3360,48 +3367,48 @@ function useSlideState() {
 
 // src/viewer/hooks/useViewerCoreState.ts
 function useViewerCoreState(_input) {
-  const containerRef = useRef(null);
-  const imageInputRef = useRef(null);
-  const mediaInputRef = useRef(null);
-  const activeSlideIndexRef = useRef(0);
-  const dragStateRef = useRef(null);
-  const resizeStateRef = useRef(null);
-  const shapeAdjustmentDragStateRef = useRef(null);
-  const marqueeStateRef = useRef(null);
-  const isDrawingRef = useRef(false);
-  const justInteractedRef = useRef(false);
-  const gestureControllerRef = useRef(null);
-  const livePatcher = useMemo(() => createCollaborationLivePatcher(), []);
-  useEffect(() => () => livePatcher.dispose(), [livePatcher]);
-  const [mode, setMode] = useState("edit");
-  const [loading, setLoading] = useState(true);
-  const [fontProgress, setFontProgress] = useState(null);
-  const [error, setError] = useState(null);
+  const containerRef = React19.useRef(null);
+  const imageInputRef = React19.useRef(null);
+  const mediaInputRef = React19.useRef(null);
+  const activeSlideIndexRef = React19.useRef(0);
+  const dragStateRef = React19.useRef(null);
+  const resizeStateRef = React19.useRef(null);
+  const shapeAdjustmentDragStateRef = React19.useRef(null);
+  const marqueeStateRef = React19.useRef(null);
+  const isDrawingRef = React19.useRef(false);
+  const justInteractedRef = React19.useRef(false);
+  const gestureControllerRef = React19.useRef(null);
+  const livePatcher = React19.useMemo(() => pptx.createCollaborationLivePatcher(), []);
+  React19.useEffect(() => () => livePatcher.dispose(), [livePatcher]);
+  const [mode, setMode] = React19.useState("edit");
+  const [loading, setLoading] = React19.useState(true);
+  const [fontProgress, setFontProgress] = React19.useState(null);
+  const [error, setError] = React19.useState(null);
   const { slides, setSlides, slidesRef } = useSlideState();
-  const [templateElementsBySlideId, setTemplateElementsBySlideId] = useState({});
-  const [canvasSize, setCanvasSize] = useState({
-    width: DEFAULT_CANVAS_WIDTH,
-    height: DEFAULT_CANVAS_HEIGHT
+  const [templateElementsBySlideId, setTemplateElementsBySlideId] = React19.useState({});
+  const [canvasSize, setCanvasSize] = React19.useState({
+    width: chunkK5KZYY7I_js.DEFAULT_CANVAS_WIDTH,
+    height: chunkK5KZYY7I_js.DEFAULT_CANVAS_HEIGHT
   });
-  const [slideSizeEmu, setSlideSizeEmu] = useState();
-  const [activeSlideIndex, setActiveSlideIndex] = useState(0);
-  useEffect(() => {
+  const [slideSizeEmu, setSlideSizeEmu] = React19.useState();
+  const [activeSlideIndex, setActiveSlideIndex] = React19.useState(0);
+  React19.useEffect(() => {
     if (slides.length > 0 && activeSlideIndex >= slides.length) {
       setActiveSlideIndex(slides.length - 1);
     }
   }, [slides.length, activeSlideIndex]);
-  const [selectedElementId, setSelectedElementId] = useState(null);
-  const [selectedElementIds, setSelectedElementIds] = useState([]);
+  const [selectedElementId, setSelectedElementId] = React19.useState(null);
+  const [selectedElementIds, setSelectedElementIds] = React19.useState([]);
   const slideChangeSelection = useSlideChangeSelection({
     setActiveSlideIndex,
     setSelectedElementId,
     setSelectedElementIds
   });
-  const [isDirty, setIsDirty] = useState(false);
-  const autosaveDraftSinkRef = useRef(null);
-  const publishInlineText = useCallback(
+  const [isDirty, setIsDirty] = React19.useState(false);
+  const autosaveDraftSinkRef = React19.useRef(null);
+  const publishInlineText = React19.useCallback(
     (elementId, text) => {
-      reportInlineTextDraft(
+      pptx.reportInlineTextDraft(
         { livePatcher, autosave: autosaveDraftSinkRef.current },
         slidesRef.current[activeSlideIndexRef.current],
         elementId,
@@ -3412,44 +3419,44 @@ function useViewerCoreState(_input) {
   );
   const inlineEditing = useInlineEditingState(publishInlineText);
   const editPointsMode = useEditPointsState();
-  const [editTemplateMode, setEditTemplateMode] = useState(false);
-  const [newShapeType, setNewShapeType] = useState("rect");
-  const [clipboardPayload, setClipboardPayload] = useState(null);
-  const [pointerCommitNonce, setPointerCommitNonce] = useState(0);
-  const [headerFooter, setHeaderFooter] = useState({});
-  const [firstSlideNumber, setFirstSlideNumber] = useState();
-  const [layoutOptions, setLayoutOptions] = useState([]);
-  const [slideMasters, setSlideMasters] = useState([]);
-  const [modernCommentAuthors, setModernCommentAuthors] = useState([]);
-  const [recentColors, setRecentColors] = useState([]);
-  const [theme, setTheme] = useState();
-  const deckStyleHeldRef = useRef(void 0);
-  const [tableStyleMap, setTableStyleMap] = useState();
-  const [tableStylesDefaultId, setTableStylesDefaultId] = useState();
-  const [tableStylesToDelete, setTableStylesToDelete] = useState([]);
-  const [themeOptions, setThemeOptions] = useState([]);
-  const [customShows, setCustomShows] = useState([]);
-  const [activeCustomShowId, setActiveCustomShowId] = useState(null);
-  const [sections, setSections] = useState([]);
-  const [presentationProperties, setPresentationProperties] = useState(
+  const [editTemplateMode, setEditTemplateMode] = React19.useState(false);
+  const [newShapeType, setNewShapeType] = React19.useState("rect");
+  const [clipboardPayload, setClipboardPayload] = React19.useState(null);
+  const [pointerCommitNonce, setPointerCommitNonce] = React19.useState(0);
+  const [headerFooter, setHeaderFooter] = React19.useState({});
+  const [firstSlideNumber, setFirstSlideNumber] = React19.useState();
+  const [layoutOptions, setLayoutOptions] = React19.useState([]);
+  const [slideMasters, setSlideMasters] = React19.useState([]);
+  const [modernCommentAuthors, setModernCommentAuthors] = React19.useState([]);
+  const [recentColors, setRecentColors] = React19.useState([]);
+  const [theme, setTheme] = React19.useState();
+  const deckStyleHeldRef = React19.useRef(void 0);
+  const [tableStyleMap, setTableStyleMap] = React19.useState();
+  const [tableStylesDefaultId, setTableStylesDefaultId] = React19.useState();
+  const [tableStylesToDelete, setTableStylesToDelete] = React19.useState([]);
+  const [themeOptions, setThemeOptions] = React19.useState([]);
+  const [customShows, setCustomShows] = React19.useState([]);
+  const [activeCustomShowId, setActiveCustomShowId] = React19.useState(null);
+  const [sections, setSections] = React19.useState([]);
+  const [presentationProperties, setPresentationProperties] = React19.useState(
     {}
   );
-  const [viewProperties, setViewProperties] = useState(void 0);
-  const [notesMaster, setNotesMaster] = useState();
-  const [handoutMaster, setHandoutMaster] = useState();
-  const [notesCanvasSize, setNotesCanvasSize] = useState();
-  const [customProperties, setCustomProperties] = useState([]);
-  const [tagCollections, setTagCollections] = useState([]);
-  const [coreProperties, setCoreProperties] = useState();
-  const [appProperties, setAppProperties] = useState();
-  const [embeddedFonts, setEmbeddedFonts] = useState([]);
-  const [hasMacros, setHasMacros] = useState(false);
-  const [signatures, setSignatures] = useState();
-  const [activeMasterIndex, setActiveMasterIndex] = useState(0);
-  const [activeLayoutIndex, setActiveLayoutIndex] = useState(null);
-  const [preMasterMode, setPreMasterMode] = useState("edit");
-  const [masterViewTab, setMasterViewTab] = useState("slides");
-  const [handoutSlidesPerPage, setHandoutSlidesPerPage] = useState(4);
+  const [viewProperties, setViewProperties] = React19.useState(void 0);
+  const [notesMaster, setNotesMaster] = React19.useState();
+  const [handoutMaster, setHandoutMaster] = React19.useState();
+  const [notesCanvasSize, setNotesCanvasSize] = React19.useState();
+  const [customProperties, setCustomProperties] = React19.useState([]);
+  const [tagCollections, setTagCollections] = React19.useState([]);
+  const [coreProperties, setCoreProperties] = React19.useState();
+  const [appProperties, setAppProperties] = React19.useState();
+  const [embeddedFonts, setEmbeddedFonts] = React19.useState([]);
+  const [hasMacros, setHasMacros] = React19.useState(false);
+  const [signatures, setSignatures] = React19.useState();
+  const [activeMasterIndex, setActiveMasterIndex] = React19.useState(0);
+  const [activeLayoutIndex, setActiveLayoutIndex] = React19.useState(null);
+  const [preMasterMode, setPreMasterMode] = React19.useState("edit");
+  const [masterViewTab, setMasterViewTab] = React19.useState("slides");
+  const [handoutSlidesPerPage, setHandoutSlidesPerPage] = React19.useState(4);
   const derived = useDerivedElementState({
     slides,
     activeSlideIndex,
@@ -3579,59 +3586,59 @@ function useViewerCoreState(_input) {
   };
 }
 function startsWithDesktopPanels() {
-  return typeof window === "undefined" || !isMobileViewport(window.innerWidth, window.innerHeight, detectTouchDevice());
+  return typeof window === "undefined" || !pptx.isMobileViewport(window.innerWidth, window.innerHeight, pptx.detectTouchDevice());
 }
 function useViewerUIState(inspectorInitiallyOpen) {
-  const [isCompactToolbarOpen, setIsCompactToolbarOpen] = useState(false);
-  const [toolbarSection, setToolbarSection] = useState("home");
-  const [isSlidesPaneOpen, setIsSlidesPaneOpen] = useState(startsWithDesktopPanels);
-  const [isInspectorPaneOpen, setIsInspectorPaneOpen] = useState(
-    () => initialInspectorOpen(inspectorInitiallyOpen, startsWithDesktopPanels())
+  const [isCompactToolbarOpen, setIsCompactToolbarOpen] = React19.useState(false);
+  const [toolbarSection, setToolbarSection] = React19.useState("home");
+  const [isSlidesPaneOpen, setIsSlidesPaneOpen] = React19.useState(startsWithDesktopPanels);
+  const [isInspectorPaneOpen, setIsInspectorPaneOpen] = React19.useState(
+    () => pptx.initialInspectorOpen(inspectorInitiallyOpen, startsWithDesktopPanels())
   );
-  const [isMobileInsertOpen, setIsMobileInsertOpen] = useState(false);
-  const [isSlideNotesCollapsed, setIsSlideNotesCollapsed] = useState(true);
-  const [isOverflowMenuOpen, setIsOverflowMenuOpen] = useState(false);
-  const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
-  const [sidebarPanelMode, setSidebarPanelMode] = useState("properties");
-  const [formatPane] = useState(
-    () => createFormatPaneController({
+  const [isMobileInsertOpen, setIsMobileInsertOpen] = React19.useState(false);
+  const [isSlideNotesCollapsed, setIsSlideNotesCollapsed] = React19.useState(true);
+  const [isOverflowMenuOpen, setIsOverflowMenuOpen] = React19.useState(false);
+  const [isSidebarCollapsed, setIsSidebarCollapsed] = React19.useState(false);
+  const [sidebarPanelMode, setSidebarPanelMode] = React19.useState("properties");
+  const [formatPane] = React19.useState(
+    () => pptx.createFormatPaneController({
       showPane: () => {
         setIsInspectorPaneOpen(true);
         setSidebarPanelMode("properties");
       }
     })
   );
-  const [showSlideSorter, setShowSlideSorter] = useState(false);
-  const [showReadingView, setShowReadingView] = useState(false);
-  const [showOutlineView, setShowOutlineView] = useState(false);
-  const [isShortcutHelpOpen, setIsShortcutHelpOpen] = useState(false);
-  const [isAccessibilityPanelOpen, setIsAccessibilityPanelOpen] = useState(false);
-  const [accessibilityIssues, setAccessibilityIssues] = useState([]);
-  const [contextMenuState, setContextMenuState] = useState(null);
-  const [canvasContextMenuState, setCanvasContextMenuState] = useState(null);
-  const [tableEditorState, setTableEditorState] = useState(null);
-  const [spellCheckEnabled, setSpellCheckEnabled] = useState(true);
-  const [showGrid, setShowGrid] = useState(false);
-  const [showRulers, setShowRulers] = useState(false);
-  const [showGuides, setShowGuides] = useState(true);
-  const [snapToGrid, setSnapToGrid] = useState(true);
-  const [snapToShape, setSnapToShape] = useState(true);
-  const [guides, setGuides] = useState(
+  const [showSlideSorter, setShowSlideSorter] = React19.useState(false);
+  const [showReadingView, setShowReadingView] = React19.useState(false);
+  const [showOutlineView, setShowOutlineView] = React19.useState(false);
+  const [isShortcutHelpOpen, setIsShortcutHelpOpen] = React19.useState(false);
+  const [isAccessibilityPanelOpen, setIsAccessibilityPanelOpen] = React19.useState(false);
+  const [accessibilityIssues, setAccessibilityIssues] = React19.useState([]);
+  const [contextMenuState, setContextMenuState] = React19.useState(null);
+  const [canvasContextMenuState, setCanvasContextMenuState] = React19.useState(null);
+  const [tableEditorState, setTableEditorState] = React19.useState(null);
+  const [spellCheckEnabled, setSpellCheckEnabled] = React19.useState(true);
+  const [showGrid, setShowGrid] = React19.useState(false);
+  const [showRulers, setShowRulers] = React19.useState(false);
+  const [showGuides, setShowGuides] = React19.useState(true);
+  const [snapToGrid, setSnapToGrid] = React19.useState(true);
+  const [snapToShape, setSnapToShape] = React19.useState(true);
+  const [guides, setGuides] = React19.useState(
     []
   );
-  const [marqueeSelectionState, setMarqueeSelectionState] = useState(
+  const [marqueeSelectionState, setMarqueeSelectionState] = React19.useState(
     null
   );
-  const [snapLines, setSnapLines] = useState([]);
-  const [mediaDataUrls, setMediaDataUrls] = useState(/* @__PURE__ */ new Map());
-  const [activeTool, setActiveTool] = useState("select");
-  const [drawingColor, setDrawingColor] = useState("#000000");
-  const [drawingWidth, setDrawingWidth] = useState(3);
-  const [isThemeEditorOpen, setIsThemeEditorOpen] = useState(false);
-  const [isThemeGalleryOpen, setIsThemeGalleryOpen] = useState(false);
-  const [formatPainterActive, setFormatPainterActive] = useState(false);
-  const [isSelectionPaneOpen, setIsSelectionPaneOpen] = useState(false);
-  const [eyedropperActive, setEyedropperActive] = useState(false);
+  const [snapLines, setSnapLines] = React19.useState([]);
+  const [mediaDataUrls, setMediaDataUrls] = React19.useState(/* @__PURE__ */ new Map());
+  const [activeTool, setActiveTool] = React19.useState("select");
+  const [drawingColor, setDrawingColor] = React19.useState("#000000");
+  const [drawingWidth, setDrawingWidth] = React19.useState(3);
+  const [isThemeEditorOpen, setIsThemeEditorOpen] = React19.useState(false);
+  const [isThemeGalleryOpen, setIsThemeGalleryOpen] = React19.useState(false);
+  const [formatPainterActive, setFormatPainterActive] = React19.useState(false);
+  const [isSelectionPaneOpen, setIsSelectionPaneOpen] = React19.useState(false);
+  const [eyedropperActive, setEyedropperActive] = React19.useState(false);
   return {
     isCompactToolbarOpen,
     setIsCompactToolbarOpen,
@@ -3709,9 +3716,9 @@ function useViewerUIState(inspectorInitiallyOpen) {
   };
 }
 function useCropSessionState() {
-  const [cropSession, setCropSession] = useState(null);
-  const cropSessionRef = useRef(null);
-  const updateCropSession = useCallback((session) => {
+  const [cropSession, setCropSession] = React19.useState(null);
+  const cropSessionRef = React19.useRef(null);
+  const updateCropSession = React19.useCallback((session) => {
     cropSessionRef.current = session;
     setCropSession(session);
   }, []);
@@ -3725,8 +3732,8 @@ function useViewerState(input) {
   const crop = useCropSessionState();
   return { ...core, ...ui, ...crop };
 }
-var glyphOutlineFontCache = /* @__PURE__ */ new GlyphOutlineFontCache();
-var getGlyphOutline = /* @__PURE__ */ createGlyphOutlineLookup(glyphOutlineFontCache);
+var glyphOutlineFontCache = /* @__PURE__ */ new pptx.GlyphOutlineFontCache();
+var getGlyphOutline = /* @__PURE__ */ pptx.createGlyphOutlineLookup(glyphOutlineFontCache);
 
 // src/viewer/hooks/useFontInjection.ts
 var EMBEDDED_FONTS_STYLE_ID = "pptx-embedded-fonts";
@@ -3745,24 +3752,24 @@ function useFontInjection({
   slides,
   googleFonts
 }) {
-  const googleFontsBase = resolveGoogleFontsCss2Base(googleFonts);
-  useEffect(() => {
+  const googleFontsBase = pptx.resolveGoogleFontsCss2Base(googleFonts);
+  React19.useEffect(() => {
     if (!embeddedFonts.length) {
       return;
     }
-    const sheet = createEmbeddedFontsSheet(document, EMBEDDED_FONTS_STYLE_ID);
+    const sheet = pptx.createEmbeddedFontsSheet(document, EMBEDDED_FONTS_STYLE_ID);
     sheet.set(embeddedFonts);
     return () => sheet.dispose();
   }, [embeddedFonts]);
-  const referencedFamilies = useMemo(() => collectReferencedFontFamilies(slides), [slides]);
-  useEffect(() => {
+  const referencedFamilies = React19.useMemo(() => pptx.collectReferencedFontFamilies(slides), [slides]);
+  React19.useEffect(() => {
     let cancelled = false;
-    void resolveGoogleWebfontHref(slides, embeddedFonts, void 0, googleFontsBase).then(
+    void pptx.resolveGoogleWebfontHref(slides, embeddedFonts, void 0, googleFontsBase).then(
       (href) => {
         if (cancelled) {
           return null;
         }
-        syncGoogleWebfontStylesheet(document, GOOGLE_FONTS_LINK_ID, href);
+        pptx.syncGoogleWebfontStylesheet(document, GOOGLE_FONTS_LINK_ID, href);
         return href;
       }
     );
@@ -3770,11 +3777,11 @@ function useFontInjection({
       cancelled = true;
     };
   }, [embeddedFonts, slides, googleFontsBase]);
-  useEffect(() => () => document.getElementById(GOOGLE_FONTS_LINK_ID)?.remove(), []);
-  const [, setOutlineFontsTick] = useState(0);
-  useEffect(() => {
+  React19.useEffect(() => () => document.getElementById(GOOGLE_FONTS_LINK_ID)?.remove(), []);
+  const [, setOutlineFontsTick] = React19.useState(0);
+  React19.useEffect(() => {
     let cancelled = false;
-    void loadDeckWebfontOutlines({
+    void pptx.loadDeckWebfontOutlines({
       slides,
       embeddedFonts,
       googleFontsBase,
@@ -3790,7 +3797,7 @@ function useFontInjection({
       cancelled = true;
     };
   }, [embeddedFonts, slides, googleFontsBase]);
-  useEffect(() => {
+  React19.useEffect(() => {
     const neededSymbolFonts = SYMBOL_FONT_FAMILIES.filter((f) => referencedFamilies.has(f));
     if (neededSymbolFonts.length === 0) {
       return;
@@ -3874,29 +3881,29 @@ function useLoadContent({
   initialSlide,
   limits
 }) {
-  const handlerRef = useRef(null);
-  const initialSlideRef = useRef(initialSlide);
+  const handlerRef = React19.useRef(null);
+  const initialSlideRef = React19.useRef(initialSlide);
   initialSlideRef.current = initialSlide;
-  const limitsRef = useRef(limits);
+  const limitsRef = React19.useRef(limits);
   limitsRef.current = limits;
-  const googleFontsRef = useRef(googleFonts);
+  const googleFontsRef = React19.useRef(googleFonts);
   googleFontsRef.current = googleFonts;
-  const hostFontsRef = useRef(hostFonts);
+  const hostFontsRef = React19.useRef(hostFonts);
   hostFontsRef.current = hostFonts;
-  const { t } = useTranslation();
-  const translateRef = useRef(t);
+  const { t } = chunkK5KZYY7I_js.useTranslation();
+  const translateRef = React19.useRef(t);
   translateRef.current = t;
-  const originalBufferRef = useRef(null);
-  const renderTokenRef = useRef(0);
-  useEffect(() => {
+  const originalBufferRef = React19.useRef(null);
+  const renderTokenRef = React19.useRef(0);
+  React19.useEffect(() => {
     if (!content) {
       return;
     }
     let cancelled = false;
     const token = ++renderTokenRef.current;
-    const handler = new PptxHandler();
-    const resources = createPresentationLoadResources(handler);
-    const preview = createProgressiveSlidePreview({
+    const handler = new pptx$1.PptxHandler();
+    const resources = pptx.createPresentationLoadResources(handler);
+    const preview = pptx.createProgressiveSlidePreview({
       getRoot: () => previewRoot?.current,
       isCurrent: () => !cancelled && token === renderTokenRef.current,
       translate: translateRef.current,
@@ -3923,12 +3930,12 @@ function useLoadContent({
           if (typeof document === "undefined" || cancelled || token !== renderTokenRef.current) {
             return;
           }
-          webfonts = prepareDeckWebfonts({
+          webfonts = pptx.prepareDeckWebfonts({
             document,
             linkId: GOOGLE_FONTS_LINK_ID,
-            slides: partitionTemplateElements(deckSlides).slides,
+            slides: chunkK5KZYY7I_js.partitionTemplateElements(deckSlides).slides,
             embeddedFonts: deckEmbeddedFonts,
-            googleFontsBase: resolveGoogleFontsCss2Base(googleFontsRef.current),
+            googleFontsBase: pptx.resolveGoogleFontsCss2Base(googleFontsRef.current),
             // The host `fonts`: awaited (bounded) before the deck is shown.
             hostFonts: hostFontsRef.current?.current,
             onProgress: (progress) => {
@@ -3939,15 +3946,15 @@ function useLoadContent({
           });
         };
         if (typeof document !== "undefined") {
-          prefetchDeckWebfonts({
+          pptx.prefetchDeckWebfonts({
             document,
             linkId: GOOGLE_FONTS_LINK_ID,
             bytes: buffer,
-            googleFontsBase: resolveGoogleFontsCss2Base(googleFontsRef.current)
+            googleFontsBase: pptx.resolveGoogleFontsCss2Base(googleFontsRef.current)
           });
         }
         const parsed = await handler.load(buffer, {
-          recoveryCopy: isRecoveredPresentation(content),
+          recoveryCopy: pptx.isRecoveredPresentation(content),
           allowExternalImages,
           limits: limitsRef.current,
           onSlidesParsed: (deck) => startWebfonts([...deck.slides], [...deck.embeddedFonts]),
@@ -3959,8 +3966,8 @@ function useLoadContent({
         if (!webfonts) {
           startWebfonts(parsed.slides, parsed.embeddedFonts ?? []);
         }
-        const nextMediaUrls = await resolveMediaUrls(handler, parsed.slides, loadBlobUrls);
-        const { paths: imagePaths, refs: imageRefs } = collectImagePaths(parsed.slides);
+        const nextMediaUrls = await pptx.resolveMediaUrls(handler, parsed.slides, loadBlobUrls);
+        const { paths: imagePaths, refs: imageRefs } = pptx.collectImagePaths(parsed.slides);
         let nextSlides = parsed.slides;
         if (imagePaths.size > 0) {
           const resolvedMap = /* @__PURE__ */ new Map();
@@ -3976,23 +3983,23 @@ function useLoadContent({
             })
           );
           nextSlides = parsed.slides.map((s) => {
-            const newElements = applyImagePathPatches(s.elements, resolvedMap, imageRefs);
+            const newElements = pptx.applyImagePathPatches(s.elements, resolvedMap, imageRefs);
             return newElements === s.elements ? s : { ...s, elements: newElements };
           });
         }
-        nextSlides = await resolveTableCellImageUrls(
+        nextSlides = await pptx.resolveTableCellImageUrls(
           nextSlides,
           (path) => handler.getImageData(path)
         );
-        const nextTableStyleMap = await resolveTableStyleImageUrls(
+        const nextTableStyleMap = await pptx.resolveTableStyleImageUrls(
           parsed.tableStyleMap,
           (path) => handler.getImageData(path)
         );
-        nextSlides = await resolveTextFillBlipUrls(
+        nextSlides = await pptx.resolveTextFillBlipUrls(
           nextSlides,
           (path) => handler.getImageData(path)
         );
-        const partition = partitionTemplateElements(nextSlides);
+        const partition = chunkK5KZYY7I_js.partitionTemplateElements(nextSlides);
         await webfonts;
         if (cancelled || token !== renderTokenRef.current) {
           return;
@@ -4012,8 +4019,8 @@ function useLoadContent({
         setSlides(partition.slides);
         setTemplateElementsBySlideId(partition.templateElementsBySlideId);
         setCanvasSize({
-          width: parsed.width ?? DEFAULT_CANVAS_WIDTH,
-          height: parsed.height ?? DEFAULT_CANVAS_HEIGHT
+          width: parsed.width ?? chunkK5KZYY7I_js.DEFAULT_CANVAS_WIDTH,
+          height: parsed.height ?? chunkK5KZYY7I_js.DEFAULT_CANVAS_HEIGHT
         });
         setSlideSizeEmu(
           typeof parsed.widthEmu === "number" && typeof parsed.heightEmu === "number" && parsed.widthEmu > 0 && parsed.heightEmu > 0 ? {
@@ -4027,7 +4034,7 @@ function useLoadContent({
         setLayoutOptions(parsed.layoutOptions ?? []);
         setSlideMasters(parsed.slideMasters ?? []);
         setModernCommentAuthors(parsed.modernCommentAuthors ?? []);
-        setRecentColors(seedRecentColors({ mruColors: parsed.mruColors }));
+        setRecentColors(pptx.seedRecentColors({ mruColors: parsed.mruColors }));
         setTheme(parsed.theme);
         setTableStyleMap(nextTableStyleMap);
         setTableStylesDefaultId(parsed.tableStylesDefaultId);
@@ -4035,7 +4042,7 @@ function useLoadContent({
         setThemeOptions(parsed.themeOptions ?? []);
         setCustomShows(parsed.customShows ?? []);
         setActiveCustomShowId(
-          resolveAuthoredCustomShowId(parsed.presentationProperties, parsed.customShows) ?? null
+          pptx.resolveAuthoredCustomShowId(parsed.presentationProperties, parsed.customShows) ?? null
         );
         setSections(parsed.sections ?? []);
         setPresentationProperties(parsed.presentationProperties ?? {});
@@ -4060,17 +4067,17 @@ function useLoadContent({
         );
         setHasMacros(parsed.hasMacros === true);
         setSignatures(parsed.signatures);
-        setGuides(buildInitialGuides(parsed.presentationGuides, parsed.slides[0]?.guides));
-        setReadOnlyRecommendation(readOnlyRecommendation(parsed));
+        setGuides(pptx.buildInitialGuides(parsed.presentationGuides, parsed.slides[0]?.guides));
+        setReadOnlyRecommendation(pptx.readOnlyRecommendation(parsed));
         setModifyVerifier(parsed.modifyVerifier ?? void 0);
         setCompatToasts(
-          compatibilityWarningToasts([
+          pptx.compatibilityWarningToasts([
             ...parsed.warnings ?? [],
             ...parsed.slides.flatMap((slide) => slide.warnings ?? [])
           ])
         );
         setActiveSlideIndex(
-          resolveInitialSlideIndex(initialSlideRef.current, parsed.slides.length)
+          pptx.resolveInitialSlideIndex(initialSlideRef.current, parsed.slides.length)
         );
         clearSelection();
         setIsDirty(false);
@@ -4078,11 +4085,11 @@ function useLoadContent({
         onContentApplied?.();
       } catch (err) {
         if (!cancelled && token === renderTokenRef.current) {
-          if (err instanceof EncryptedFileError) {
+          if (err instanceof pptx$1.EncryptedFileError) {
             setIsEncrypted(true);
           } else {
             console.error("[pptx] Failed to load presentation content:", err);
-            setError(pptxLoadErrorMessage(err, translateRef.current));
+            setError(pptx.pptxLoadErrorMessage(err, translateRef.current));
           }
         }
       } finally {
@@ -4110,24 +4117,24 @@ function useLoadContent({
 }
 function useAutosave(input) {
   const { isDirty, filePath, enabled = true } = input;
-  const intervalMs = resolveAutosaveIntervalMs({
+  const intervalMs = pptx.resolveAutosaveIntervalMs({
     hostIntervalMs: input.intervalMs,
     optionsIntervalSeconds: input.intervalSeconds
   });
-  const live = useRef(input);
+  const live = React19.useRef(input);
   live.current = input;
-  const [controller] = useState(
-    () => createAutosaveController({
+  const [controller] = React19.useState(
+    () => pptx.createAutosaveController({
       getActivation: () => ({ active: live.current.enabled ?? true }),
       getFilePath: () => live.current.filePath,
-      getIntervalMs: () => resolveAutosaveIntervalMs({
+      getIntervalMs: () => pptx.resolveAutosaveIntervalMs({
         hostIntervalMs: live.current.intervalMs,
         optionsIntervalSeconds: live.current.intervalSeconds
       }),
       serialize: () => live.current.serializeSlides(),
       getStorage: () => live.current.storage,
       onSaved: (data) => live.current.onSaved?.(data),
-      writeSnapshot: saveAutosaveSnapshot,
+      writeSnapshot: pptx.saveAutosaveSnapshot,
       // serializeSlides already overlays the live inline draft from its refs.
       getInlineEditingId: () => live.current.getInlineEditingId?.()
     })
@@ -4136,13 +4143,13 @@ function useAutosave(input) {
     input.inlineDraftSinkRef.current = controller;
   }
   const { status } = useController(controller);
-  useEffect(() => {
+  React19.useEffect(() => {
     controller.refresh();
   }, [controller, enabled, filePath, intervalMs]);
-  useEffect(() => {
+  React19.useEffect(() => {
     controller.observe(isDirty, live.current.getChangeSources?.() ?? []);
   });
-  useEffect(() => () => controller.markClean(), [controller]);
+  React19.useEffect(() => () => controller.markClean(), [controller]);
   return {
     autosaveStatus: status,
     triggerAutosave: () => controller.saveNow()
@@ -4151,7 +4158,7 @@ function useAutosave(input) {
 
 // src/viewer/hooks/useTextElementOperations.ts
 function showRewrittenText(element, selection) {
-  showLiveText(element, selection);
+  pptx.showLiveText(element, selection);
   document.querySelector("[data-inline-editor]")?.dispatchEvent(new InputEvent("input", { bubbles: true }));
 }
 function useTextElementOperations(input) {
@@ -4164,8 +4171,8 @@ function useTextElementOperations(input) {
     updateSelectedElement,
     listConversionScope
   } = input;
-  const liveTextSegments = useCallback(() => {
-    if (!selectedElement || !hasTextProperties(selectedElement)) {
+  const liveTextSegments = React19.useCallback(() => {
+    if (!selectedElement || !pptx$1.hasTextProperties(selectedElement)) {
       return void 0;
     }
     if (selectedElement.id !== inlineEditingElementId) {
@@ -4175,26 +4182,26 @@ function useTextElementOperations(input) {
     if (snapshot?.elementId === selectedElement.id && snapshot.text === inlineEditingText && snapshot.textSegments) {
       return snapshot.textSegments;
     }
-    return remapTextToSegments(
+    return pptx.remapTextToSegments(
       inlineEditingText,
       selectedElement.textSegments,
       selectedElement.textStyle
     );
   }, [selectedElement, inlineEditingElementId, inlineEditingText, inlineEditingSnapshotRef]);
-  const latestStyleUpdate = useRef(void 0);
-  const latestSelectedId = useRef(void 0);
-  const updateSelectedTextStyle = useCallback(
+  const latestStyleUpdate = React19.useRef(void 0);
+  const latestSelectedId = React19.useRef(void 0);
+  const updateSelectedTextStyle = React19.useCallback(
     (updates) => {
-      const held = () => flushSync(() => latestStyleUpdate.current?.(updates));
-      if (deferWhileComposing(() => latestSelectedId.current, held)) {
+      const held = () => reactDom.flushSync(() => latestStyleUpdate.current?.(updates));
+      if (pptx.deferWhileComposing(() => latestSelectedId.current, held)) {
         return;
       }
-      if (!selectedElement || !hasTextProperties(selectedElement)) {
+      if (!selectedElement || !pptx$1.hasTextProperties(selectedElement)) {
         return;
       }
       const isLiveEditing = selectedElement.id === inlineEditingElementId;
       let currentSegments = liveTextSegments();
-      const selectionResult = getInlineEditorSelectionResult(currentSegments, {
+      const selectionResult = pptx.getInlineEditorSelectionResult(currentSegments, {
         preserveCaret: updates.listType !== void 0
       });
       if (selectionResult.kind === "unsupported" || selectionResult.snapshot && (!isLiveEditing || selectionResult.snapshot.elementId !== selectedElement.id)) {
@@ -4203,9 +4210,9 @@ function useTextElementOperations(input) {
       currentSegments = selectionResult.snapshot?.textSegments ?? currentSegments;
       const inlineSel = selectionResult.selection;
       if (isLiveEditing && !selectionResult.snapshot && updates.listType === void 0) {
-        const live = liveTextFormatPatch(
+        const live = pptx.liveTextFormatPatch(
           selectedElement,
-          wholeTextStylePatch(selectedElement, updates)
+          pptx.wholeTextStylePatch(selectedElement, updates)
         );
         if ("text" in live) {
           updateSelectedElement(live);
@@ -4214,7 +4221,7 @@ function useTextElementOperations(input) {
       }
       if (selectionResult.snapshot) {
         const draft = selectionResult.snapshot;
-        const patch2 = buildInlineListStylePatch(
+        const patch2 = pptx.buildInlineListStylePatch(
           {
             ...selectedElement,
             text: draft.text,
@@ -4227,7 +4234,7 @@ function useTextElementOperations(input) {
         if (!patch2 || !("textSegments" in patch2)) {
           return;
         }
-        const formatted = applyActiveInlineListFormatting({
+        const formatted = pptx.applyActiveInlineListFormatting({
           ...draft,
           textSegments: patch2.textSegments
         });
@@ -4242,27 +4249,27 @@ function useTextElementOperations(input) {
         return;
       }
       if (updates.listType) {
-        const result = applyListStyleUpdate(
+        const result = pptx.applyListStyleUpdate(
           { ...selectedElement, textSegments: currentSegments },
           updates,
           inlineSel,
           { listConversionScope }
         );
-        setPendingSelectionRestore(result.selection);
+        pptx.setPendingSelectionRestore(result.selection);
         updateSelectedElement({
           ...result.patch,
           ...isLiveEditing ? { text: inlineEditingText } : {}
         });
         return;
       }
-      const { patch, newSelection } = applyTextStyleUpdate(
+      const { patch, newSelection } = pptx.applyTextStyleUpdate(
         selectedElement,
         updates,
         inlineSel,
         currentSegments
       );
       if (newSelection) {
-        setPendingSelectionRestore(newSelection);
+        pptx.setPendingSelectionRestore(newSelection);
       }
       updateSelectedElement({
         ...patch,
@@ -4280,18 +4287,18 @@ function useTextElementOperations(input) {
   );
   latestStyleUpdate.current = updateSelectedTextStyle;
   latestSelectedId.current = selectedElement?.id;
-  const toggleSelectedBullets = useCallback(
+  const toggleSelectedBullets = React19.useCallback(
     (kind) => {
-      if (!selectedElement || !hasTextProperties(selectedElement)) {
+      if (!selectedElement || !pptx$1.hasTextProperties(selectedElement)) {
         return;
       }
       const currentSegments = liveTextSegments();
-      const result = getInlineEditorSelectionResult(currentSegments, { preserveCaret: true });
+      const result = pptx.getInlineEditorSelectionResult(currentSegments, { preserveCaret: true });
       if (result.kind === "unsupported" || result.snapshot && (selectedElement.id !== inlineEditingElementId || result.snapshot.elementId !== selectedElement.id)) {
         return;
       }
       const draft = result.snapshot;
-      const { patch, newSelection } = toggleSelectionBullets(
+      const { patch, newSelection } = pptx.toggleSelectionBullets(
         selectedElement,
         kind,
         result.selection,
@@ -4302,7 +4309,7 @@ function useTextElementOperations(input) {
         if (!("textSegments" in patch) || !patch.textSegments) {
           return;
         }
-        const formatted = applyActiveInlineListFormatting({
+        const formatted = pptx.applyActiveInlineListFormatting({
           ...draft,
           textSegments: patch.textSegments
         });
@@ -4317,7 +4324,7 @@ function useTextElementOperations(input) {
         return;
       }
       if (newSelection) {
-        setPendingSelectionRestore(newSelection);
+        pptx.setPendingSelectionRestore(newSelection);
       }
       updateSelectedElement({
         ...patch,
@@ -4333,21 +4340,21 @@ function useTextElementOperations(input) {
       listConversionScope
     ]
   );
-  const updateSelectedTextCase = useCallback(
+  const updateSelectedTextCase = React19.useCallback(
     (mode) => {
-      if (!selectedElement || !hasTextProperties(selectedElement)) {
+      if (!selectedElement || !pptx$1.hasTextProperties(selectedElement)) {
         return;
       }
       const isLiveEditing = selectedElement.id === inlineEditingElementId;
       let currentSegments = liveTextSegments();
-      const selectionResult = getInlineEditorSelectionResult(currentSegments);
+      const selectionResult = pptx.getInlineEditorSelectionResult(currentSegments);
       if (selectionResult.kind === "unsupported" || selectionResult.snapshot && (!isLiveEditing || selectionResult.snapshot.elementId !== selectedElement.id)) {
         return;
       }
       currentSegments = selectionResult.snapshot?.textSegments ?? currentSegments;
-      const inlineSel = (isLiveEditing && !selectionResult.snapshot ? readLiveTextSelection(currentSegments) : void 0) ?? selectionResult.selection;
+      const inlineSel = (isLiveEditing && !selectionResult.snapshot ? pptx.readLiveTextSelection(currentSegments) : void 0) ?? selectionResult.selection;
       if (selectionResult.snapshot) {
-        const next = transformInlineListCase(selectionResult.snapshot, inlineSel, mode);
+        const next = pptx.transformInlineListCase(selectionResult.snapshot, inlineSel, mode);
         if (next !== selectionResult.snapshot) {
           setInlineEditingElementId(null);
           updateSelectedElement({
@@ -4358,8 +4365,8 @@ function useTextElementOperations(input) {
         return;
       }
       if (inlineSel && currentSegments) {
-        const newSegments = applyCaseTransformToSegments(currentSegments, inlineSel, mode);
-        const text = isLiveEditing ? inlineListBodyText(newSegments) : void 0;
+        const newSegments = pptx.applyCaseTransformToSegments(currentSegments, inlineSel, mode);
+        const text = isLiveEditing ? pptx.inlineListBodyText(newSegments) : void 0;
         const patch = { textSegments: newSegments, ...text === void 0 ? {} : { text } };
         if (isLiveEditing) {
           showRewrittenText({ ...selectedElement, ...patch }, inlineSel);
@@ -4369,7 +4376,7 @@ function useTextElementOperations(input) {
       }
       const updates = {};
       if (currentSegments && currentSegments.length > 0) {
-        updates.textSegments = applyCaseTransformToSegments(
+        updates.textSegments = pptx.applyCaseTransformToSegments(
           currentSegments,
           null,
           mode
@@ -4377,7 +4384,7 @@ function useTextElementOperations(input) {
       }
       const baseText = isLiveEditing ? inlineEditingText : selectedElement.text;
       if (typeof baseText === "string") {
-        updates.text = transformTextCase(baseText, mode);
+        updates.text = pptx.transformTextCase(baseText, mode);
       }
       if (isLiveEditing) {
         showRewrittenText({ ...selectedElement, ...updates }, null);
@@ -4418,19 +4425,19 @@ function useElementOperations(input) {
     inlineEditingSnapshotRef,
     listConversionScope
   } = input;
-  const applySelection = useCallback(
+  const applySelection = React19.useCallback(
     (primaryId, ids = []) => {
       setSelectedElementId(primaryId);
       setSelectedElementIds(ids);
     },
     [setSelectedElementId, setSelectedElementIds]
   );
-  const clearSelection = useCallback(() => {
+  const clearSelection = React19.useCallback(() => {
     applySelection(null, []);
     setInlineEditingElementId(null);
     setContextMenuState(null);
   }, [applySelection, setInlineEditingElementId, setContextMenuState]);
-  const applyMasterViewWrite = useCallback(
+  const applyMasterViewWrite = React19.useCallback(
     (write) => {
       if (!write || !masterView) {
         return false;
@@ -4449,15 +4456,15 @@ function useElementOperations(input) {
     },
     [history, masterView]
   );
-  const updateElementById = useCallback(
+  const updateElementById = React19.useCallback(
     (elementId, updates) => {
       if (masterView?.target) {
         applyMasterViewWrite(
-          updateMasterViewElement(masterView, masterView.target, elementId, updates)
+          pptx.updateMasterViewElement(masterView, masterView.target, elementId, updates)
         );
         return;
       }
-      if (isTemplateElementId(elementId)) {
+      if (chunkK5KZYY7I_js.isTemplateElementId(elementId)) {
         const slideId = activeSlide?.id;
         if (slideId) {
           setTemplateElementsBySlideId((prev) => ({
@@ -4468,7 +4475,7 @@ function useElementOperations(input) {
           }));
         }
       } else {
-        setSlides((prev) => updateElement(prev, activeSlideIndex, elementId, updates));
+        setSlides((prev) => pptx.updateElement(prev, activeSlideIndex, elementId, updates));
       }
       history.markDirty();
     },
@@ -4482,13 +4489,13 @@ function useElementOperations(input) {
       setTemplateElementsBySlideId
     ]
   );
-  const updateElementsById = useCallback(
+  const updateElementsById = React19.useCallback(
     (entries) => {
       if (entries.length === 0) {
         return;
       }
       if (masterView?.target) {
-        applyMasterViewWrite(updateMasterViewElements(masterView, masterView.target, entries));
+        applyMasterViewWrite(pptx.updateMasterViewElements(masterView, masterView.target, entries));
         return;
       }
       const patches = new Map(entries.map((entry) => [entry.id, entry.patch]));
@@ -4496,16 +4503,16 @@ function useElementOperations(input) {
       const apply = (list) => list.map(
         (el) => patches.has(el.id) ? { ...el, ...patches.get(el.id) } : el
       );
-      if (slideId && entries.some((entry) => isTemplateElementId(entry.id))) {
+      if (slideId && entries.some((entry) => chunkK5KZYY7I_js.isTemplateElementId(entry.id))) {
         setTemplateElementsBySlideId((prev) => ({
           ...prev,
           [slideId]: apply(prev[slideId] ?? [])
         }));
       }
-      if (entries.some((entry) => !isTemplateElementId(entry.id))) {
+      if (entries.some((entry) => !chunkK5KZYY7I_js.isTemplateElementId(entry.id))) {
         setSlides(
           (prev) => entries.reduce(
-            (acc, entry) => isTemplateElementId(entry.id) ? acc : updateElement(acc, activeSlideIndex, entry.id, entry.patch),
+            (acc, entry) => chunkK5KZYY7I_js.isTemplateElementId(entry.id) ? acc : pptx.updateElement(acc, activeSlideIndex, entry.id, entry.patch),
             prev
           )
         );
@@ -4522,7 +4529,7 @@ function useElementOperations(input) {
       setTemplateElementsBySlideId
     ]
   );
-  const updateSelectedElement = useCallback(
+  const updateSelectedElement = React19.useCallback(
     (updates) => {
       if (!selectedElementId) {
         return;
@@ -4531,9 +4538,9 @@ function useElementOperations(input) {
     },
     [selectedElementId, updateElementById]
   );
-  const updateSelectedShapeStyle = useCallback(
+  const updateSelectedShapeStyle = React19.useCallback(
     (updates) => {
-      if (!selectedElement || !hasShapeProperties(selectedElement)) {
+      if (!selectedElement || !pptx$1.hasShapeProperties(selectedElement)) {
         return;
       }
       updateSelectedElement({
@@ -4551,22 +4558,22 @@ function useElementOperations(input) {
     updateSelectedElement,
     listConversionScope
   });
-  const updateSlides = useCallback(
+  const updateSlides = React19.useCallback(
     (updater) => {
       setSlides((prev) => updater(prev));
     },
     [setSlides]
   );
   const masterViewTarget = masterView?.target ?? null;
-  const activeElements = masterViewTarget ? masterViewElements(masterView, masterViewTarget) : editTemplateMode ? templateElements : activeSlide?.elements ?? [];
-  const updateActiveElements = useCallback(
+  const activeElements = masterViewTarget ? pptx.masterViewElements(masterView, masterViewTarget) : editTemplateMode ? templateElements : activeSlide?.elements ?? [];
+  const updateActiveElements = React19.useCallback(
     (updater) => {
       if (masterView?.target) {
         applyMasterViewWrite(
-          replaceMasterViewElements(
+          pptx.replaceMasterViewElements(
             masterView,
             masterView.target,
-            updater(masterViewElements(masterView, masterView.target))
+            updater(pptx.masterViewElements(masterView, masterView.target))
           )
         );
         return;
@@ -4598,7 +4605,7 @@ function useElementOperations(input) {
       setTemplateElementsBySlideId
     ]
   );
-  const serializeSlides = useCallback(async () => {
+  const serializeSlides = React19.useCallback(async () => {
     return null;
   }, []);
   return {
@@ -4619,57 +4626,57 @@ function useElementOperations(input) {
 }
 function useSectionOperations(input) {
   const { sections, setSections, slides, setSlides, markDirty } = input;
-  const addSection$1 = useCallback(
+  const addSection = React19.useCallback(
     (name, afterSlideIndex) => {
-      const result = addSection(sections, slides, name, afterSlideIndex);
+      const result = pptx.addSection(sections, slides, name, afterSlideIndex);
       setSlides(result.slides);
       setSections(result.sections);
       markDirty();
     },
     [sections, slides, setSlides, setSections, markDirty]
   );
-  const renameSection$1 = useCallback(
+  const renameSection = React19.useCallback(
     (sectionId, newName) => {
-      const result = renameSection(sections, slides, sectionId, newName);
+      const result = pptx.renameSection(sections, slides, sectionId, newName);
       setSections(result.sections);
       setSlides(result.slides);
       markDirty();
     },
     [sections, slides, setSections, setSlides, markDirty]
   );
-  const deleteSection$1 = useCallback(
+  const deleteSection = React19.useCallback(
     (sectionId) => {
-      const result = deleteSection(sections, slides, sectionId);
+      const result = pptx.deleteSection(sections, slides, sectionId);
       setSections(result.sections);
       setSlides(result.slides);
       markDirty();
     },
     [sections, slides, setSections, setSlides, markDirty]
   );
-  const moveSectionUp$1 = useCallback(
+  const moveSectionUp = React19.useCallback(
     (sectionId) => {
-      setSections(moveSectionUp(sections, sectionId));
+      setSections(pptx.moveSectionUp(sections, sectionId));
       markDirty();
     },
     [sections, setSections, markDirty]
   );
-  const moveSectionDown$1 = useCallback(
+  const moveSectionDown = React19.useCallback(
     (sectionId) => {
-      setSections(moveSectionDown(sections, sectionId));
+      setSections(pptx.moveSectionDown(sections, sectionId));
       markDirty();
     },
     [sections, setSections, markDirty]
   );
-  const moveSlidesToSection$1 = useCallback(
+  const moveSlidesToSection = React19.useCallback(
     (slideIndexes, targetSectionId) => {
-      const result = moveSlidesToSection(sections, slides, slideIndexes, targetSectionId);
+      const result = pptx.moveSlidesToSection(sections, slides, slideIndexes, targetSectionId);
       setSlides(result.slides);
       setSections(result.sections);
       markDirty();
     },
     [sections, slides, setSlides, setSections, markDirty]
   );
-  const toggleSectionCollapse = useCallback(
+  const toggleSectionCollapse = React19.useCallback(
     (sectionId) => {
       setSections(
         (prev) => prev.map((sec) => sec.id === sectionId ? { ...sec, collapsed: !sec.collapsed } : sec)
@@ -4679,12 +4686,12 @@ function useSectionOperations(input) {
     [setSections, markDirty]
   );
   return {
-    addSection: addSection$1,
-    renameSection: renameSection$1,
-    deleteSection: deleteSection$1,
-    moveSectionUp: moveSectionUp$1,
-    moveSectionDown: moveSectionDown$1,
-    moveSlidesToSection: moveSlidesToSection$1,
+    addSection,
+    renameSection,
+    deleteSection,
+    moveSectionUp,
+    moveSectionDown,
+    moveSlidesToSection,
     toggleSectionCollapse
   };
 }
@@ -4779,14 +4786,14 @@ function createCanvasGestures(getInput, frames = animationFrames) {
         syncSelectionHandleOverlay(domEl, id, { x, y });
       }
       if (live) {
-        publishLiveGeometry(live.patcher, live.slideId, id, { x, y });
+        pptx.publishLiveGeometry(live.patcher, live.slideId, id, { x, y });
       }
     }
   }
   function paintResize(resize, transform) {
     const { x, y } = transform;
-    const width = Math.max(transform.width, MIN_ELEMENT_SIZE);
-    const height = Math.max(transform.height, MIN_ELEMENT_SIZE);
+    const width = Math.max(transform.width, chunkK5KZYY7I_js.MIN_ELEMENT_SIZE);
+    const height = Math.max(transform.height, chunkK5KZYY7I_js.MIN_ELEMENT_SIZE);
     resize.lastX = x;
     resize.lastY = y;
     resize.lastWidth = transform.width;
@@ -4802,7 +4809,7 @@ function createCanvasGestures(getInput, frames = animationFrames) {
     }
     const live = liveTarget();
     if (live) {
-      publishLiveGeometry(live.patcher, live.slideId, resize.elementId, { x, y, width, height });
+      pptx.publishLiveGeometry(live.patcher, live.slideId, resize.elementId, { x, y, width, height });
     }
   }
   function paintPending() {
@@ -4827,7 +4834,7 @@ function createCanvasGestures(getInput, frames = animationFrames) {
     }
     paintPending();
   }
-  const controller = createGestureController({
+  const controller = pptx.createGestureController({
     getScale: () => getInput().editorScale,
     // Axis-aligned, as the canvas has always moved and resized (no rotation).
     getElementBox: (id) => {
@@ -4843,7 +4850,7 @@ function createCanvasGestures(getInput, frames = animationFrames) {
     getGridSize: () => getInput().gridSpacingPx,
     getSnapToShape: () => getInput().snapToShape,
     getGuides: () => getInput().guides.map(({ axis, position }) => ({ axis, position })),
-    getMinSize: () => MIN_ELEMENT_SIZE,
+    getMinSize: () => chunkK5KZYY7I_js.MIN_ELEMENT_SIZE,
     getSnapExcludeIds: () => armed?.kind === "move" ? Object.keys(armed.drag.startPositionsById) : [],
     getStageOrigin: () => {
       const rect = getInput().canvasStageRef.current?.getBoundingClientRect();
@@ -4924,7 +4931,7 @@ function commitMove(input, drag) {
       const start = drag.startPositionsById[el.id];
       return start ? { ...el, x: start.x + dx, y: start.y + dy } : el;
     });
-    return applyReroutedConnectors(moved, rerouteConnectorsForMovedElements(moved, movedIds));
+    return chunkK5KZYY7I_js.applyReroutedConnectors(moved, chunkK5KZYY7I_js.rerouteConnectorsForMovedElements(moved, movedIds));
   };
   if (input.editTemplateMode) {
     const slideId = input.activeSlide?.id;
@@ -4955,8 +4962,8 @@ function commitResize(input, resize) {
       if (i !== input.activeSlideIndex) {
         return s;
       }
-      const rerouted = rerouteConnectorsForMovedElements(s.elements, movedIds);
-      return rerouted.length === 0 ? s : { ...s, elements: applyReroutedConnectors(s.elements, rerouted) };
+      const rerouted = chunkK5KZYY7I_js.rerouteConnectorsForMovedElements(s.elements, movedIds);
+      return rerouted.length === 0 ? s : { ...s, elements: chunkK5KZYY7I_js.applyReroutedConnectors(s.elements, rerouted) };
     })
   );
 }
@@ -5000,7 +5007,7 @@ function processMarqueeMove(e, marquee, canvasStageRef, canvasSize, editorScale,
 function processAdjustmentMove(e, adj, editorScale, updateElementById) {
   const dx = (e.clientX - adj.startClientX) / editorScale;
   const dy = (e.clientY - adj.startClientY) / editorScale;
-  const adjustments = getDraggedShapeAdjustments(adj, dx, dy);
+  const adjustments = pptx.getDraggedShapeAdjustments(adj, dx, dy);
   if (!adj.moved && Math.hypot(dx, dy) > 2) {
     adj.moved = true;
   }
@@ -5060,9 +5067,9 @@ function processPointerUp(input) {
 }
 function commitMarquee(marquee, editTemplateMode, templateElements, activeSlide, applySelection, clearSelection) {
   const sourceElements = editTemplateMode ? templateElements : activeSlide?.elements ?? [];
-  const hitIds = computeMarqueeHitIds(marquee, sourceElements);
+  const hitIds = pptx.computeMarqueeHitIds(marquee, sourceElements);
   if (marquee.additive) {
-    const merged = mergeAdditiveSelection(marquee.baseSelectionIds, hitIds);
+    const merged = pptx.mergeAdditiveSelection(marquee.baseSelectionIds, hitIds);
     if (merged.length > 0) {
       applySelection(merged[0], merged);
     } else {
@@ -5096,10 +5103,10 @@ function usePointerHandlers(input) {
     livePatcher,
     gestureRef
   } = input;
-  const inputRef = useRef(input);
+  const inputRef = React19.useRef(input);
   inputRef.current = input;
-  const gestures = useMemo(() => createCanvasGestures(() => inputRef.current), []);
-  useEffect(() => {
+  const gestures = React19.useMemo(() => createCanvasGestures(() => inputRef.current), []);
+  React19.useEffect(() => {
     if (gestureRef) {
       gestureRef.current = gestures;
     }
@@ -5110,7 +5117,7 @@ function usePointerHandlers(input) {
       }
     };
   }, [gestures, gestureRef]);
-  useEffect(() => {
+  React19.useEffect(() => {
     const tracker = { rafId: 0, pendingMoveEvent: null };
     const handlePointerMove = (e) => {
       tracker.pendingMoveEvent = e;
@@ -5206,21 +5213,21 @@ function useCanvasInteractions(input) {
     setPointerCommitNonce,
     transformCommittedText
   } = input;
-  const justSelectedRef = useRef(false);
-  const pressTargetRef = useRef(null);
+  const justSelectedRef = React19.useRef(false);
+  const pressTargetRef = React19.useRef(null);
   const slidePoint = (e) => {
     const rect = canvasStageRef.current?.getBoundingClientRect();
     const scale = editorScale || 1;
     return rect ? { x: (e.clientX - rect.left) / scale, y: (e.clientY - rect.top) / scale } : null;
   };
-  const resolvePressTarget = (elementId, e) => slideElements ? resolveGroupPressTarget(slideElements, elementId, slidePoint(e), effectiveSelectedIds) : elementId;
+  const resolvePressTarget = (elementId, e) => slideElements ? pptx.resolveGroupPressTarget(slideElements, elementId, slidePoint(e), effectiveSelectedIds) : elementId;
   const handleInlineEditCommit = () => {
     const editId = inlineEditingElementId;
     if (!editId) {
       return;
     }
     const el = elementLookup.get(editId);
-    if (el && hasTextProperties(el)) {
+    if (el && pptx$1.hasTextProperties(el)) {
       const reader = inlineEditingReaderRef?.current;
       const read = reader?.elementId === editId ? reader.read() : void 0;
       if (read?.kind === "unsupported") {
@@ -5228,7 +5235,7 @@ function useCanvasInteractions(input) {
       }
       const liveText = read?.snapshot.text ?? inlineEditingTextRef?.current ?? inlineEditingText;
       const committedText = transformCommittedText ? transformCommittedText(liveText, el.text) : liveText;
-      const textPatch = buildInlineTextCommitPatch(
+      const textPatch = pptx.buildInlineTextCommitPatch(
         el,
         committedText,
         read?.snapshot ?? inlineEditingSnapshotRef?.current
@@ -5239,8 +5246,8 @@ function useCanvasInteractions(input) {
         return;
       }
       const editorEl = document.querySelector("[data-inline-editor]");
-      const newHeight = resolveInlineEditAutoFitHeight(el.textStyle, el.height, editorEl);
-      const shrink = resolveInlineEditNormAutofitShrink(el.textStyle, el.height, editorEl);
+      const newHeight = pptx.resolveInlineEditAutoFitHeight(el.textStyle, el.height, editorEl);
+      const shrink = pptx.resolveInlineEditNormAutofitShrink(el.textStyle, el.height, editorEl);
       ops.updateElementById(editId, {
         ...textPatch,
         ...newHeight !== void 0 ? { height: newHeight } : {},
@@ -5257,17 +5264,17 @@ function useCanvasInteractions(input) {
     setInlineEditingElementId(null);
     setInlineEditingText("");
   };
-  const latestCommit = useRef(handleInlineEditCommit);
+  const latestCommit = React19.useRef(handleInlineEditCommit);
   latestCommit.current = handleInlineEditCommit;
-  const wasEditable = useRef(canEdit);
-  useLayoutEffect(() => {
+  const wasEditable = React19.useRef(canEdit);
+  React19.useLayoutEffect(() => {
     if (wasEditable.current && !canEdit) {
       latestCommit.current();
     }
     wasEditable.current = canEdit;
   }, [canEdit]);
   const openEquationEditorForElement = (el) => {
-    if (!hasTextProperties(el)) {
+    if (!pptx$1.hasTextProperties(el)) {
       return false;
     }
     const eqSeg = el.textSegments?.find((seg) => seg.equationXml);
@@ -5300,9 +5307,9 @@ function useCanvasInteractions(input) {
         justInteractedRef.current = false;
       } else {
         const el = elementLookup.get(elementId);
-        if (el && hasTextProperties(el) && canInteractWithElement(el, "textEdit")) {
+        if (el && pptx$1.hasTextProperties(el) && pptx.canInteractWithElement(el, "textEdit")) {
           if (!openEquationEditorForElement(el)) {
-            setPendingCaretPoint(e);
+            pptx.setPendingCaretPoint(e);
             setInlineEditingElementId(elementId);
             setInlineEditingText(el.text ?? "");
           }
@@ -5313,7 +5320,7 @@ function useCanvasInteractions(input) {
     }
   };
   const handleElementDoubleClick = (pressedId, e) => {
-    const elementId = mode === "present" || !slideElements ? pressedId : resolveGroupDoubleClickTarget(slideElements, pressedId, slidePoint(e));
+    const elementId = mode === "present" || !slideElements ? pressedId : pptx.resolveGroupDoubleClickTarget(slideElements, pressedId, slidePoint(e));
     if (elementId !== pressedId) {
       ops.applySelection(elementId);
     }
@@ -5324,7 +5331,7 @@ function useCanvasInteractions(input) {
     if (openEquationEditorForElement(el)) {
       return;
     }
-    if (hasTextProperties(el) && canInteractWithElement(el, "textEdit")) {
+    if (pptx$1.hasTextProperties(el) && pptx.canInteractWithElement(el, "textEdit")) {
       setInlineEditingElementId(elementId);
       setInlineEditingText(el.text ?? "");
     }
@@ -5349,7 +5356,7 @@ function useCanvasInteractions(input) {
       justSelectedRef.current = false;
     }
     const ids = !wasSelected ? [elementId] : effectiveSelectedIds.length ? effectiveSelectedIds : [elementId];
-    const movableIds = filterInteractableIds(ids, (id) => elementLookup.get(id), "move");
+    const movableIds = pptx.filterInteractableIds(ids, (id) => elementLookup.get(id), "move");
     if (movableIds.length === 0) {
       return;
     }
@@ -5360,7 +5367,7 @@ function useCanvasInteractions(input) {
       if (el) {
         startPositions[id] = { x: el.x, y: el.y };
       }
-      const domEl = document.querySelector(elementIdSelector(id));
+      const domEl = document.querySelector(pptx.elementIdSelector(id));
       if (domEl) {
         domEls.set(id, domEl);
       }
@@ -5430,7 +5437,7 @@ function useCanvasInteractions(input) {
   const handleResizePointerDown = (elementId, e, handle) => {
     e.stopPropagation();
     const el = elementLookup.get(elementId);
-    if (!el || !canInteractWithElement(el, "resize")) {
+    if (!el || !pptx.canInteractWithElement(el, "resize")) {
       return;
     }
     resizeStateRef.current = {
@@ -5443,7 +5450,7 @@ function useCanvasInteractions(input) {
       startHeight: el.height,
       handle,
       moved: false,
-      domEl: document.querySelector(elementIdSelector(elementId)),
+      domEl: document.querySelector(pptx.elementIdSelector(elementId)),
       lastX: el.x,
       lastY: el.y,
       lastWidth: el.width,
@@ -5453,7 +5460,7 @@ function useCanvasInteractions(input) {
   };
   const handleRotate = (elementId, rotationDeg) => {
     const el = elementLookup.get(elementId);
-    if (!el || !canInteractWithElement(el, "rotate")) {
+    if (!el || !pptx.canInteractWithElement(el, "rotate")) {
       return;
     }
     ops.updateElementById(elementId, { rotation: rotationDeg });
@@ -5474,10 +5481,10 @@ function useCanvasInteractions(input) {
   const handleAdjustmentPointerDown = (elementId, e, descriptor) => {
     e.stopPropagation();
     const el = elementLookup.get(elementId);
-    if (!el || !canInteractWithElement(el, "adjustHandle")) {
+    if (!el || !pptx.canInteractWithElement(el, "adjustHandle")) {
       return;
     }
-    shapeAdjustmentDragStateRef.current = beginShapeAdjustment(
+    shapeAdjustmentDragStateRef.current = pptx.beginShapeAdjustment(
       el,
       descriptor,
       e.clientX,
@@ -5523,7 +5530,7 @@ function createFileHandlers(deps) {
           h = Math.round(h * scale);
         }
         addElement({
-          id: generateElementId(),
+          id: pptx.generateElementId(),
           type: "image",
           x: Math.round((canvasSize.width - w) / 2),
           y: Math.round((canvasSize.height - h) / 2),
@@ -5534,7 +5541,7 @@ function createFileHandlers(deps) {
       };
       img.onerror = () => {
         addElement({
-          id: generateElementId(),
+          id: pptx.generateElementId(),
           type: "image",
           x: 100,
           y: 100,
@@ -5549,21 +5556,21 @@ function createFileHandlers(deps) {
   };
   const insertMediaFile = (file, shouldInsert) => {
     if (!activeSlide) {
-      return Promise.resolve(buildingBlockFailure("no-slide"));
+      return Promise.resolve(pptx.buildingBlockFailure("no-slide"));
     }
-    const mediaType = classifyMediaType(file.type);
+    const mediaType = pptx.classifyMediaType(file.type);
     if (!mediaType) {
-      return Promise.resolve(buildingBlockFailure("unsupported-type"));
+      return Promise.resolve(pptx.buildingBlockFailure("unsupported-type"));
     }
     const elFilePath = file.path;
     return new Promise((resolve) => {
       const insertMediaElement = (mediaSourceUrl, width, height) => {
         if (shouldInsert && !shouldInsert()) {
-          resolve(buildingBlockFailure("stale-target"));
+          resolve(pptx.buildingBlockFailure("stale-target"));
           return;
         }
         addElement({
-          id: generateElementId(),
+          id: pptx.generateElementId(),
           type: "media",
           mediaType,
           mediaMimeType: file.type || void 0,
@@ -5573,7 +5580,7 @@ function createFileHandlers(deps) {
           width,
           height
         });
-        resolve(BUILDING_BLOCK_OK);
+        resolve(pptx.BUILDING_BLOCK_OK);
       };
       const probeVideoSize = (probeSrc, mediaSourceUrl, release) => {
         const probeVideo = document.createElement("video");
@@ -5610,11 +5617,11 @@ function createFileHandlers(deps) {
         return;
       }
       const reader = new FileReader();
-      reader.onerror = () => resolve(buildingBlockFailure("decode-failed"));
+      reader.onerror = () => resolve(pptx.buildingBlockFailure("decode-failed"));
       reader.onload = () => {
         const dataUrl = reader.result;
         if (!dataUrl) {
-          resolve(buildingBlockFailure("decode-failed"));
+          resolve(pptx.buildingBlockFailure("decode-failed"));
           return;
         }
         if (mediaType === "audio") {
@@ -5646,13 +5653,13 @@ function createStructuredElementHandlers(deps) {
       return;
     }
     addElement({
-      id: generateElementId(),
+      id: pptx.generateElementId(),
       type: "smartArt",
       x: 100,
       y: 120,
       width: 600,
       height: 340,
-      smartArtData: buildSmartArtPresetData(
+      smartArtData: pptx.buildSmartArtPresetData(
         layout,
         defaultItems,
         (i) => `node-${Date.now()}-${i}-${Math.random().toString(36).slice(2, 8)}`
@@ -5664,7 +5671,7 @@ function createStructuredElementHandlers(deps) {
       return;
     }
     addElement({
-      id: generateElementId(),
+      id: pptx.generateElementId(),
       type: "shape",
       x: 120,
       y: 200,
@@ -5699,11 +5706,11 @@ function createStructuredElementHandlers(deps) {
   const applyHyperlink = (data) => {
     const sel = selectedElements[0];
     if (!sel) {
-      return buildingBlockFailure("no-selection");
+      return pptx.buildingBlockFailure("no-selection");
     }
-    const resolved = resolveHyperlinkEditResult(data);
-    if (resolved.url && !isUrlSafe(resolved.url)) {
-      return buildingBlockFailure("unsafe-url");
+    const resolved = pptx.resolveHyperlinkEditResult(data);
+    if (resolved.url && !chunkK5KZYY7I_js.isUrlSafe(resolved.url)) {
+      return pptx.buildingBlockFailure("unsafe-url");
     }
     const actionClick = {
       url: resolved.url || void 0,
@@ -5712,7 +5719,7 @@ function createStructuredElementHandlers(deps) {
     };
     ops.updateElementById(sel.id, { actionClick });
     history.markDirty();
-    return BUILDING_BLOCK_OK;
+    return pptx.BUILDING_BLOCK_OK;
   };
   const handleHyperlinkConfirm = (data) => {
     applyHyperlink(data);
@@ -5720,14 +5727,14 @@ function createStructuredElementHandlers(deps) {
   const removeHyperlink = () => {
     const sel = selectedElements[0];
     if (!sel) {
-      return buildingBlockFailure("no-selection");
+      return pptx.buildingBlockFailure("no-selection");
     }
     if (!sel.actionClick) {
-      return buildingBlockFailure("no-hyperlink");
+      return pptx.buildingBlockFailure("no-hyperlink");
     }
     ops.updateElementById(sel.id, { actionClick: void 0 });
     history.markDirty();
-    return BUILDING_BLOCK_OK;
+    return pptx.BUILDING_BLOCK_OK;
   };
   const handleInsertField = (fieldType, value) => {
     if (!activeSlide) {
@@ -5742,7 +5749,7 @@ function createStructuredElementHandlers(deps) {
     const displayText = value || fieldTexts[fieldType] || fieldType;
     const fieldGuid = `{${crypto.randomUUID().toUpperCase()}}`;
     addElement({
-      id: generateElementId(),
+      id: pptx.generateElementId(),
       type: "shape",
       x: 120,
       y: 200,
@@ -5764,11 +5771,11 @@ function createStructuredElementHandlers(deps) {
     if (!activeSlide) {
       return;
     }
-    const preset = ACTION_BUTTON_PRESETS.find((p) => p.shapeType === shapeType);
+    const preset = chunkK5KZYY7I_js.ACTION_BUTTON_PRESETS.find((p) => p.shapeType === shapeType);
     if (!preset) {
       return;
     }
-    const defaultPptxAction = elementActionToPptxAction({
+    const defaultPptxAction = pptx$1.elementActionToPptxAction({
       trigger: "click",
       type: preset.defaultAction
     });
@@ -5777,7 +5784,7 @@ function createStructuredElementHandlers(deps) {
       defaultPptxAction.highlightClick = true;
     }
     addElement({
-      id: generateElementId(),
+      id: pptx.generateElementId(),
       type: "shape",
       x: 150,
       y: 150,
@@ -5847,16 +5854,16 @@ function useInsertElements(input) {
     if (!activeSlide) {
       return;
     }
-    insertTextBoxForEditing(
+    pptx.insertTextBoxForEditing(
       {
-        id: generateElementId(),
+        id: pptx.generateElementId(),
         type: "text",
         x: 100,
         y: 100,
         width: 300,
         height: 60,
         text: "",
-        textStyle: { fontSize: DEFAULT_TEXT_FONT_SIZE }
+        textStyle: { fontSize: chunkK5KZYY7I_js.DEFAULT_TEXT_FONT_SIZE }
       },
       addElement,
       enterInlineEdit,
@@ -5868,7 +5875,7 @@ function useInsertElements(input) {
       return;
     }
     addElement({
-      id: generateElementId(),
+      id: pptx.generateElementId(),
       type: "shape",
       x: 150,
       y: 150,
@@ -5882,20 +5889,20 @@ function useInsertElements(input) {
       }
     });
   };
-  const handleAddTable = (rows = DEFAULT_TABLE_ROWS, columns = DEFAULT_TABLE_COLUMNS) => {
+  const handleAddTable = (rows = chunkK5KZYY7I_js.DEFAULT_TABLE_ROWS, columns = chunkK5KZYY7I_js.DEFAULT_TABLE_COLUMNS) => {
     if (!activeSlide) {
       return;
     }
     addElement({
-      ...newTableElement(rows, columns, 100, 200),
-      id: generateElementId()
+      ...pptx.newTableElement(rows, columns, 100, 200),
+      id: pptx.generateElementId()
     });
   };
   const handleAddChart = (chartKind, options) => {
     if (!activeSlide) {
       return;
     }
-    addElement(createDefaultChartElement(chartKind, void 0, options));
+    addElement(pptx.createDefaultChartElement(chartKind, void 0, options));
   };
   const structured = createStructuredElementHandlers({
     activeSlide,
@@ -5955,9 +5962,9 @@ async function renderToCanvas(element, options = {}) {
   return html2canvasPro(element, {
     ...options,
     // Clone only the captured element's branch: html2canvas would copy the whole page.
-    ignoreElements: html2canvasCaptureScope(element, options.ignoreElements),
+    ignoreElements: pptx.html2canvasCaptureScope(element, options.ignoreElements),
     onclone: async (doc, clonedEl) => {
-      await prepareHtml2CanvasClone(element, doc, clonedEl);
+      await pptx.prepareHtml2CanvasClone(element, doc, clonedEl);
       if (typeof userOnClone === "function") {
         userOnClone(doc, clonedEl);
       }
@@ -5991,14 +5998,14 @@ function buildRasterOptions(element, root, scale, backgroundColor, mode) {
       logging: false,
       ignoreElements: ignoreExportOverlayElements,
       ...root.untransformedRoot && {
-        onclone: (_doc, clone) => untransformExportClone(clone)
+        onclone: (_doc, clone) => pptx.untransformExportClone(clone)
       }
     })
   };
 }
 async function renderElementToRaster(element, scale = 2, backgroundColor, mode = "auto") {
-  const root = measureExportRoot(element);
-  return rasterizeElement(
+  const root = pptx.measureExportRoot(element);
+  return pptx.rasterizeElement(
     element,
     root.width,
     root.height,
@@ -6007,11 +6014,11 @@ async function renderElementToRaster(element, scale = 2, backgroundColor, mode =
   );
 }
 async function renderElementToRasterDataUrl(element, scale = 2) {
-  return rasterResultToPngDataUrl(await renderElementToRaster(element, scale));
+  return pptx.rasterResultToPngDataUrl(await renderElementToRaster(element, scale));
 }
 async function renderElementToTiles(element, scale = 2, backgroundColor, mode = "auto") {
-  const root = measureExportRoot(element);
-  return rasterizeElementTiles(
+  const root = pptx.measureExportRoot(element);
+  return pptx.rasterizeElementTiles(
     element,
     root.width,
     root.height,
@@ -6020,8 +6027,8 @@ async function renderElementToTiles(element, scale = 2, backgroundColor, mode = 
   );
 }
 async function renderElementToTiledCanvas(element, scale = 2, backgroundColor, mode = "auto") {
-  const root = measureExportRoot(element);
-  return rasterizeElementTiledToCanvas(
+  const root = pptx.measureExportRoot(element);
+  return pptx.rasterizeElementTiledToCanvas(
     element,
     root.width,
     root.height,
@@ -6055,10 +6062,10 @@ function useClipboardHandlers(input) {
     if (!selectedElement) {
       return;
     }
-    setClipboardPayload(buildElementClipboardPayload(selectedElement, editTemplateMode));
+    setClipboardPayload(pptx.buildElementClipboardPayload(selectedElement, editTemplateMode));
     const ids = new Set(effectiveSelectedIds);
     const selected = activeSlide?.elements.filter((element) => ids.has(element.id)) ?? [];
-    void copyElementsToSystemClipboard({
+    void pptx.copyElementsToSystemClipboard({
       elements: selected.length ? selected : [selectedElement],
       rasterize: (node) => renderElementToRasterDataUrl(node, 2).catch(() => null)
     });
@@ -6078,7 +6085,7 @@ function useClipboardHandlers(input) {
     handleDelete();
   };
   const insertClone = (source) => {
-    const clone = cloneElementForPaste(source, { intoTemplate: editTemplateMode });
+    const clone = pptx.cloneElementForPaste(source, { intoTemplate: editTemplateMode });
     ops.updateActiveElements((els) => [...els, clone]);
     ops.applySelection(clone.id);
     history.markDirty();
@@ -6106,12 +6113,12 @@ function useClipboardHandlers(input) {
 }
 function useMergeShapesHandler(input) {
   const { activeSlide, activeSlideIndex, selectedElements, ops, history } = input;
-  const canMergeShapes$1 = canMergeShapes(selectedElements);
+  const canMergeShapes = pptx.canMergeShapes(selectedElements);
   const handleMergeShapes = (operation) => {
     if (!activeSlide) {
       return;
     }
-    const plan = planMergeShapes(operation, selectedElements);
+    const plan = pptx.planMergeShapes(operation, selectedElements);
     if (!plan) {
       return;
     }
@@ -6121,14 +6128,14 @@ function useMergeShapesHandler(input) {
     }
     ops.updateSlides(
       (prev) => prev.map(
-        (slide, i) => i === activeSlideIndex ? { ...slide, elements: applyMergeShapesPlan(slide.elements, plan) } : slide
+        (slide, i) => i === activeSlideIndex ? { ...slide, elements: pptx.applyMergeShapesPlan(slide.elements, plan) } : slide
       )
     );
     const createdIds = plan.created.map((el) => el.id);
     ops.applySelection(createdIds[0] ?? null, createdIds.length > 1 ? createdIds : []);
     history.markDirty();
   };
-  return { handleMergeShapes, canMergeShapes: canMergeShapes$1 };
+  return { handleMergeShapes, canMergeShapes };
 }
 var ALIGN_EDGE_BY_KEY = {
   left: "left",
@@ -6153,7 +6160,7 @@ function useGroupAlignLayerHandlers(input) {
     history
   } = input;
   const updateElementsOwning = (elementId, updater) => {
-    if (editTemplateMode && !isTemplateElementId(elementId)) {
+    if (editTemplateMode && !chunkK5KZYY7I_js.isTemplateElementId(elementId)) {
       ops.updateSlides(
         (prev) => prev.map(
           (slide, index) => index === activeSlideIndex ? { ...slide, elements: updater(slide.elements) } : slide
@@ -6168,10 +6175,10 @@ function useGroupAlignLayerHandlers(input) {
     if (ids.length < 2 || !activeSlide) {
       return;
     }
-    if (!selectedElements.every((el) => canInteractWithElement(el, "group"))) {
+    if (!selectedElements.every((el) => pptx.canInteractWithElement(el, "group"))) {
       return;
     }
-    const { elements, groupId } = groupElements(ops.activeElements, ids, generateElementId());
+    const { elements, groupId } = pptx.groupElements(ops.activeElements, ids, pptx.generateElementId());
     if (groupId === null) {
       return;
     }
@@ -6183,15 +6190,15 @@ function useGroupAlignLayerHandlers(input) {
     if (!selectedElement || selectedElement.type !== "group" || !activeSlide) {
       return;
     }
-    if (!canInteractWithElement(selectedElement, "group")) {
+    if (!pptx.canInteractWithElement(selectedElement, "group")) {
       return;
     }
     const group = selectedElement;
-    const intoTemplate = isTemplateElementId(group.id);
+    const intoTemplate = chunkK5KZYY7I_js.isTemplateElementId(group.id);
     const childIds = group.children.map(
-      (child) => intoTemplate ? makeCloneId(true, child.id || group.id) : child.id || generateElementId()
+      (child) => intoTemplate ? chunkK5KZYY7I_js.makeCloneId(true, child.id || group.id) : child.id || pptx.generateElementId()
     );
-    const { elements, childIds: usedIds } = ungroupElements(
+    const { elements, childIds: usedIds } = pptx.ungroupElements(
       ops.activeElements,
       group.id,
       childIds,
@@ -6217,7 +6224,7 @@ function useGroupAlignLayerHandlers(input) {
     if (!edge || selectedElements.length === 0) {
       return;
     }
-    const positions = alignElements(selectedElements, edge, { slideSize: canvasSize });
+    const positions = pptx.alignElements(selectedElements, edge, { slideSize: canvasSize });
     for (const [id, pos] of positions) {
       const el = elementLookup.get(id);
       if (!el) {
@@ -6235,7 +6242,7 @@ function useGroupAlignLayerHandlers(input) {
     if (!distAxis) {
       return;
     }
-    const positions = distributeElements(selectedElements, distAxis);
+    const positions = pptx.distributeElements(selectedElements, distAxis);
     for (const [id, pos] of positions) {
       const el = elementLookup.get(id);
       if (!el) {
@@ -6246,7 +6253,7 @@ function useGroupAlignLayerHandlers(input) {
     history.markDirty();
   };
   const canDistribute = selectedElements.length >= 3;
-  const selectionGroupable = selectedElements.every((el) => canInteractWithElement(el, "group"));
+  const selectionGroupable = selectedElements.every((el) => pptx.canInteractWithElement(el, "group"));
   const handleMoveLayer = (direction) => {
     if (!selectedElement || !activeSlide) {
       return;
@@ -6254,7 +6261,7 @@ function useGroupAlignLayerHandlers(input) {
     const id = selectedElement.id;
     updateElementsOwning(
       id,
-      (els) => direction === "forward" ? bringForward(els, id) : direction === "backward" ? sendBackward(els, id) : els
+      (els) => direction === "forward" ? pptx.bringForward(els, id) : direction === "backward" ? pptx.sendBackward(els, id) : els
     );
     history.markDirty();
   };
@@ -6265,7 +6272,7 @@ function useGroupAlignLayerHandlers(input) {
     const id = selectedElement.id;
     updateElementsOwning(
       id,
-      (els) => direction === "front" ? bringToFront(els, id) : sendToBack(els, id)
+      (els) => direction === "front" ? pptx.bringToFront(els, id) : pptx.sendToBack(els, id)
     );
     history.markDirty();
   };
@@ -6291,7 +6298,7 @@ function useGroupAlignLayerHandlers(input) {
   };
 }
 function focusInspectorSection(formatPane, anchor) {
-  formatPane.requestFormatPane(anchor ? formatSectionForAnchor(anchor) : null, { focus: true });
+  formatPane.requestFormatPane(anchor ? pptx.formatSectionForAnchor(anchor) : null, { focus: true });
 }
 function useElementManipulation(input) {
   const {
@@ -6382,13 +6389,13 @@ function useElementManipulation(input) {
         }
         break;
       case "edit-alt-text":
-        focusInspectorSection(formatPane, contextMenuInspectorAnchor("edit-alt-text"));
+        focusInspectorSection(formatPane, pptx.contextMenuInspectorAnchor("edit-alt-text"));
         break;
       case "size-and-position":
-        focusInspectorSection(formatPane, contextMenuInspectorAnchor("size-and-position"));
+        focusInspectorSection(formatPane, pptx.contextMenuInspectorAnchor("size-and-position"));
         break;
       case "format-shape":
-        focusInspectorSection(formatPane, contextMenuInspectorAnchor("format-shape"));
+        focusInspectorSection(formatPane, pptx.contextMenuInspectorAnchor("format-shape"));
         break;
     }
   };
@@ -6430,13 +6437,13 @@ function useSlideManagement(input) {
     theme,
     setTemplateElementsBySlideId
   } = input;
-  const [pendingLayoutArtwork, setPendingLayoutArtwork] = useState([]);
-  useEffect(() => {
+  const [pendingLayoutArtwork, setPendingLayoutArtwork] = React19.useState([]);
+  React19.useEffect(() => {
     if (!pendingLayoutArtwork.length) {
       return;
     }
     const accepted = pendingLayoutArtwork.filter(
-      ({ draft }) => locateInsertedSlide(slides, draft).completion !== "none"
+      ({ draft }) => pptx.locateInsertedSlide(slides, draft).completion !== "none"
     );
     if (accepted.length && setTemplateElementsBySlideId) {
       setTemplateElementsBySlideId((current) => ({
@@ -6450,7 +6457,7 @@ function useSlideManagement(input) {
   }, [pendingLayoutArtwork, setTemplateElementsBySlideId, slides]);
   const handleAddSlideAfter = (afterIndex) => {
     const insertAt = Math.max(0, Math.min(afterIndex + 1, slides.length));
-    const newSlide = createBlankSlide(slides.length + 1);
+    const newSlide = pptx.createBlankSlide(slides.length + 1);
     ops.updateSlides((prev) => {
       const next = [...prev];
       next.splice(insertAt, 0, newSlide);
@@ -6468,7 +6475,7 @@ function useSlideManagement(input) {
       const next = [...prev];
       const [moved] = next.splice(fromIndex, 1);
       next.splice(toIndex, 0, moved);
-      return remapZoomTargets(prev, next);
+      return pptx.remapZoomTargets(prev, next);
     });
     setActiveSlideIndex(toIndex);
     history.markDirty();
@@ -6503,8 +6510,8 @@ function useSlideManagement(input) {
     if (!request.copies.length) {
       return;
     }
-    ops.updateSlides((previous) => insertSlidePaste(previous, request));
-    setTemplateElementsBySlideId?.((previous) => applySlidePasteTemplates(previous, request));
+    ops.updateSlides((previous) => pptx.insertSlidePaste(previous, request));
+    setTemplateElementsBySlideId?.((previous) => pptx.applySlidePasteTemplates(previous, request));
     setActiveSlideIndex(request.insertAt);
     history.markDirty();
   };
@@ -6521,7 +6528,7 @@ function useSlideManagement(input) {
         if (!src) {
           continue;
         }
-        const clone = { ...duplicateSlide(src, next.length + 1), id: makeSlideId() };
+        const clone = { ...pptx$1.duplicateSlide(src, next.length + 1), id: pptx.makeSlideId() };
         next.splice(i + offset + 1, 0, clone);
         offset++;
       }
@@ -6548,7 +6555,7 @@ function useSlideManagement(input) {
   const handleInsertSlideFromLayout = (layoutPath, layoutName) => {
     const insertAt = activeSlideIndex + 1;
     const draft = {
-      ...createBlankSlide(slides.length + 1),
+      ...pptx.createBlankSlide(slides.length + 1),
       layoutPath,
       ...layoutName ? { layoutName } : {}
     };
@@ -6560,7 +6567,7 @@ function useSlideManagement(input) {
       void handler.applyLayoutToSlide(0, layoutPath, [draft]).then(
         async (updated) => {
           const templateElements = await handler.getTemplateElementsForSlide(updated.id).catch(() => []);
-          ops.updateSlides((prev) => placeInsertedLayout(prev, draft, updated).slides);
+          ops.updateSlides((prev) => pptx.placeInsertedLayout(prev, draft, updated).slides);
           if (setTemplateElementsBySlideId) {
             setPendingLayoutArtwork((pending) => [
               ...pending,
@@ -6577,9 +6584,9 @@ function useSlideManagement(input) {
   };
   const handleInsertSlideFromTemplate = (templateId) => {
     const insertAt = activeSlideIndex + 1;
-    const draft = buildSlideTemplateSlide(templateId, makeSlideId(), slides.length + 1, {
+    const draft = pptx.buildSlideTemplateSlide(templateId, pptx.makeSlideId(), slides.length + 1, {
       ...canvasSize ? { slideWidth: canvasSize.width, slideHeight: canvasSize.height } : {},
-      scheme: templateSchemeFromTheme(theme?.colorScheme)
+      scheme: pptx.templateSchemeFromTheme(theme?.colorScheme)
     });
     ops.updateSlides((prev) => insertSlideFromLayoutUpdater(prev, activeSlideIndex, draft));
     setActiveSlideIndex(insertAt);
@@ -6618,7 +6625,7 @@ function createTableMergeHandlers(input) {
     if (!nextCell || nextCell.hMerge || nextCell.vMerge) {
       return;
     }
-    const newTableData = mergeCells(
+    const newTableData = chunkK5KZYY7I_js.mergeCells(
       [
         { row: rowIndex, col: columnIndex },
         { row: rowIndex, col: nextColIdx }
@@ -6626,7 +6633,7 @@ function createTableMergeHandlers(input) {
       td
     );
     const updates = { tableData: newTableData };
-    const newRawXml = updateMergeAttrsInRawXml(selectedElement, newTableData);
+    const newRawXml = chunkK5KZYY7I_js.updateMergeAttrsInRawXml(selectedElement, newTableData);
     if (newRawXml) {
       updates.rawXml = newRawXml;
     }
@@ -6652,7 +6659,7 @@ function createTableMergeHandlers(input) {
     if (!targetNextCell || targetNextCell.hMerge || targetNextCell.vMerge) {
       return;
     }
-    const newTableData = mergeCells(
+    const newTableData = chunkK5KZYY7I_js.mergeCells(
       [
         { row: rowIndex, col: columnIndex },
         { row: targetNextRowIdx, col: columnIndex }
@@ -6660,7 +6667,7 @@ function createTableMergeHandlers(input) {
       td
     );
     const updates = { tableData: newTableData };
-    const newRawXml = updateMergeAttrsInRawXml(selectedElement, newTableData);
+    const newRawXml = chunkK5KZYY7I_js.updateMergeAttrsInRawXml(selectedElement, newTableData);
     if (newRawXml) {
       updates.rawXml = newRawXml;
     }
@@ -6675,9 +6682,9 @@ function createTableMergeHandlers(input) {
       return;
     }
     const td = selectedElement.tableData;
-    const newTableData = mergeCells(ts.selectedCells, td);
+    const newTableData = chunkK5KZYY7I_js.mergeCells(ts.selectedCells, td);
     const updates = { tableData: newTableData };
-    const newRawXml = updateMergeAttrsInRawXml(selectedElement, newTableData);
+    const newRawXml = chunkK5KZYY7I_js.updateMergeAttrsInRawXml(selectedElement, newTableData);
     if (newRawXml) {
       updates.rawXml = newRawXml;
     }
@@ -6694,9 +6701,9 @@ function createTableMergeHandlers(input) {
     }
     const { rowIndex, columnIndex } = ts;
     const td = selectedElement.tableData;
-    const newTableData = splitCell(rowIndex, columnIndex, td);
+    const newTableData = chunkK5KZYY7I_js.splitCell(rowIndex, columnIndex, td);
     const updates = { tableData: newTableData };
-    const newRawXml = updateMergeAttrsInRawXml(selectedElement, newTableData);
+    const newRawXml = chunkK5KZYY7I_js.updateMergeAttrsInRawXml(selectedElement, newTableData);
     if (newRawXml) {
       updates.rawXml = newRawXml;
     }
@@ -6726,7 +6733,7 @@ function createTableStructHandlers(input) {
       return;
     }
     if (end) {
-      const outcome = resolveTableCellEditEnd(el, rowIndex, colIndex, end, {
+      const outcome = pptx.resolveTableCellEditEnd(el, rowIndex, colIndex, end, {
         ...transformCommittedText ? { transformText: transformCommittedText } : {}
       });
       if (outcome.element) {
@@ -6745,13 +6752,13 @@ function createTableStructHandlers(input) {
       });
       return;
     }
-    const text = transformCommittedText ? transformCommittedText(rawText, getCellText(el, rowIndex, colIndex)) : rawText;
+    const text = transformCommittedText ? transformCommittedText(rawText, pptx.getCellText(el, rowIndex, colIndex)) : rawText;
     const updates = {};
     if (el.tableData) {
-      updates.tableData = setCellText(el, rowIndex, colIndex, text).tableData;
+      updates.tableData = pptx.setCellText(el, rowIndex, colIndex, text).tableData;
     }
     if (el.rawXml) {
-      const newRawXml = updateCellTextInRawXml(el, rowIndex, colIndex, text);
+      const newRawXml = chunkK5KZYY7I_js.updateCellTextInRawXml(el, rowIndex, colIndex, text);
       if (newRawXml) {
         updates.rawXml = newRawXml;
       }
@@ -6772,7 +6779,7 @@ function createTableStructHandlers(input) {
     if (!selectedElement || selectedElement.type !== "table") {
       return;
     }
-    const patch = tableCellsTextStylePatch(
+    const patch = pptx.tableCellsTextStylePatch(
       selectedElement,
       selectedTableCells(),
       styleUpdates
@@ -6787,7 +6794,7 @@ function createTableStructHandlers(input) {
     if (!selectedElement || selectedElement.type !== "table") {
       return;
     }
-    const patch = tableCellsChangeCasePatch(selectedElement, selectedTableCells(), mode);
+    const patch = pptx.tableCellsChangeCasePatch(selectedElement, selectedTableCells(), mode);
     if (Object.keys(patch).length === 0) {
       return;
     }
@@ -6822,7 +6829,7 @@ function createTableStructHandlers(input) {
       return;
     }
     const rowIdx = ts?.rowIndex ?? 0;
-    const next = insertTableElementRow(selectedElement, rowIdx, position);
+    const next = pptx.insertTableElementRow(selectedElement, rowIdx, position);
     ops.updateSelectedElement({ tableData: next.tableData, rawXml: next.rawXml });
     history.markDirty();
   };
@@ -6831,7 +6838,7 @@ function createTableStructHandlers(input) {
       return;
     }
     const rowIdx = ts?.rowIndex ?? 0;
-    const next = removeTableElementRow(selectedElement, rowIdx);
+    const next = pptx.removeTableElementRow(selectedElement, rowIdx);
     if (next === selectedElement) {
       return;
     }
@@ -6843,7 +6850,7 @@ function createTableStructHandlers(input) {
       return;
     }
     const colIdx = ts?.columnIndex ?? 0;
-    const next = insertTableElementColumn(selectedElement, colIdx, position);
+    const next = pptx.insertTableElementColumn(selectedElement, colIdx, position);
     ops.updateSelectedElement({ tableData: next.tableData, rawXml: next.rawXml });
     history.markDirty();
   };
@@ -6852,7 +6859,7 @@ function createTableStructHandlers(input) {
       return;
     }
     const colIdx = ts?.columnIndex ?? 0;
-    const next = removeTableElementColumn(selectedElement, colIdx);
+    const next = pptx.removeTableElementColumn(selectedElement, colIdx);
     if (next === selectedElement) {
       return;
     }
@@ -6904,13 +6911,13 @@ function useExportSaveAs(input) {
     slideSizeEmu
   } = input;
   const handleSaveAsFormat = async (format, reason = "saveAs") => {
-    const downloadName = savedPresentationFileName(filePath, format);
+    const downloadName = pptx.savedPresentationFileName(filePath, format);
     try {
       const data = await serializeSlides(reason === "save" ? void 0 : format);
       if (!data) {
         return false;
       }
-      const result = await deliverPresentationResult({
+      const result = await pptx.deliverPresentationResult({
         storage,
         bytes: data,
         format,
@@ -6927,9 +6934,9 @@ function useExportSaveAs(input) {
   };
   const handleExportJson = () => {
     const sourceName = filePath ? filePath.replace(/\\/gu, "/").split("/").pop() : void 0;
-    const slideSize = resolveSlideSizeSelection({ current: slideSizeEmu, canvas: canvasSize }).size;
+    const slideSize = pptx.resolveSlideSizeSelection({ current: slideSizeEmu, canvas: canvasSize }).size;
     const data = {
-      slides: buildSaveSlides(slides, templateElementsBySlideId),
+      slides: chunkK5KZYY7I_js.buildSaveSlides(slides, templateElementsBySlideId),
       width: canvasSize.width,
       height: canvasSize.height,
       widthEmu: slideSize.widthEmu,
@@ -6948,7 +6955,7 @@ function useExportSaveAs(input) {
       handoutMaster
     };
     try {
-      exportDeckJson(data, sourceName);
+      pptx.exportDeckJson(data, sourceName);
     } catch (err) {
       console.error("[PowerPointViewer] JSON export failed:", err);
     }
@@ -6981,14 +6988,14 @@ function useExportSaveAs(input) {
 async function exportSlideToPngBlob(slideElement, options = {}) {
   const { scale = 2, backgroundColor } = options;
   const result = await renderElementToRaster(slideElement, scale, backgroundColor);
-  return rasterResultToPngBlob(result);
+  return pptx.rasterResultToPngBlob(result);
 }
 async function exportSlideAsPng(slideElement, slideIndex, options = {}) {
   const blob = await exportSlideToPngBlob(slideElement, options);
-  downloadBlob(blob, `slide-${slideIndex + 1}.png`);
+  pptx.downloadBlob(blob, `slide-${slideIndex + 1}.png`);
 }
 async function copySlideToClipboard(slideElement, options = {}) {
-  await copyPngToClipboard(exportSlideToPngBlob(slideElement, options));
+  await pptx.copyPngToClipboard(exportSlideToPngBlob(slideElement, options));
 }
 async function captureSlidesAsPngDataUrls(slideStageRef, slideIndices, setActiveSlide, currentSlideIndex, options = {}) {
   const { scale = 2, onProgress } = options;
@@ -7012,13 +7019,13 @@ async function captureSlidesAsPngDataUrls(slideStageRef, slideIndices, setActive
 }
 function tilesToPdfPage(tilesResult) {
   return tilesResult.tiles.map((tile) => ({
-    image: canvasToJpegData(tile.canvas),
-    placement: placeTileOnPage(
+    image: chunkK5KZYY7I_js.canvasToJpegData(tile.canvas),
+    placement: pptx.placeTileOnPage(
       tile,
       tilesResult.fullWidth,
       tilesResult.fullHeight,
-      PDF_SLIDES_PAGE_WIDTH_PT,
-      PDF_SLIDES_PAGE_HEIGHT_PT
+      pptx.PDF_SLIDES_PAGE_WIDTH_PT,
+      pptx.PDF_SLIDES_PAGE_HEIGHT_PT
     )
   }));
 }
@@ -7043,10 +7050,10 @@ async function exportAllSlidesAsPdf(slideStageRef, totalSlides, setActiveSlide, 
   onProgress?.(totalSlides, totalSlides);
   setActiveSlide(currentSlideIndex);
   if (pages.length === 0) {
-    throw new Error(translationsEn["pptx.export.errorNoSlidesPdf"]);
+    throw new Error(i18n.translationsEn["pptx.export.errorNoSlidesPdf"]);
   }
-  const pdfBlobUrl = buildPdfFromTiledImageData(pages);
-  downloadDataUrl(pdfBlobUrl, filename);
+  const pdfBlobUrl = chunkK5KZYY7I_js.buildPdfFromTiledImageData(pages);
+  pptx.downloadDataUrl(pdfBlobUrl, filename);
 }
 async function exportAllSlidesAsNotesPdf(slideStageRef, totalSlides, setActiveSlide, currentSlideIndex, slideNotes, filename = "presentation-notes.pdf", options = {}) {
   const { scale = 2, onProgress, signal } = options;
@@ -7073,10 +7080,10 @@ async function exportAllSlidesAsNotesPdf(slideStageRef, totalSlides, setActiveSl
   onProgress?.(totalSlides, totalSlides);
   setActiveSlide(currentSlideIndex);
   if (pages.length === 0) {
-    throw new Error(translationsEn["pptx.export.errorNoSlidesNotesPdf"]);
+    throw new Error(i18n.translationsEn["pptx.export.errorNoSlidesNotesPdf"]);
   }
-  const pdfDataUrl = buildNotesPdf(pages);
-  downloadDataUrl(pdfDataUrl, filename);
+  const pdfDataUrl = chunkK5KZYY7I_js.buildNotesPdf(pages);
+  pptx.downloadDataUrl(pdfDataUrl, filename);
 }
 async function exportAllSlidesAsVideo(slideStageRef, totalSlides, setActiveSlide, currentSlideIndex, options = {}) {
   const {
@@ -7087,7 +7094,7 @@ async function exportAllSlidesAsVideo(slideStageRef, totalSlides, setActiveSlide
     onRecordProgress,
     signal
   } = options;
-  const format = requireVideoRecordingFormat();
+  const format = pptx.requireVideoRecordingFormat();
   const slideCanvases = [];
   for (let i = 0; i < totalSlides; i++) {
     if (signal?.aborted) {
@@ -7106,7 +7113,7 @@ async function exportAllSlidesAsVideo(slideStageRef, totalSlides, setActiveSlide
   }
   setActiveSlide(currentSlideIndex);
   if (slideCanvases.length === 0) {
-    throw new Error(translationsEn["pptx.export.errorNoSlidesVideo"]);
+    throw new Error(i18n.translationsEn["pptx.export.errorNoSlidesVideo"]);
   }
   const firstCanvas = slideCanvases[0];
   const recordingCanvas = document.createElement("canvas");
@@ -7114,7 +7121,7 @@ async function exportAllSlidesAsVideo(slideStageRef, totalSlides, setActiveSlide
   recordingCanvas.height = firstCanvas.height;
   const ctx = recordingCanvas.getContext("2d");
   if (!ctx) {
-    throw new Error(translationsEn["pptx.export.errorNo2dContext"]);
+    throw new Error(i18n.translationsEn["pptx.export.errorNo2dContext"]);
   }
   const fps = 30;
   const stream = recordingCanvas.captureStream(fps);
@@ -7143,8 +7150,8 @@ async function exportAllSlidesAsVideo(slideStageRef, totalSlides, setActiveSlide
       const duration = slideTimingsMs?.[i] ?? slideDurationMs;
       ctx.clearRect(0, 0, recordingCanvas.width, recordingCanvas.height);
       ctx.drawImage(slideCanvases[i], 0, 0);
-      const frameInterval = fpsToFrameIntervalMs(fps);
-      const framesNeeded = segmentFrameCount(duration, fps);
+      const frameInterval = pptx.fpsToFrameIntervalMs(fps);
+      const framesNeeded = pptx.segmentFrameCount(duration, fps);
       for (let f = 0; f < framesNeeded; f++) {
         if (signal?.aborted) {
           recorder.stop();
@@ -7161,13 +7168,13 @@ async function exportAllSlidesAsVideo(slideStageRef, totalSlides, setActiveSlide
     onProgress?.(totalSlides, totalSlides);
     return new Blob(chunks, { type: format.blobType });
   } finally {
-    stopCaptureStream(stream);
+    pptx.stopCaptureStream(stream);
   }
 }
 
 // src/viewer/utils/export-gif.ts
 function frameFromCanvas(canvas, maxSide) {
-  const { width, height } = clampGifDimensions(canvas.width, canvas.height, maxSide);
+  const { width, height } = pptx.clampGifDimensions(canvas.width, canvas.height, maxSide);
   let source = canvas;
   if (width !== canvas.width || height !== canvas.height) {
     const scaled = canvas.ownerDocument.createElement("canvas");
@@ -7190,7 +7197,7 @@ async function exportAllSlidesAsGif(slideStageRef, totalSlides, setActiveSlide, 
   const {
     scale = 0.5,
     slideDurationMs = 2e3,
-    maxSide = GIF_POST_CAPTURE_MAX_SIDE,
+    maxSide = pptx.GIF_POST_CAPTURE_MAX_SIDE,
     onProgress,
     signal
   } = options;
@@ -7215,9 +7222,9 @@ async function exportAllSlidesAsGif(slideStageRef, totalSlides, setActiveSlide, 
   }
   setActiveSlide(currentSlideIndex);
   if (frames.length === 0) {
-    throw new Error(translationsEn["pptx.export.errorNoSlidesGif"]);
+    throw new Error(i18n.translationsEn["pptx.export.errorNoSlidesGif"]);
   }
-  const gifBytes = encodeGif(frames, Math.round(slideDurationMs / 10));
+  const gifBytes = pptx.encodeGif(frames, Math.round(slideDurationMs / 10));
   onProgress?.(totalSlides, totalSlides);
   const buf = new ArrayBuffer(gifBytes.length);
   new Uint8Array(buf).set(gifBytes);
@@ -7250,7 +7257,7 @@ function injectFontFaces(svg, fontFaces) {
   return `${svg.slice(0, closingBracket + 1)}<defs>${styleBlock}</defs>${svg.slice(closingBracket + 1)}`;
 }
 function exportSlideToSvg(slide, width, height, options = {}) {
-  let svg = SvgExporter.exportSlide(slide, width, height, options);
+  let svg = pptx$1.SvgExporter.exportSlide(slide, width, height, options);
   if (options.embedFonts && options.fontFaces?.length) {
     svg = injectFontFaces(svg, options.fontFaces);
   }
@@ -7261,7 +7268,7 @@ function exportSlideToSvg(slide, width, height, options = {}) {
 async function exportPresentationPdf(slideStageRef, setActiveSlide, currentSlideIndex, filename, options) {
   const { scale = 2, onProgress, signal } = options;
   try {
-    return await runPdfExport({
+    return await pptx.runPdfExport({
       settings: options.settings,
       vector: {
         document,
@@ -7291,8 +7298,8 @@ async function exportPresentationPdf(slideStageRef, setActiveSlide, currentSlide
             logging: false,
             ignoreElements: ignoreExportOverlayElements,
             // The vector pass draws the stage without its zoom; the fallback must match.
-            ...measureExportRoot(stage).untransformedRoot && {
-              onclone: (_doc, clone) => untransformExportClone(clone)
+            ...pptx.measureExportRoot(stage).untransformedRoot && {
+              onclone: (_doc, clone) => pptx.untransformExportClone(clone)
             }
           });
         },
@@ -7310,7 +7317,7 @@ async function exportPresentationPdf(slideStageRef, setActiveSlide, currentSlide
         filename,
         { scale, ...onProgress ? { onProgress } : {}, ...signal ? { signal } : {} }
       ),
-      save: (blob) => downloadBlob(blob, filename),
+      save: (blob) => pptx.downloadBlob(blob, filename),
       ...options.hostFonts ? { hostFonts: options.hostFonts } : {},
       ...options.onApproximated ? { onApproximated: options.onApproximated } : {},
       ...options.notify ? { notify: options.notify } : {},
@@ -7334,7 +7341,7 @@ function useExportMediaHandlers(input) {
     setExportStatusMessage
   } = input;
   const slideCount = slides.length;
-  const handleExportVideo = useCallback(async () => {
+  const handleExportVideo = React19.useCallback(async () => {
     if (!canvasStageRef.current) {
       return;
     }
@@ -7345,7 +7352,7 @@ function useExportMediaHandlers(input) {
     setExportProgress(0);
     setExportModalOpen(true);
     try {
-      const { scale } = resolveExportCaptureDecision(imageResolutionScale, "video");
+      const { scale } = pptx.resolveExportCaptureDecision(imageResolutionScale, "video");
       const blob = await exportAllSlidesAsVideo(
         canvasStageRef,
         slideCount,
@@ -7355,22 +7362,22 @@ function useExportMediaHandlers(input) {
           scale,
           slideDurationMs: 3e3,
           onProgress: (current, total) => {
-            setExportProgress(slideProgressPercent(current, total, 45));
-            setExportStatusMessage(slideStatusLabel("Capturing", current, total));
+            setExportProgress(pptx.slideProgressPercent(current, total, 45));
+            setExportStatusMessage(pptx.slideStatusLabel("Capturing", current, total));
           },
           onRecordProgress: (current, total) => {
-            setExportProgress(recordProgressPercent(current, total));
-            setExportStatusMessage(slideStatusLabel("Recording", current, total));
+            setExportProgress(pptx.recordProgressPercent(current, total));
+            setExportStatusMessage(pptx.slideStatusLabel("Recording", current, total));
           },
           signal: abortCtrl.signal
         }
       );
-      setExportProgress(EXPORT_ASSEMBLING_PERCENT);
+      setExportProgress(pptx.EXPORT_ASSEMBLING_PERCENT);
       setExportStatusMessage("Saving file...");
-      downloadBlob(blob, videoFileName("presentation", blob));
-      setExportProgress(EXPORT_DONE_PERCENT);
+      pptx.downloadBlob(blob, pptx.videoFileName("presentation", blob));
+      setExportProgress(pptx.EXPORT_DONE_PERCENT);
     } catch (err) {
-      if (!isExportAbortError(err)) {
+      if (!pptx.isExportAbortError(err)) {
         console.error("[PowerPointViewer] Video export failed:", err);
       }
     } finally {
@@ -7389,7 +7396,7 @@ function useExportMediaHandlers(input) {
     setExportProgress,
     setExportStatusMessage
   ]);
-  const handleExportGif = useCallback(async () => {
+  const handleExportGif = React19.useCallback(async () => {
     if (!canvasStageRef.current) {
       return;
     }
@@ -7400,7 +7407,7 @@ function useExportMediaHandlers(input) {
     setExportProgress(0);
     setExportModalOpen(true);
     try {
-      const { scale, postCaptureMaxSide } = resolveExportCaptureDecision(
+      const { scale, postCaptureMaxSide } = pptx.resolveExportCaptureDecision(
         imageResolutionScale,
         "gif"
       );
@@ -7414,18 +7421,18 @@ function useExportMediaHandlers(input) {
           maxSide: postCaptureMaxSide,
           slideDurationMs: 2e3,
           onProgress: (current, total) => {
-            setExportProgress(slideProgressPercent(current, total));
-            setExportStatusMessage(slideStatusLabel("Encoding", current, total));
+            setExportProgress(pptx.slideProgressPercent(current, total));
+            setExportStatusMessage(pptx.slideStatusLabel("Encoding", current, total));
           },
           signal: abortCtrl.signal
         }
       );
-      setExportProgress(EXPORT_ASSEMBLING_PERCENT);
+      setExportProgress(pptx.EXPORT_ASSEMBLING_PERCENT);
       setExportStatusMessage("Saving file...");
-      downloadBlob(blob, "presentation.gif");
-      setExportProgress(EXPORT_DONE_PERCENT);
+      pptx.downloadBlob(blob, "presentation.gif");
+      setExportProgress(pptx.EXPORT_DONE_PERCENT);
     } catch (err) {
-      if (!isExportAbortError(err)) {
+      if (!pptx.isExportAbortError(err)) {
         console.error("[PowerPointViewer] GIF export failed:", err);
       }
     } finally {
@@ -7459,7 +7466,7 @@ function useExportNotesPdf(input) {
     setExportProgress,
     setExportStatusMessage
   } = input;
-  return useCallback(async () => {
+  return React19.useCallback(async () => {
     if (!canvasStageRef.current) {
       return;
     }
@@ -7481,21 +7488,21 @@ function useExportNotesPdf(input) {
         {
           scale: imageExportScale,
           onProgress: (current, total) => {
-            setExportProgress(slideProgressPercent(current, total));
-            setExportStatusMessage(slideStatusLabel("Rendering", current, total));
+            setExportProgress(pptx.slideProgressPercent(current, total));
+            setExportStatusMessage(pptx.slideStatusLabel("Rendering", current, total));
           },
           signal: abortCtrl.signal
         }
       );
-      setExportProgress(EXPORT_ASSEMBLING_PERCENT);
+      setExportProgress(pptx.EXPORT_ASSEMBLING_PERCENT);
       setExportStatusMessage("Building PDF...");
       await new Promise((r) => {
         setTimeout(r, 100);
       });
-      setExportProgress(EXPORT_DONE_PERCENT);
+      setExportProgress(pptx.EXPORT_DONE_PERCENT);
       setExportStatusMessage("Done!");
     } catch (err) {
-      if (!isExportAbortError(err)) {
+      if (!pptx.isExportAbortError(err)) {
         console.error("[PowerPointViewer] Notes PDF export failed:", err);
       }
     } finally {
@@ -7546,13 +7553,13 @@ function useExportHandlers(input) {
     imageResolutionScale,
     pdfExportSettings
   } = input;
-  const { t } = useTranslation();
+  const { t } = chunkK5KZYY7I_js.useTranslation();
   const backgroundColor = activeSlide?.backgroundColor;
-  const [exportModalOpen, setExportModalOpen] = useState(false);
-  const [exportModalTitle, setExportModalTitle] = useState("");
-  const [exportProgress, setExportProgress] = useState(0);
-  const [exportStatusMessage, setExportStatusMessage] = useState("");
-  const exportAbortRef = useRef(null);
+  const [exportModalOpen, setExportModalOpen] = React19.useState(false);
+  const [exportModalTitle, setExportModalTitle] = React19.useState("");
+  const [exportProgress, setExportProgress] = React19.useState(0);
+  const [exportStatusMessage, setExportStatusMessage] = React19.useState("");
+  const exportAbortRef = React19.useRef(null);
   const handleExportNotesPdf = useExportNotesPdf({
     slides,
     activeSlideIndex,
@@ -7606,7 +7613,7 @@ function useExportHandlers(input) {
     canvasSize,
     slideSizeEmu
   });
-  const handleExportPng = useCallback(async () => {
+  const handleExportPng = React19.useCallback(async () => {
     const stageEl = canvasStageRef.current;
     if (!stageEl) {
       return;
@@ -7620,7 +7627,7 @@ function useExportHandlers(input) {
       console.error("[PowerPointViewer] PNG export failed:", err);
     }
   }, [canvasStageRef, activeSlideIndex, backgroundColor, imageExportScale]);
-  const pdfInputRef = useRef({
+  const pdfInputRef = React19.useRef({
     settings: pdfExportSettings ?? { mode: "vector", includeHiddenSlides: false },
     slides,
     customShows,
@@ -7634,14 +7641,14 @@ function useExportHandlers(input) {
     canvasSize,
     slideSize: slideSizeEmu
   };
-  const pdfHostRef = useRef({ input, t });
+  const pdfHostRef = React19.useRef({ input, t });
   pdfHostRef.current = { input, t };
-  const handleExportPdf = useCallback(async () => {
+  const handleExportPdf = React19.useCallback(async () => {
     if (!canvasStageRef.current) {
       return;
     }
     const host = pdfHostRef.current;
-    const selection = await choosePdfExportSelection(host.input.pdfExportContainerRef?.current, {
+    const selection = await pptx.choosePdfExportSelection(host.input.pdfExportContainerRef?.current, {
       settings: pdfInputRef.current.settings,
       slides: pdfInputRef.current.slides,
       customShows: pdfInputRef.current.customShows,
@@ -7675,21 +7682,21 @@ function useExportHandlers(input) {
           hostFonts: host.input.hostFonts?.current,
           scale: imageExportScale,
           onProgress: (current, total) => {
-            setExportProgress(slideProgressPercent(current, total));
-            setExportStatusMessage(slideStatusLabel("Rendering", current, total));
+            setExportProgress(pptx.slideProgressPercent(current, total));
+            setExportStatusMessage(pptx.slideStatusLabel("Rendering", current, total));
           },
           signal: abortCtrl.signal
         }
       );
-      setExportProgress(EXPORT_ASSEMBLING_PERCENT);
+      setExportProgress(pptx.EXPORT_ASSEMBLING_PERCENT);
       setExportStatusMessage("Building PDF...");
       await new Promise((r) => {
         setTimeout(r, 100);
       });
-      setExportProgress(EXPORT_DONE_PERCENT);
+      setExportProgress(pptx.EXPORT_DONE_PERCENT);
       setExportStatusMessage("Done!");
     } catch (err) {
-      if (!isExportAbortError(err)) {
+      if (!pptx.isExportAbortError(err)) {
         console.error("[PowerPointViewer] PDF export failed:", err);
       }
     } finally {
@@ -7697,7 +7704,7 @@ function useExportHandlers(input) {
       setExportModalOpen(false);
     }
   }, [canvasStageRef, setActiveSlideIndex, activeSlideIndex, imageExportScale]);
-  const handleCopySlideAsImage = useCallback(async () => {
+  const handleCopySlideAsImage = React19.useCallback(async () => {
     const stageEl = canvasStageRef.current;
     if (!stageEl) {
       return;
@@ -7711,7 +7718,7 @@ function useExportHandlers(input) {
       console.error("[PowerPointViewer] Copy slide as image failed:", err);
     }
   }, [canvasStageRef, backgroundColor, imageExportScale]);
-  const handleCancelExport = useCallback(() => {
+  const handleCancelExport = React19.useCallback(() => {
     exportAbortRef.current?.abort();
     exportAbortRef.current = null;
     setExportModalOpen(false);
@@ -7738,12 +7745,12 @@ function useExportHandlers(input) {
     exportStatusMessage
   };
 }
-var ViewerOptionsContext = /* @__PURE__ */ createContext(DEFAULT_VIEWER_OPTIONS);
-var ViewerOptionsStoreContext = /* @__PURE__ */ createContext(
+var ViewerOptionsContext = /* @__PURE__ */ React19.createContext(pptx.DEFAULT_VIEWER_OPTIONS);
+var ViewerOptionsStoreContext = /* @__PURE__ */ React19.createContext(
   null
 );
 function useViewerOptionsContext() {
-  return useContext(ViewerOptionsContext);
+  return React19.useContext(ViewerOptionsContext);
 }
 
 // src/viewer/hooks/usePrintHandlers.ts
@@ -7751,15 +7758,15 @@ var BLOCKED_WARNING = "[PowerPointViewer] Print window was blocked by the browse
 function usePrintHandlers(input) {
   const { slides, activeSlideIndex, canvasStageRef, setActiveSlideIndex, canvasSize } = input;
   const handoutMaster = input.handoutMaster ?? input.pptxData?.handoutMaster;
-  const [isPrintDialogOpen, setIsPrintDialogOpen] = useState(false);
-  const { t } = useTranslation();
+  const [isPrintDialogOpen, setIsPrintDialogOpen] = React19.useState(false);
+  const { t } = chunkK5KZYY7I_js.useTranslation();
   const viewerOptions = useViewerOptionsContext();
-  const printRasterScale = (viewerOptions.advanced.printHighQuality ? 4 : 3) * resolveImageResolutionScale(viewerOptions);
+  const printRasterScale = (viewerOptions.advanced.printHighQuality ? 4 : 3) * pptx.resolveImageResolutionScale(viewerOptions);
   const handlePrint = () => {
     setIsPrintDialogOpen(true);
   };
-  const deckSlides = () => input.templateElementsBySlideId ? buildSaveSlides(slides, input.templateElementsBySlideId) : slides;
-  const plan = (settings, deck) => planPrintJob(settings, {
+  const deckSlides = () => input.templateElementsBySlideId ? chunkK5KZYY7I_js.buildSaveSlides(slides, input.templateElementsBySlideId) : slides;
+  const plan = (settings, deck) => pptx.planPrintJob(settings, {
     slides: deck,
     activeSlideIndex,
     // Options > Advanced > "Print hidden slides".
@@ -7783,9 +7790,9 @@ function usePrintHandlers(input) {
         printWindow.close();
         return;
       }
-      finishPrintWindow(
+      pptx.finishPrintWindow(
         printWindow,
-        buildRasterPrintJobDocument(job, title(job), captures, deck, handoutMaster)
+        pptx.buildRasterPrintJobDocument(job, title(job), captures, deck, handoutMaster)
       );
     } catch (err) {
       console.error("[PowerPointViewer] Print layout failed:", err);
@@ -7793,12 +7800,12 @@ function usePrintHandlers(input) {
     }
   };
   const openNow = (html) => {
-    if (!openPrintWindow(html)) {
+    if (!pptx.openPrintWindow(html)) {
       console.warn(BLOCKED_WARNING);
     }
   };
   const startRasterPrint = async (job, deck) => {
-    const printWindow = openPendingPrintWindow(t("pptx.print.preparingToPrint"));
+    const printWindow = pptx.openPendingPrintWindow(t("pptx.print.preparingToPrint"));
     if (!printWindow) {
       console.warn(BLOCKED_WARNING);
       return;
@@ -7810,7 +7817,7 @@ function usePrintHandlers(input) {
       const svgs = job.slideIndices.map(
         (index) => exportSlideToSvg(deck[index], canvasSize.width, canvasSize.height)
       );
-      return buildVectorPrintJobDocument(job, title(job), svgs, canvasSize);
+      return pptx.buildVectorPrintJobDocument(job, title(job), svgs, canvasSize);
     } catch (err) {
       console.warn("[PowerPointViewer] SVG print path failed, falling back to raster:", err);
       return void 0;
@@ -7824,7 +7831,7 @@ function usePrintHandlers(input) {
       return;
     }
     if (job.output === "outline") {
-      openNow(buildOutlinePrintJobDocument(job, title(job), deck));
+      openNow(pptx.buildOutlinePrintJobDocument(job, title(job), deck));
       return;
     }
     const html = vector && job.output === "vector" ? vectorDocument(job, deck) : void 0;
@@ -7832,7 +7839,7 @@ function usePrintHandlers(input) {
       openNow(html);
       return;
     }
-    await startRasterPrint(printJobRasterFallback(job), deck);
+    await startRasterPrint(pptx.printJobRasterFallback(job), deck);
   };
   const handlePrintSvg = (settings) => runPrintJob(settings, true);
   const handlePrintWithSettings = (settings) => runPrintJob(settings, false);
@@ -7845,7 +7852,7 @@ function usePrintHandlers(input) {
   };
 }
 async function applyThemePartInPlace(input, themePath, applyToAllMasters) {
-  const change = await applyThemeByPath(input.handlerRef.current, {
+  const change = await pptx.applyThemeByPath(input.handlerRef.current, {
     themePath,
     applyToAllMasters,
     slides: input.slides,
@@ -7879,11 +7886,11 @@ async function applyThemeEditorEdit(input, { colorScheme, fontScheme, name }) {
   if (!handler) {
     return;
   }
-  await queueThemeWrite(handler, () => handler.applyTheme(colorScheme, fontScheme, name));
-  const previousMap = theme?.colorScheme ? buildThemeColorMap(theme.colorScheme) : {};
+  await pptx.queueThemeWrite(handler, () => handler.applyTheme(colorScheme, fontScheme, name));
+  const previousMap = theme?.colorScheme ? pptx$1.buildThemeColorMap(theme.colorScheme) : {};
   bumpHistory();
   setSlides(
-    (slides) => applyThemeToData(
+    (slides) => pptx$1.applyThemeToData(
       { slides, theme, themeColorMap: previousMap },
       colorScheme,
       fontScheme,
@@ -7894,8 +7901,8 @@ async function applyThemeEditorEdit(input, { colorScheme, fontScheme, name }) {
     (prev) => Object.fromEntries(
       Object.entries(prev).map(([id, elements]) => [
         id,
-        reResolveElementFonts(
-          reResolveElementColors(elements, previousMap, colorScheme),
+        pptx$1.reResolveElementFonts(
+          pptx$1.reResolveElementColors(elements, previousMap, colorScheme),
           theme?.fontScheme,
           fontScheme
         )
@@ -7907,18 +7914,18 @@ async function applyThemeEditorEdit(input, { colorScheme, fontScheme, name }) {
 }
 function restoreHistoryTheme(input, target) {
   const masters = input.slideMasters;
-  const current = historyTheme(input.theme, masters);
-  input.setTheme((prev) => withHistoryTheme(prev, target));
+  const current = pptx.historyTheme(input.theme, masters);
+  input.setTheme((prev) => pptx.withHistoryTheme(prev, target));
   if (target.masterThemePaths) {
     input.setSlideMasters(
-      (prev) => withHistoryMasterThemes(prev, target)
+      (prev) => pptx.withHistoryMasterThemes(prev, target)
     );
   }
-  return writeThemeParts(
+  return pptx.writeThemeParts(
     input.handlerRef.current,
     current,
     target,
-    loadedThemeName(input.themeOptions, input.slideMasters)
+    pptx.loadedThemeName(input.themeOptions, input.slideMasters)
   );
 }
 
@@ -7942,13 +7949,13 @@ function useThemeHandlers(input) {
     if (!handler) {
       return;
     }
-    const previousMap = previous ? buildThemeColorMap(previous) : {};
-    setSlides((prev) => reResolveSlideColors(prev, previousMap, colorScheme));
+    const previousMap = previous ? pptx$1.buildThemeColorMap(previous) : {};
+    setSlides((prev) => pptx$1.reResolveSlideColors(prev, previousMap, colorScheme));
     if (Object.keys(templateElementsBySlideId).length > 0) {
       setTemplateElementsBySlideId((prev) => {
         const next = {};
         for (const [slideId, elements] of Object.entries(prev)) {
-          next[slideId] = reResolveElementColors(elements, previousMap, colorScheme);
+          next[slideId] = pptx$1.reResolveElementColors(elements, previousMap, colorScheme);
         }
         return next;
       });
@@ -7956,7 +7963,7 @@ function useThemeHandlers(input) {
     setTheme((prev) => prev ? { ...prev, colorScheme } : { colorScheme });
     bumpHistory();
     history.markDirty();
-    await queueThemeWrite(handler, () => handler.updateThemeColorScheme(colorScheme));
+    await pptx.queueThemeWrite(handler, () => handler.updateThemeColorScheme(colorScheme));
   };
   const handleUpdateThemeFontScheme = async (fontScheme, previousFonts = theme?.fontScheme) => {
     const handler = handlerRef.current;
@@ -7964,18 +7971,18 @@ function useThemeHandlers(input) {
       return;
     }
     bumpHistory();
-    setSlides((prev) => reResolveSlideFonts(prev, previousFonts, fontScheme));
+    setSlides((prev) => pptx$1.reResolveSlideFonts(prev, previousFonts, fontScheme));
     setTemplateElementsBySlideId(
       (prev) => Object.fromEntries(
         Object.entries(prev).map(([slideId, elements]) => [
           slideId,
-          reResolveElementFonts(elements, previousFonts, fontScheme)
+          pptx$1.reResolveElementFonts(elements, previousFonts, fontScheme)
         ])
       )
     );
     setTheme((prev) => prev ? { ...prev, fontScheme } : { fontScheme });
     history.markDirty();
-    await queueThemeWrite(handler, () => handler.updateThemeFontScheme(fontScheme));
+    await pptx.queueThemeWrite(handler, () => handler.updateThemeFontScheme(fontScheme));
   };
   const handleUpdateThemeName = async (name) => {
     const handler = handlerRef.current;
@@ -7984,7 +7991,7 @@ function useThemeHandlers(input) {
     }
     setTheme((prev) => prev ? { ...prev, name } : { name });
     history.markDirty();
-    await queueThemeWrite(handler, () => handler.updateThemeName(name));
+    await pptx.queueThemeWrite(handler, () => handler.updateThemeName(name));
   };
   const handleApplyThemeToPresentation = async () => {
     const primaryThemePath = slideMasters[0]?.themePath;
@@ -8038,7 +8045,7 @@ function useThemeHandlers(input) {
 }
 function useThemeSwitching(input) {
   const { handlerRef, data, onDataChange, onThemeChanged } = input;
-  const switchToPreset = useCallback(
+  const switchToPreset = React19.useCallback(
     async (preset) => {
       const handler = handlerRef.current;
       if (!handler || !data) {
@@ -8046,7 +8053,7 @@ function useThemeSwitching(input) {
       }
       try {
         await handler.applyTheme(preset.colorScheme, preset.fontScheme, preset.name);
-        const newData = applyThemeToData(data, preset.colorScheme, preset.fontScheme, preset.name);
+        const newData = pptx$1.applyThemeToData(data, preset.colorScheme, preset.fontScheme, preset.name);
         onDataChange(newData);
         onThemeChanged?.(preset);
       } catch (error) {
@@ -8055,7 +8062,7 @@ function useThemeSwitching(input) {
     },
     [handlerRef, data, onDataChange, onThemeChanged]
   );
-  const switchToCustom = useCallback(
+  const switchToCustom = React19.useCallback(
     async (colorScheme, fontScheme, themeName) => {
       const handler = handlerRef.current;
       if (!handler || !data) {
@@ -8063,7 +8070,7 @@ function useThemeSwitching(input) {
       }
       try {
         await handler.applyTheme(colorScheme, fontScheme ?? {}, themeName);
-        const newData = applyThemeToData(data, colorScheme, fontScheme, themeName);
+        const newData = pptx$1.applyThemeToData(data, colorScheme, fontScheme, themeName);
         onDataChange(newData);
       } catch (error) {
         console.error("Failed to switch to custom theme:", error);
@@ -8071,16 +8078,16 @@ function useThemeSwitching(input) {
     },
     [handlerRef, data, onDataChange]
   );
-  const currentPreset = useMemo(() => {
+  const currentPreset = React19.useMemo(() => {
     if (!data?.theme?.colorScheme) {
       return void 0;
     }
-    return THEME_PRESETS.find(
-      (p) => themeColorSchemesEqual(data.theme?.colorScheme, p.colorScheme)
+    return pptx$1.THEME_PRESETS.find(
+      (p) => pptx$1.themeColorSchemesEqual(data.theme?.colorScheme, p.colorScheme)
     );
   }, [data?.theme?.colorScheme]);
   return {
-    presets: THEME_PRESETS,
+    presets: pptx$1.THEME_PRESETS,
     switchToPreset,
     switchToCustom,
     currentPreset
@@ -8106,9 +8113,9 @@ function usePropertyHandlers(input) {
     onPropertiesChange,
     onNotesUpdate
   } = input;
-  const [isVersionHistoryOpen, setIsVersionHistoryOpen] = useState(false);
-  const [isComparePanelOpen, setIsComparePanelOpen] = useState(false);
-  const [compareResult, setCompareResult] = useState(null);
+  const [isVersionHistoryOpen, setIsVersionHistoryOpen] = React19.useState(false);
+  const [isComparePanelOpen, setIsComparePanelOpen] = React19.useState(false);
+  const [compareResult, setCompareResult] = React19.useState(null);
   const handleUpdateNotes = (text, segments) => {
     ops.updateSlides(
       (prev) => prev.map(
@@ -8124,14 +8131,14 @@ function usePropertyHandlers(input) {
   };
   const handleUpdateSlide = (updates) => {
     ops.updateSlides(
-      (prev) => prev.map((s, i) => i === activeSlideIndex ? mergeSlidePatch(s, updates) : s)
+      (prev) => prev.map((s, i) => i === activeSlideIndex ? pptx.mergeSlidePatch(s, updates) : s)
     );
     history.markDirty();
   };
   const handleUpdateTransition = (updates) => {
     ops.updateSlides(
       (prev) => prev.map(
-        (slide, index) => index === activeSlideIndex ? { ...slide, transition: mergeSlideTransition(slide.transition, updates) } : slide
+        (slide, index) => index === activeSlideIndex ? { ...slide, transition: pptx.mergeSlideTransition(slide.transition, updates) } : slide
       )
     );
     history.markDirty();
@@ -8153,13 +8160,13 @@ function usePropertyHandlers(input) {
     setCustomProperties(next);
     history.markDirty();
   };
-  const handleRestoreVersion = useCallback(
+  const handleRestoreVersion = React19.useCallback(
     (versionData) => {
       setContent(versionData);
     },
     [setContent]
   );
-  const handleCompare = useCallback(async () => {
+  const handleCompare = React19.useCallback(async () => {
     const fileInput = document.createElement("input");
     fileInput.type = "file";
     fileInput.accept = ".pptx";
@@ -8170,7 +8177,7 @@ function usePropertyHandlers(input) {
       }
       try {
         const ab = await file.arrayBuffer();
-        const h = new PptxHandler();
+        const h = new pptx$1.PptxHandler();
         const other = await h.load(ab, { allowExternalImages: allowExternalImages === true });
         if (!other) {
           return;
@@ -8180,7 +8187,7 @@ function usePropertyHandlers(input) {
           width: canvasSize.width,
           height: canvasSize.height
         };
-        setCompareResult(comparePresentation(cur, other));
+        setCompareResult(chunkK5KZYY7I_js.comparePresentation(cur, other));
         setIsComparePanelOpen(true);
       } catch (err) {
         console.warn("Compare failed:", err);
@@ -8188,7 +8195,7 @@ function usePropertyHandlers(input) {
     };
     fileInput.click();
   }, [slides, canvasSize.width, canvasSize.height, allowExternalImages]);
-  const handleAcceptSlide = useCallback(
+  const handleAcceptSlide = React19.useCallback(
     (di) => {
       if (!compareResult) {
         return;
@@ -8197,21 +8204,21 @@ function usePropertyHandlers(input) {
       if (!diff || diff.status === "unchanged") {
         return;
       }
-      setSlides((prev) => applyAcceptSlide(prev, diff));
+      setSlides((prev) => pptx.applyAcceptSlide(prev, diff));
       setIsDirty(true);
     },
     [compareResult, setSlides, setIsDirty]
   );
-  const handleRejectSlide = useCallback((_di) => {
+  const handleRejectSlide = React19.useCallback((_di) => {
   }, []);
-  const handleAcceptAllSlides = useCallback(() => {
+  const handleAcceptAllSlides = React19.useCallback(() => {
     if (!compareResult) {
       return;
     }
-    setSlides((prev) => applyAcceptAllSlides(prev, compareResult));
+    setSlides((prev) => pptx.applyAcceptAllSlides(prev, compareResult));
     setIsDirty(true);
   }, [compareResult, setSlides, setIsDirty]);
-  const usedFontFamilies = useMemo(() => collectUsedFonts(slides), [slides]);
+  const usedFontFamilies = React19.useMemo(() => pptx.collectUsedFonts(slides), [slides]);
   return {
     handleUpdateNotes,
     handleUpdateSlide,
@@ -8234,7 +8241,7 @@ function usePropertyHandlers(input) {
   };
 }
 function useDialogCustomShows(input) {
-  const { t } = useTranslation();
+  const { t } = chunkK5KZYY7I_js.useTranslation();
   const {
     activeSlide,
     customShows,
@@ -8255,13 +8262,13 @@ function useDialogCustomShows(input) {
     history.markDirty();
   };
   const handleCreateCustomShow = async () => {
-    const name = await promptNameDialog(
+    const name = await pptx.promptNameDialog(
       t("pptx.customShows.newNameLabel"),
       t("pptx.customShows.newDefaultName"),
       { t }
     );
     const safeName = name?.trim() || `${t("pptx.customShows.newDefaultName")} ${customShows.length + 1}`;
-    const id = generateCustomShowId(customShows);
+    const id = pptx.generateCustomShowId(customShows);
     const initialSlideRIds = activeSlide?.rId && activeSlide.rId.length > 0 ? [activeSlide.rId] : [];
     setCustomShows((prev) => [...prev, { id, name: safeName, slideRIds: initialSlideRIds }]);
     setActiveCustomShowId(id);
@@ -8275,7 +8282,7 @@ function useDialogCustomShows(input) {
     if (!show) {
       return;
     }
-    const nextName = (await promptNameDialog(t("pptx.customShows.renamePrompt"), show.name, { t }))?.trim();
+    const nextName = (await pptx.promptNameDialog(t("pptx.customShows.renamePrompt"), show.name, { t }))?.trim();
     if (!nextName) {
       return;
     }
@@ -8291,7 +8298,7 @@ function useDialogCustomShows(input) {
     if (!show) {
       return;
     }
-    if (!await confirmDeleteDialog(t("pptx.customShows.deleteConfirm", { name: show.name }), { t })) {
+    if (!await pptx.confirmDeleteDialog(t("pptx.customShows.deleteConfirm", { name: show.name }), { t })) {
       return;
     }
     setCustomShows((prev) => prev.filter((s) => s.id !== showId));
@@ -8318,7 +8325,7 @@ function useDialogCustomShows(input) {
     );
     history.markDirty();
   };
-  const isCurrentSlideInActiveShow = useMemo(() => {
+  const isCurrentSlideInActiveShow = React19.useMemo(() => {
     if (!activeCustomShowId || !activeSlide?.rId) {
       return false;
     }
@@ -8367,55 +8374,55 @@ function useViewerDialogs(input) {
     history,
     embeddedFontFamilies
   } = input;
-  const [isSmartArtDialogOpen, setIsSmartArtDialogOpen] = useState(false);
-  const [isChartDialogOpen, setIsChartDialogOpen] = useState(false);
-  const [isEquationDialogOpen, setIsEquationDialogOpen] = useState(false);
-  const [isHyperlinkDialogOpen, setIsHyperlinkDialogOpen] = useState(false);
-  const [isPasswordDialogOpen, setIsPasswordDialogOpen] = useState(false);
-  const [isDocPropsDialogOpen, setIsDocPropsDialogOpen] = useState(false);
-  const [isFontEmbeddingOpen, setIsFontEmbeddingOpen] = useState(false);
-  const [isDigitalSigDialogOpen, setIsDigitalSigDialogOpen] = useState(false);
-  const [isSignatureStrippedDialogOpen, setIsSignatureStrippedDialogOpen] = useState(false);
-  const signatureStripAcknowledgedRef = useRef(false);
-  const [isSetUpSlideShowOpen, setIsSetUpSlideShowOpen] = useState(false);
-  const [isCustomShowsOpen, setIsCustomShowsOpen] = useState(false);
-  const [isBroadcastDialogOpen, setIsBroadcastDialogOpen] = useState(false);
-  const [isPasswordProtected, setIsPasswordProtected] = useState(false);
-  const [presentationPassword, setPresentationPassword] = useState(null);
-  const [editingEquationOmml, setEditingEquationOmml] = useState(
+  const [isSmartArtDialogOpen, setIsSmartArtDialogOpen] = React19.useState(false);
+  const [isChartDialogOpen, setIsChartDialogOpen] = React19.useState(false);
+  const [isEquationDialogOpen, setIsEquationDialogOpen] = React19.useState(false);
+  const [isHyperlinkDialogOpen, setIsHyperlinkDialogOpen] = React19.useState(false);
+  const [isPasswordDialogOpen, setIsPasswordDialogOpen] = React19.useState(false);
+  const [isDocPropsDialogOpen, setIsDocPropsDialogOpen] = React19.useState(false);
+  const [isFontEmbeddingOpen, setIsFontEmbeddingOpen] = React19.useState(false);
+  const [isDigitalSigDialogOpen, setIsDigitalSigDialogOpen] = React19.useState(false);
+  const [isSignatureStrippedDialogOpen, setIsSignatureStrippedDialogOpen] = React19.useState(false);
+  const signatureStripAcknowledgedRef = React19.useRef(false);
+  const [isSetUpSlideShowOpen, setIsSetUpSlideShowOpen] = React19.useState(false);
+  const [isCustomShowsOpen, setIsCustomShowsOpen] = React19.useState(false);
+  const [isBroadcastDialogOpen, setIsBroadcastDialogOpen] = React19.useState(false);
+  const [isPasswordProtected, setIsPasswordProtected] = React19.useState(false);
+  const [presentationPassword, setPresentationPassword] = React19.useState(null);
+  const [editingEquationOmml, setEditingEquationOmml] = React19.useState(
     null
   );
   const embeddedFontKey = (embeddedFontFamilies ?? []).join("\0");
-  const fontEmbedding = useMemo(
-    () => describeFontEmbedding(embeddedFontKey ? embeddedFontKey.split("\0") : []),
+  const fontEmbedding = React19.useMemo(
+    () => pptx.describeFontEmbedding(embeddedFontKey ? embeddedFontKey.split("\0") : []),
     [embeddedFontKey]
   );
-  const [embedFontsEnabled, setEmbedFontsEnabled] = useState(fontEmbedding.initialEnabled);
-  const [embedFontsKey, setEmbedFontsKey] = useState(embeddedFontKey);
+  const [embedFontsEnabled, setEmbedFontsEnabled] = React19.useState(fontEmbedding.initialEnabled);
+  const [embedFontsKey, setEmbedFontsKey] = React19.useState(embeddedFontKey);
   if (embeddedFontKey !== embedFontsKey) {
     setEmbedFontsKey(embeddedFontKey);
     setEmbedFontsEnabled(fontEmbedding.initialEnabled);
   }
-  const [isNarrowViewport, setIsNarrowViewport] = useState(
-    () => typeof window !== "undefined" ? isMobileViewport(window.innerWidth, window.innerHeight, viewportIsTouch()) : false
+  const [isNarrowViewport, setIsNarrowViewport] = React19.useState(
+    () => typeof window !== "undefined" ? pptx.isMobileViewport(window.innerWidth, window.innerHeight, viewportIsTouch()) : false
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     const handleWindow = () => setIsNarrowViewport(
-      isMobileViewport(window.innerWidth, window.innerHeight, viewportIsTouch())
+      pptx.isMobileViewport(window.innerWidth, window.innerHeight, viewportIsTouch())
     );
     window.addEventListener("resize", handleWindow);
     return () => window.removeEventListener("resize", handleWindow);
   }, []);
-  const signaturesPresent = useMemo(
-    () => signatureStatusView(signatures, void 0).present,
+  const signaturesPresent = React19.useMemo(
+    () => pptx.signatureStatusView(signatures, void 0).present,
     [signatures]
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     if (isDirty && signaturesPresent && !signatureStripAcknowledgedRef.current) {
       setIsSignatureStrippedDialogOpen(true);
     }
   }, [isDirty, signaturesPresent]);
-  const handleEnterMasterView = useCallback(() => {
+  const handleEnterMasterView = React19.useCallback(() => {
     setPreMasterMode(mode === "master" ? "edit" : mode);
     setMode("master");
     setActiveMasterIndex(0);
@@ -8431,12 +8438,12 @@ function useViewerDialogs(input) {
     setSelectedElementId,
     setSelectedElementIds
   ]);
-  const handleCloseMasterView = useCallback(() => {
+  const handleCloseMasterView = React19.useCallback(() => {
     setMode(preMasterMode);
     setSelectedElementId(null);
     setSelectedElementIds([]);
   }, [preMasterMode, setMode, setSelectedElementId, setSelectedElementIds]);
-  const handleSelectMaster = useCallback(
+  const handleSelectMaster = React19.useCallback(
     (index) => {
       setActiveMasterIndex(index);
       setActiveLayoutIndex(null);
@@ -8445,7 +8452,7 @@ function useViewerDialogs(input) {
     },
     [setActiveMasterIndex, setActiveLayoutIndex, setSelectedElementId, setSelectedElementIds]
   );
-  const handleSelectLayout = useCallback(
+  const handleSelectLayout = React19.useCallback(
     (masterIndex, layoutIndex) => {
       setActiveMasterIndex(masterIndex);
       setActiveLayoutIndex(layoutIndex);
@@ -8474,25 +8481,25 @@ function useViewerDialogs(input) {
     history,
     setSlides
   });
-  const handleSaveSlideShowSettings = useCallback(
+  const handleSaveSlideShowSettings = React19.useCallback(
     (props) => {
       setPresentationProperties(props);
       history.markDirty();
     },
     [setPresentationProperties, history]
   );
-  const handleToggleSubtitles = useCallback(() => {
+  const handleToggleSubtitles = React19.useCallback(() => {
     setPresentationProperties((prev) => ({
       ...prev,
       showSubtitles: !prev.showSubtitles
     }));
     history.markDirty();
   }, [setPresentationProperties, history]);
-  const handleSetPassword = useCallback((password) => {
+  const handleSetPassword = React19.useCallback((password) => {
     setPresentationPassword(password);
     setIsPasswordProtected(true);
   }, []);
-  const handleRemovePassword = useCallback(() => {
+  const handleRemovePassword = React19.useCallback(() => {
     setPresentationPassword(null);
     setIsPasswordProtected(false);
   }, []);
@@ -8563,16 +8570,16 @@ function useViewerDialogs(input) {
   };
 }
 function computeGridSpacingPx(documentGridSpacing) {
-  return computeGridSpacingPx$1(documentGridSpacing, GRID_SIZE);
+  return pptx.computeGridSpacingPx(documentGridSpacing, chunkK5KZYY7I_js.GRID_SIZE);
 }
 function computeVisibleSlideIndexes(slides, activeCustomShowId, customShows, presentationProperties) {
   const activeShow = activeCustomShowId ? customShows.find((show) => show.id === activeCustomShowId) : void 0;
-  const authoredRange = resolveAuthoredSlideRange(presentationProperties, slides.length);
-  return resolveShowSlideIndexes(slides, activeShow, authoredRange);
+  const authoredRange = pptx.resolveAuthoredSlideRange(presentationProperties, slides.length);
+  return pptx.resolveShowSlideIndexes(slides, activeShow, authoredRange);
 }
 function computeSlideSectionGroups(slides, sections) {
-  return groupSlidesBySection(sections, slides).map((group) => ({
-    id: group.section?.id ?? (sections.length > 0 ? UNGROUPED_SECTION_ID : DEFAULT_SECTION_GROUP_ID),
+  return pptx.groupSlidesBySection(sections, slides).map((group) => ({
+    id: group.section?.id ?? (sections.length > 0 ? chunkK5KZYY7I_js.UNGROUPED_SECTION_ID : chunkK5KZYY7I_js.DEFAULT_SECTION_GROUP_ID),
     label: group.section?.name ?? (sections.length > 0 ? "Ungrouped Slides" : "Slides"),
     slideIndexes: group.slideIndexes,
     ...group.section?.color !== void 0 ? { color: group.section.color } : {},
@@ -8584,14 +8591,14 @@ function computeMasterPseudoSlide(mode, activeLayout, activeMaster) {
     return void 0;
   }
   const document2 = activeLayout ? { slideMasters: [{ ...activeMaster, layouts: [activeLayout] }] } : { slideMasters: [activeMaster] };
-  return masterViewPseudoSlide(document2, {
+  return pptx.masterViewPseudoSlide(document2, {
     tab: "slides",
     masterIndex: 0,
     layoutIndex: activeLayout ? 0 : null
   });
 }
 function useDerivedSlideState(input) {
-  const { t } = useTranslation();
+  const { t } = chunkK5KZYY7I_js.useTranslation();
   const {
     slides,
     sections,
@@ -8603,31 +8610,31 @@ function useDerivedSlideState(input) {
     activeMaster,
     documentGridSpacing
   } = input;
-  const gridSpacingPx = useMemo(
+  const gridSpacingPx = React19.useMemo(
     () => computeGridSpacingPx(documentGridSpacing),
     [documentGridSpacing]
   );
-  const visibleSlideIndexes = useMemo(
+  const visibleSlideIndexes = React19.useMemo(
     () => computeVisibleSlideIndexes(slides, activeCustomShowId, customShows, presentationProperties),
     [slides, activeCustomShowId, customShows, presentationProperties]
   );
-  const authoredRange = useMemo(
-    () => resolveAuthoredSlideRange(presentationProperties, slides.length),
+  const authoredRange = React19.useMemo(
+    () => pptx.resolveAuthoredSlideRange(presentationProperties, slides.length),
     [presentationProperties, slides.length]
   );
-  const slideSectionGroups = useMemo(
+  const slideSectionGroups = React19.useMemo(
     () => computeSlideSectionGroups(slides, sections).map((group) => {
-      if (group.id === UNGROUPED_SECTION_ID && group.label === "Ungrouped Slides") {
+      if (group.id === chunkK5KZYY7I_js.UNGROUPED_SECTION_ID && group.label === "Ungrouped Slides") {
         return { ...group, label: t("pptx.slides.ungroupedSlides") };
       }
-      if (group.id === DEFAULT_SECTION_GROUP_ID && group.label === "Slides") {
+      if (group.id === chunkK5KZYY7I_js.DEFAULT_SECTION_GROUP_ID && group.label === "Slides") {
         return { ...group, label: t("pptx.sections.slides") };
       }
       return group;
     }),
     [slides, sections, t]
   );
-  const masterPseudoSlide = useMemo(
+  const masterPseudoSlide = React19.useMemo(
     () => computeMasterPseudoSlide(mode, activeLayout, activeMaster),
     [mode, activeLayout, activeMaster]
   );
@@ -8649,9 +8656,9 @@ function useAnnotationHandlers(input) {
     setSlides,
     promptKeepInkAnnotations = true
   } = input;
-  const [showKeepAnnotationsDialog, setShowKeepAnnotationsDialog] = useState(false);
-  const pendingModeAfterAnnotationsRef = useRef("edit");
-  const handleKeepAnnotations = useCallback(() => {
+  const [showKeepAnnotationsDialog, setShowKeepAnnotationsDialog] = React19.useState(false);
+  const pendingModeAfterAnnotationsRef = React19.useRef("edit");
+  const handleKeepAnnotations = React19.useCallback(() => {
     const annotationMap = annotations.allSlideAnnotations;
     if (annotationMap.size === 0) {
       setShowKeepAnnotationsDialog(false);
@@ -8659,21 +8666,21 @@ function useAnnotationHandlers(input) {
       annotations.clearAllAnnotations();
       return;
     }
-    setSlides((prev) => [...applyPresentationInk(prev, [...annotationMap.values()].flat())]);
+    setSlides((prev) => [...pptx.applyPresentationInk(prev, [...annotationMap.values()].flat())]);
     history.markDirty();
     annotations.clearAllAnnotations();
     setShowKeepAnnotationsDialog(false);
     setMode(pendingModeAfterAnnotationsRef.current);
   }, [annotations, setMode, setSlides, history]);
-  const handleSetMode = useCallback(
+  const handleSetMode = React19.useCallback(
     (nextMode) => {
-      if (mode === "present" && nextMode !== "present" && !mayLeaveSlideShow()) {
+      if (mode === "present" && nextMode !== "present" && !pptx.mayLeaveSlideShow()) {
         return;
       }
       if (nextMode === "present") {
         presentation.enterPresentMode();
       } else if (mode === "present" && annotations.hasAnyAnnotations) {
-        stopAllPersistentAudio();
+        chunkK5KZYY7I_js.stopAllPersistentAudio();
         if (promptKeepInkAnnotations) {
           pendingModeAfterAnnotationsRef.current = nextMode;
           setShowKeepAnnotationsDialog(true);
@@ -8683,22 +8690,22 @@ function useAnnotationHandlers(input) {
         }
       } else {
         if (mode === "present") {
-          stopAllPersistentAudio();
+          chunkK5KZYY7I_js.stopAllPersistentAudio();
         }
         setMode(nextMode);
       }
     },
     [presentation, mode, annotations, promptKeepInkAnnotations, setMode]
   );
-  const handleDiscardAnnotations = useCallback(() => {
+  const handleDiscardAnnotations = React19.useCallback(() => {
     annotations.clearAllAnnotations();
     setShowKeepAnnotationsDialog(false);
     setMode(pendingModeAfterAnnotationsRef.current);
   }, [annotations, setMode]);
-  const handleEnterPresenterView = useCallback(() => {
+  const handleEnterPresenterView = React19.useCallback(() => {
     presentation.enterPresenterView();
   }, [presentation]);
-  const handleEnterRehearsalMode = useCallback(() => {
+  const handleEnterRehearsalMode = React19.useCallback(() => {
     presentation.enterRehearsalMode();
   }, [presentation]);
   return {
@@ -8716,7 +8723,7 @@ function overlayPendingInlineEdit(document2, elementId, text, snapshot, transfor
   if (rich && document2.masterViewTarget) {
     return {
       ...document2,
-      ...overlayMasterViewInlineSnapshot(
+      ...pptx.overlayMasterViewInlineSnapshot(
         document2,
         document2.masterViewTarget,
         snapshot,
@@ -8731,7 +8738,7 @@ function overlayPendingInlineEdit(document2, elementId, text, snapshot, transfor
     }
     if (document2.editTemplateMode) {
       const templates = document2.templateElementsBySlideId[active.id] ?? [];
-      const elements2 = overlayInlineTextSnapshot(templates, snapshot, committedText);
+      const elements2 = pptx.overlayInlineTextSnapshot(templates, snapshot, committedText);
       return elements2 === templates ? document2 : {
         ...document2,
         templateElementsBySlideId: {
@@ -8740,7 +8747,7 @@ function overlayPendingInlineEdit(document2, elementId, text, snapshot, transfor
         }
       };
     }
-    const elements = overlayInlineTextSnapshot(active.elements, snapshot, committedText);
+    const elements = pptx.overlayInlineTextSnapshot(active.elements, snapshot, committedText);
     return elements === active.elements ? document2 : {
       ...document2,
       slides: document2.slides.map(
@@ -8754,10 +8761,10 @@ function overlayPendingInlineEdit(document2, elementId, text, snapshot, transfor
       (slide) => !elementId ? slide : {
         ...slide,
         elements: slide.elements.map(
-          (element) => element.id === elementId && hasTextProperties(element) ? {
+          (element) => element.id === elementId && pptx$1.hasTextProperties(element) ? {
             ...element,
             text,
-            textSegments: remapTextToSegments(
+            textSegments: pptx.remapTextToSegments(
               text,
               element.textSegments,
               element.textStyle
@@ -8807,7 +8814,7 @@ function useSerialize(input) {
     embedFonts = true,
     purpose
   } = input;
-  return useCallback(
+  return React19.useCallback(
     async (format) => {
       const handler = handlerRef.current;
       if (!handler) {
@@ -8845,19 +8852,19 @@ function useSerialize(input) {
         const pptxGuides = guides.map((g) => ({
           id: g.id,
           orientation: g.axis === "h" ? "horz" : "vert",
-          positionEmu: guidePxToEmu(g.position)
+          positionEmu: pptx$1.guidePxToEmu(g.position)
         }));
         return {
           ...slide,
           guides: pptxGuides.length > 0 ? pptxGuides : void 0
         };
       });
-      const slidesToSave = buildSaveSlides(slidesWithGuides, pending.templateElementsBySlideId);
-      const saveOptions = buildDeckSaveOptions({
+      const slidesToSave = chunkK5KZYY7I_js.buildSaveSlides(slidesWithGuides, pending.templateElementsBySlideId);
+      const saveOptions = pptx.buildDeckSaveOptions({
         // Without this the Slide Size card edited a viewer-only pixel value and
         // the saved `p:sldSz` never moved: passing `slideSize` is the only way a
         // slide-size edit reaches the file.
-        slideSize: resolveSlideSizeSelection({ current: slideSizeEmu, canvas: canvasSize }).size,
+        slideSize: pptx.resolveSlideSizeSelection({ current: slideSizeEmu, canvas: canvasSize }).size,
         firstSlideNumber,
         headerFooter,
         presentationProperties,
@@ -8877,7 +8884,7 @@ function useSerialize(input) {
         embedFonts,
         ...format && { outputFormat: format }
       });
-      return saveDeckWithPassword(handler, slidesToSave, saveOptions, { password, purpose });
+      return pptx.saveDeckWithPassword(handler, slidesToSave, saveOptions, { password, purpose });
     },
     [
       slides,
@@ -8919,22 +8926,22 @@ function useSerialize(input) {
 }
 function useRecoveryDetection(input) {
   const { filePath, fileName, loading, error, slideCount, autosaveAllowed = true } = input;
-  const live = useRef(input);
+  const live = React19.useRef(input);
   live.current = input;
-  const [controller] = useState(
-    () => createAutosaveRecoveryController({
+  const [controller] = React19.useState(
+    () => pptx.createAutosaveRecoveryController({
       getStorage: () => live.current.storage,
       load: (bytes) => live.current.onRestore?.(bytes),
       onOffered: (record) => {
         live.current.onOffered?.(record);
         live.current.openVersionHistory?.();
       },
-      probe: probeAutosaveRecovery,
-      discardRecord: discardAutosaveRecovery
+      probe: pptx.probeAutosaveRecovery,
+      discardRecord: pptx.discardAutosaveRecovery
     })
   );
   const { prompt, discarding } = useController(controller);
-  useEffect(() => {
+  React19.useEffect(() => {
     controller.check({
       filePath,
       fileName,
@@ -8997,10 +9004,10 @@ function usePresentationSetup(input) {
     presenterSession,
     onPresenterSessionError
   } = input;
-  const actionSoundHandlerRef = useRef(null);
-  const linkedContentRef = useRef(linkedContent);
+  const actionSoundHandlerRef = React19.useRef(null);
+  const linkedContentRef = React19.useRef(linkedContent);
   linkedContentRef.current = linkedContent;
-  const exitModeHandlerRef = useRef(null);
+  const exitModeHandlerRef = React19.useRef(null);
   const annotations = usePresentationAnnotations({
     isActive: mode === "present",
     activeSlideIndex,
@@ -9018,12 +9025,12 @@ function usePresentationSetup(input) {
     containerRef,
     content,
     onSetMode: (nextMode) => {
-      if (mode === "present" && nextMode !== "present" && !mayLeaveSlideShow()) {
+      if (mode === "present" && nextMode !== "present" && !pptx.mayLeaveSlideShow()) {
         return;
       }
       if (mode === "present" && nextMode !== "present") {
-        stopAllPersistentAudio();
-        stopDeckSound();
+        chunkK5KZYY7I_js.stopAllPersistentAudio();
+        pptx.stopDeckSound();
         const exitHandler = exitModeHandlerRef.current;
         if (exitHandler) {
           exitHandler(nextMode);
@@ -9040,10 +9047,10 @@ function usePresentationSetup(input) {
     // sound is currently looping. A one-off sound plays alongside it (it finishes
     // on its own in a few seconds either way), so only the loop case is stoppable
     // here - matching the common "Loop Until Next Sound... then Stop" pairing.
-    onStopActionSound: () => stopDeckSound(),
+    onStopActionSound: () => pptx.stopDeckSound(),
     onPlayActionSound: (soundPath, options) => {
       const loop = options?.loop === true;
-      playDeckSound(
+      pptx.playDeckSound(
         soundPath,
         { mediaUrls: mediaDataUrls, linkedContent: linkedContentRef.current },
         { loop, overlap: !loop }
@@ -9056,10 +9063,10 @@ function usePresentationSetup(input) {
     onToggleToolbar: () => annotations.setToolbarVisible(!annotations.toolbarVisible),
     onToggleSubtitles,
     onSaveRehearsalTimings: (timings) => {
-      setSlides((prev) => applyRehearsalTimings(prev, timings));
+      setSlides((prev) => pptx.applyRehearsalTimings(prev, timings));
       history.markDirty();
     },
-    loopContinuously: shouldLoopContinuously(presentationProperties),
+    loopContinuously: pptx.shouldLoopContinuously(presentationProperties),
     showWithAnimation: presentationProperties.showWithAnimation,
     useTimings: presentationProperties.advanceMode !== "manual",
     endWithBlackSlide,
@@ -9080,15 +9087,15 @@ function usePresentationSetup(input) {
   };
 }
 function useCanvasImagePaste(input) {
-  const latest = useRef(input);
+  const latest = React19.useRef(input);
   latest.current = input;
-  const session = useRef({});
+  const session = React19.useRef({});
   const { state, canEdit, mode } = input;
   const eligible = canEdit && mode === "edit" && !state.loading && !state.error && !state.editTemplateMode && !state.inlineEditingElementId && !state.tableEditorState?.isEditing && state.activeTool === "select" && !state.contextMenuState;
   const slideId = state.activeSlide?.id;
   const { loading, error } = state;
   const { width, height } = state.canvasSize;
-  return useMemo(
+  return React19.useMemo(
     () => ({
       getTarget: () => {
         if (!eligible || loading || error) {
@@ -9112,12 +9119,12 @@ function useCanvasImagePaste(input) {
   );
 }
 function formatPatchFor(element, format) {
-  const updated = applyFormatToElement(element, format);
+  const updated = chunkK5KZYY7I_js.applyFormatToElement(element, format);
   const updates = {};
-  if (hasShapeProperties(updated)) {
+  if (pptx$1.hasShapeProperties(updated)) {
     updates.shapeStyle = updated.shapeStyle;
   }
-  if (hasTextProperties(updated)) {
+  if (pptx$1.hasTextProperties(updated)) {
     updates.textStyle = updated.textStyle;
   }
   return updates;
@@ -9131,22 +9138,22 @@ function useFormatPainterEditing(input) {
     canvasHandlers,
     ops
   } = input;
-  const copiedFormatRef = useRef(null);
-  const prevFormatPainterRef = useRef(false);
-  useEffect(() => {
+  const copiedFormatRef = React19.useRef(null);
+  const prevFormatPainterRef = React19.useRef(false);
+  React19.useEffect(() => {
     if (formatPainterActive && !prevFormatPainterRef.current && selectedElement) {
-      copiedFormatRef.current = copyFormatFromElement(selectedElement);
+      copiedFormatRef.current = chunkK5KZYY7I_js.copyFormatFromElement(selectedElement);
     } else if (!formatPainterActive) {
       copiedFormatRef.current = null;
     }
     prevFormatPainterRef.current = formatPainterActive;
   }, [formatPainterActive, selectedElement]);
-  const copyFormatFromSelection = useCallback(() => {
+  const copyFormatFromSelection = React19.useCallback(() => {
     if (selectedElement) {
       setFormatPainterActive(true);
     }
   }, [selectedElement, setFormatPainterActive]);
-  const pasteFormatToSelection = useCallback(
+  const pasteFormatToSelection = React19.useCallback(
     (targetIds) => {
       const format = copiedFormatRef.current;
       if (!format) {
@@ -9175,7 +9182,7 @@ function useFormatPainterEditing(input) {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [formatPainterActive, setFormatPainterActive]);
-  const wrappedCanvasHandlers = useMemo(
+  const wrappedCanvasHandlers = React19.useMemo(
     () => ({
       ...canvasHandlers,
       handleElementClick: (elementId, e) => {
@@ -9217,7 +9224,7 @@ function createInlineRichTextPasteOptions(get) {
     // The editor's blur has just queued the commit of anything typed before the paste. Render
     // it now, so the history tracker records the typing as its own step (as the other
     // bindings and PowerPoint do) instead of folding it into the paste's step.
-    cancelEdit: () => flushSync(() => {
+    cancelEdit: () => reactDom.flushSync(() => {
       if (get().inlineEditingElementIdRef.current !== null) {
         get().setInlineEditingElementId(null);
         get().setInlineEditingText("");
@@ -9226,7 +9233,7 @@ function createInlineRichTextPasteOptions(get) {
     updateElement: (elementId, patch) => get().updateElementById(elementId, patch),
     enterEdit: (elementId) => {
       const element = get().elementLookup.get(elementId);
-      if (!element || !hasTextProperties(element)) {
+      if (!element || !pptx$1.hasTextProperties(element)) {
         return;
       }
       get().setInlineEditingElementId(elementId);
@@ -9235,13 +9242,13 @@ function createInlineRichTextPasteOptions(get) {
   };
 }
 function useInlineRichTextPaste(input) {
-  const latest = useRef(input);
+  const latest = React19.useRef(input);
   latest.current = input;
-  return useMemo(() => createInlineRichTextPasteOptions(() => latest.current), []);
+  return React19.useMemo(() => createInlineRichTextPasteOptions(() => latest.current), []);
 }
 function findMountedElementNode(elementId) {
   return document.querySelector(
-    `${elementIdSelector(elementId)}[data-pptx-element="true"]`
+    `${pptx.elementIdSelector(elementId)}[data-pptx-element="true"]`
   );
 }
 async function rasterizePastedNode(elementId) {
@@ -9253,37 +9260,37 @@ async function rasterizePastedNode(elementId) {
 }
 function usePasteSpecial(input) {
   const { clipboardPayload, editTemplateMode, ops, markDirty } = input;
-  const [isPasteSpecialDialogOpen, setIsPasteSpecialDialogOpen] = useState(false);
-  const [pasteOptionsToolbar, setPasteOptionsToolbar] = useState(
+  const [isPasteSpecialDialogOpen, setIsPasteSpecialDialogOpen] = React19.useState(false);
+  const [pasteOptionsToolbar, setPasteOptionsToolbar] = React19.useState(
     null
   );
-  const openPasteSpecialDialog = useCallback(() => {
+  const openPasteSpecialDialog = React19.useCallback(() => {
     if (clipboardPayload) {
       setIsPasteSpecialDialogOpen(true);
     }
   }, [clipboardPayload]);
-  const closePasteSpecialDialog = useCallback(() => setIsPasteSpecialDialogOpen(false), []);
-  const dismissPasteOptionsToolbar = useCallback(() => setPasteOptionsToolbar(null), []);
-  const notePastedElement = useCallback((element) => {
+  const closePasteSpecialDialog = React19.useCallback(() => setIsPasteSpecialDialogOpen(false), []);
+  const dismissPasteOptionsToolbar = React19.useCallback(() => setPasteOptionsToolbar(null), []);
+  const notePastedElement = React19.useCallback((element) => {
     setPasteOptionsToolbar({ elementId: element.id, sourceClone: element });
   }, []);
-  const replacePastedElement = useCallback(
+  const replacePastedElement = React19.useCallback(
     (elementId, next) => {
       ops.updateActiveElements((els) => els.map((el) => el.id === elementId ? next : el));
       markDirty();
     },
     [ops, markDirty]
   );
-  const pasteWithFormat = useCallback(
+  const pasteWithFormat = React19.useCallback(
     async (format) => {
       if (!clipboardPayload) {
         return;
       }
       setIsPasteSpecialDialogOpen(false);
-      const sourceClone = cloneElementForPaste(clipboardPayload.element, {
+      const sourceClone = pptx.cloneElementForPaste(clipboardPayload.element, {
         intoTemplate: editTemplateMode
       });
-      const initial = format === "picture" ? sourceClone : applyPasteSpecialFormat(sourceClone, format);
+      const initial = format === "picture" ? sourceClone : pptx.applyPasteSpecialFormat(sourceClone, format);
       ops.updateActiveElements((els) => [...els, initial]);
       ops.applySelection(initial.id);
       markDirty();
@@ -9294,13 +9301,13 @@ function usePasteSpecial(input) {
         });
         const dataUrl = await rasterizePastedNode(initial.id);
         if (dataUrl) {
-          replacePastedElement(initial.id, buildRasterPictureElement(sourceClone, dataUrl));
+          replacePastedElement(initial.id, pptx.buildRasterPictureElement(sourceClone, dataUrl));
         }
       }
     },
     [clipboardPayload, editTemplateMode, ops, markDirty, replacePastedElement]
   );
-  const reformatPastedElement = useCallback(
+  const reformatPastedElement = React19.useCallback(
     async (format) => {
       const toolbar = pasteOptionsToolbar;
       if (!toolbar) {
@@ -9311,12 +9318,12 @@ function usePasteSpecial(input) {
         if (dataUrl) {
           replacePastedElement(
             toolbar.elementId,
-            buildRasterPictureElement(toolbar.sourceClone, dataUrl)
+            pptx.buildRasterPictureElement(toolbar.sourceClone, dataUrl)
           );
         }
         return;
       }
-      replacePastedElement(toolbar.elementId, applyPasteSpecialFormat(toolbar.sourceClone, format));
+      replacePastedElement(toolbar.elementId, pptx.applyPasteSpecialFormat(toolbar.sourceClone, format));
     },
     [pasteOptionsToolbar, replacePastedElement]
   );
@@ -9332,13 +9339,13 @@ function usePasteSpecial(input) {
   };
 }
 function useTableCellsPaste(input) {
-  const latest = useRef(input);
+  const latest = React19.useRef(input);
   latest.current = input;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (typeof document === "undefined") {
       return;
     }
-    return attachTableCellsPaste(
+    return pptx.attachTableCellsPaste(
       document,
       () => {
         const { selectedElement: element, tableEditorState: ts } = latest.current;
@@ -9382,7 +9389,7 @@ function useEditorOperations(input) {
     keyboard,
     listConversionScope
   } = input;
-  const masterView = useMemo(
+  const masterView = React19.useMemo(
     () => ({
       target: mode === "master" ? {
         tab: state.masterViewTab,
@@ -9519,29 +9526,29 @@ function useEditorOperations(input) {
     setInlineEditingText: state.setInlineEditingText,
     updateElementById: ops.updateElementById
   });
-  const imagePaste = useMemo(
+  const imagePaste = React19.useMemo(
     () => ({ ...canvasImagePaste, richText: richTextPaste }),
     [canvasImagePaste, richTextPaste]
   );
-  const handleEditTextFromContextMenu = useCallback(
+  const handleEditTextFromContextMenu = React19.useCallback(
     (elementId) => {
       canvasHandlers.handleElementDoubleClick(elementId, {});
     },
     [canvasHandlers]
   );
-  const handleSaveElementAsPicture = useCallback(
+  const handleSaveElementAsPicture = React19.useCallback(
     (elementId) => {
       const node = document.querySelector(
-        `${elementIdSelector(elementId)}[data-pptx-element="true"]`
+        `${pptx.elementIdSelector(elementId)}[data-pptx-element="true"]`
       );
       if (!node) {
         return;
       }
       void (async () => {
         const result = await renderElementToRaster(node, 2);
-        const blob = await rasterResultToPngBlob(result);
+        const blob = await pptx.rasterResultToPngBlob(result);
         const el = state.elementLookup.get(elementId);
-        downloadBlob(blob, elementPictureFilename(el?.name, "Picture"));
+        pptx.downloadBlob(blob, pptx.elementPictureFilename(el?.name, "Picture"));
       })();
     },
     [state.elementLookup]
@@ -9573,7 +9580,7 @@ function useEditorOperations(input) {
     onOpenHyperlinkDialog: () => dialogs.setIsHyperlinkDialogOpen(true),
     onEditText: handleEditTextFromContextMenu,
     onEditPoints: (elementId) => {
-      if (canEditElementPoints(state.elementLookup.get(elementId))) {
+      if (pptx.canEditElementPoints(state.elementLookup.get(elementId))) {
         state.setEditPointsElementId(elementId);
       }
     },
@@ -9606,7 +9613,7 @@ function useEditorOperations(input) {
     updateElementById: ops.updateElementById,
     markDirty: history.markDirty
   });
-  const combinedUpdateTextStyle = useCallback(
+  const combinedUpdateTextStyle = React19.useCallback(
     (updates) => {
       if (selectedElement?.type === "table") {
         tableOps.handleUpdateCellTextStyle(updates);
@@ -9616,7 +9623,7 @@ function useEditorOperations(input) {
     },
     [selectedElement, tableOps, ops]
   );
-  const combinedUpdateTextCase = useCallback(
+  const combinedUpdateTextCase = React19.useCallback(
     (caseMode) => {
       if (selectedElement?.type === "table") {
         tableOps.handleTransformCellTextCase(caseMode);
@@ -9626,7 +9633,7 @@ function useEditorOperations(input) {
     },
     [selectedElement, tableOps, ops]
   );
-  const combinedOps = useMemo(
+  const combinedOps = React19.useMemo(
     () => ({
       ...ops,
       updateSelectedTextStyle: combinedUpdateTextStyle,
@@ -9845,7 +9852,7 @@ function useContentLifecycle(input) {
     initialSlide,
     limits
   });
-  useEffect(() => {
+  React19.useEffect(() => {
     actionSoundHandlerRef.current = handlerRef.current;
   }, [handlerRef, actionSoundHandlerRef, state.loading]);
   useFontInjection({ embeddedFonts: state.embeddedFonts, slides, googleFonts });
@@ -9892,7 +9899,7 @@ function useContentLifecycle(input) {
   const serializeForRecovery = useSerialize({ ...serializeInput, purpose: "recovery-snapshot" });
   const getChangeSources = () => [
     slides,
-    presentationVbaRevision(handlerRef.current),
+    pptx.presentationVbaRevision(handlerRef.current),
     state.templateElementsBySlideId,
     state.guides,
     state.headerFooter,
@@ -9927,11 +9934,11 @@ function useContentLifecycle(input) {
   return { handlerRef, serializeSlides, serializeForRecovery, autosaveStatus, getChangeSources };
 }
 function useKeyboardShortcuts(input) {
-  const inputRef = useRef(input);
+  const inputRef = React19.useRef(input);
   inputRef.current = input;
-  const handleKeyDown = useCallback((e) => {
+  const handleKeyDown = React19.useCallback((e) => {
     const current = inputRef.current;
-    dispatchEditorKey(
+    pptx.dispatchEditorKey(
       e,
       {
         canEdit: current.canEdit,
@@ -9942,7 +9949,7 @@ function useKeyboardShortcuts(input) {
         // F5 is only inert while the show itself runs: a read-only viewer can
         // still start a show (it has a "From Beginning" button too).
         isShowRunning: current.mode === "present",
-        canStartShow: !current.customization || isFeatureEnabled(current.customization, "presentMode"),
+        canStartShow: !current.customization || pptx.isFeatureEnabled(current.customization, "presentMode"),
         hasSelection: current.hasSelection,
         isEditingText: Boolean(
           current.inlineEditingElementId || current.tableEditorState?.isEditing
@@ -9953,7 +9960,7 @@ function useKeyboardShortcuts(input) {
       toEditorKeyHandlers(current)
     );
   }, []);
-  useEffect(() => {
+  React19.useEffect(() => {
     window.addEventListener("keydown", handleKeyDown);
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
@@ -10065,7 +10072,7 @@ function useKeyboardShortcutWiring(input) {
       } else if (state.tableEditorState) {
         state.setTableEditorState(null);
       } else {
-        const parent = activeSlide && state.selectedElementId ? parentSelection(activeSlide.elements, state.selectedElementId) : null;
+        const parent = activeSlide && state.selectedElementId ? pptx.parentSelection(activeSlide.elements, state.selectedElementId) : null;
         if (parent) {
           ops.applySelection(parent);
         } else {
@@ -10116,39 +10123,39 @@ function useKeyboardShortcutWiring(input) {
     onClearFormatting: () => ops.updateSelectedTextStyle({ ...CLEAR_FORMATTING_PATCH }),
     onCycleSelectionNext: () => cycleSelection(state, activeSlide, ops, "next"),
     onCycleSelectionPrev: () => cycleSelection(state, activeSlide, ops, "prev"),
-    onEditText: () => editSlideObjectText(document, state.selectedElementId),
+    onEditText: () => pptx.editSlideObjectText(document, state.selectedElementId),
     onPasteSpecial
   });
 }
 function stepSelectedFontSize(state, ops, direction) {
-  const selected = state.selectedElement && elementAtLiveSelection(state.selectedElement);
-  const currentPx = (selected && hasTextProperties(selected) ? selected.textStyle?.fontSize : void 0) ?? textFontSizePtToPx(18);
-  const nextPt = stepFontSizePt(textFontSizePxToPt(currentPx), direction);
-  ops.updateSelectedTextStyle({ fontSize: textFontSizePtToPx(nextPt) });
+  const selected = state.selectedElement && pptx.elementAtLiveSelection(state.selectedElement);
+  const currentPx = (selected && pptx$1.hasTextProperties(selected) ? selected.textStyle?.fontSize : void 0) ?? pptx.textFontSizePtToPx(18);
+  const nextPt = pptx.stepFontSizePt(pptx.textFontSizePxToPt(currentPx), direction);
+  ops.updateSelectedTextStyle({ fontSize: pptx.textFontSizePtToPx(nextPt) });
 }
 function cycleSelection(state, activeSlide, ops, direction) {
   if (!activeSlide) {
     return;
   }
   const ids = activeSlide.elements.map((el) => el.id);
-  const nextId = cycleSelectableElement(ids, state.selectedElementId, direction);
+  const nextId = pptx.cycleSelectableElement(ids, state.selectedElementId, direction);
   if (nextId) {
     ops.applySelection(nextId, [nextId]);
-    announceSlideObject(document, nextId);
+    pptx.announceSlideObject(document, nextId);
   }
 }
 function useElementUpdateBatch(input) {
-  const live = useRef(input);
+  const live = React19.useRef(input);
   live.current = input;
-  const [, render] = useState(0);
-  return useCallback(async (updates, options, mayCommit) => {
-    const owned = cloneElementUpdates(updates);
+  const [, render] = React19.useState(0);
+  return React19.useCallback(async (updates, options, mayCommit) => {
+    const owned = pptx.cloneElementUpdates(updates);
     const label = options?.label;
     await Promise.resolve();
-    flushSync(() => render((value) => value + 1));
+    reactDom.flushSync(() => render((value) => value + 1));
     if (mayCommit && !mayCommit()) throw new DOMException("The edit was cancelled.", "AbortError");
     const current = live.current;
-    assertElementUpdateTarget({
+    pptx.assertElementUpdateTarget({
       canEdit: current.canEdit && current.canInsertElement !== false,
       mode: current.mode,
       loaded: !current.loading && !current.error,
@@ -10158,28 +10165,28 @@ function useElementUpdateBatch(input) {
     if (state.dragStateRef.current || state.resizeStateRef.current || state.marqueeStateRef.current || state.shapeAdjustmentDragStateRef.current || state.isDrawingRef.current) {
       throw new Error("Finish the current pointer interaction before updating elements.");
     }
-    if (!prepareElementUpdateBatch(current.state.slidesRef.current, owned)) {
+    if (!pptx.prepareElementUpdateBatch(current.state.slidesRef.current, owned)) {
       return;
     }
-    flushSync(() => current.editorOps.canvasHandlers.handleInlineEditCommit());
+    reactDom.flushSync(() => current.editorOps.canvasHandlers.handleInlineEditCommit());
     if (mayCommit && !mayCommit()) throw new DOMException("The edit was cancelled.", "AbortError");
-    const next = prepareElementUpdateBatch(live.current.state.slidesRef.current, owned);
+    const next = pptx.prepareElementUpdateBatch(live.current.state.slidesRef.current, owned);
     if (!next) {
       return;
     }
-    flushSync(
+    reactDom.flushSync(
       () => live.current.history.commitSlides(next, label, live.current.state.slidesRef.current)
     );
   }, []);
 }
 var NO_FAMILIES = [];
 function useHostFonts(fonts, rootRef) {
-  const hostFontsRef = useRef(null);
-  const [families, setFamilies] = useState(NO_FAMILIES);
-  const rootRefRef = useRef(rootRef);
+  const hostFontsRef = React19.useRef(null);
+  const [families, setFamilies] = React19.useState(NO_FAMILIES);
+  const rootRefRef = React19.useRef(rootRef);
   rootRefRef.current = rootRef;
-  useEffect(() => {
-    const controller = createPptxHostFonts({
+  React19.useEffect(() => {
+    const controller = pptx.createPptxHostFonts({
       target: () => rootRefRef.current?.current?.ownerDocument?.fonts ?? (typeof document === "undefined" ? void 0 : document.fonts),
       outlineCache: glyphOutlineFontCache,
       onChange: (next) => setFamilies(next.length ? [...next] : NO_FAMILIES)
@@ -10192,18 +10199,18 @@ function useHostFonts(fonts, rootRef) {
       }
     };
   }, []);
-  useEffect(() => {
+  React19.useEffect(() => {
     void hostFontsRef.current?.update(fonts);
   }, [fonts]);
   return { hostFontsRef, families };
 }
 function usePowerPointVba(root, handler, loaded, revision, options) {
-  const session = useRef(void 0);
-  const latest = useRef(options);
+  const session = React19.useRef(void 0);
+  const latest = React19.useRef(options);
   latest.current = options;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!root.current) return;
-    const mounted = mountPowerPointVba(root.current, {
+    const mounted = pptx.mountPowerPointVba(root.current, {
       name: () => latest.current.name(),
       locale: () => latest.current.locale(),
       readOnly: () => latest.current.readOnly(),
@@ -10222,17 +10229,17 @@ function usePowerPointVba(root, handler, loaded, revision, options) {
       session.current = void 0;
     };
   }, [root]);
-  useEffect(() => {
+  React19.useEffect(() => {
     session.current?.document(loaded ? handler.current : null);
   }, [handler, loaded, revision]);
 }
 function useReportOnChange(value, report, initial = value) {
-  const last = useRef(initial);
-  const callback = useRef(report);
-  useEffect(() => {
+  const last = React19.useRef(initial);
+  const callback = React19.useRef(report);
+  React19.useEffect(() => {
     callback.current = report;
   }, [report]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (Object.is(last.current, value)) {
       return;
     }
@@ -10241,10 +10248,10 @@ function useReportOnChange(value, report, initial = value) {
   }, [value]);
 }
 function useSaveRevision(deps) {
-  const depsRef = useRef(deps);
+  const depsRef = React19.useRef(deps);
   depsRef.current = deps;
-  const controllerRef = useRef(null);
-  controllerRef.current ??= createSaveRevisionController({
+  const controllerRef = React19.useRef(null);
+  controllerRef.current ??= pptx.createSaveRevisionController({
     getSources: () => depsRef.current.getSources(),
     serialize: () => depsRef.current.serialize(),
     markClean: () => depsRef.current.markClean(),
@@ -10341,8 +10348,8 @@ function useViewerIntegration(input) {
     gestureRef: state.gestureControllerRef
   });
   const hostFonts = useHostFonts(fonts, state.containerRef);
-  const [isEncryptedDialogOpen, setIsEncryptedDialogOpen] = useState(false);
-  const [loadVersion, setLoadVersion] = useState(0);
+  const [isEncryptedDialogOpen, setIsEncryptedDialogOpen] = React19.useState(false);
+  const [loadVersion, setLoadVersion] = React19.useState(0);
   const { handlerRef, serializeSlides, autosaveStatus, getChangeSources } = useContentLifecycle({
     content,
     filePath,
@@ -10370,7 +10377,7 @@ function useViewerIntegration(input) {
     setModifyVerifier,
     setCompatToasts
   });
-  const [, refreshVba] = useState(0);
+  const [, refreshVba] = React19.useState(0);
   const updateElements = useElementUpdateBatch(input);
   usePowerPointVba(state.containerRef, handlerRef, !state.loading && !state.error, loadVersion, {
     name: () => input.fileName ?? filePath,
@@ -10440,8 +10447,8 @@ function useViewerIntegration(input) {
     onOffered: onAutosaveRecovery,
     onRestore: setContent
   });
-  const fallbackCustomizationRef = useRef(null);
-  const customizationApi = input.customizationApi ?? (fallbackCustomizationRef.current ??= createCustomizationController().api);
+  const fallbackCustomizationRef = React19.useRef(null);
+  const customizationApi = input.customizationApi ?? (fallbackCustomizationRef.current ??= pptx.createCustomizationController().api);
   const saveRevision = useSaveRevision({
     getSources: getChangeSources,
     // Not `getContent`: that one announces `onContentChange`; a host save is not an edit feed.
@@ -10452,14 +10459,14 @@ function useViewerIntegration(input) {
     },
     discardRecovery: input.discardRecoveryOnHostSave ?? (() => void 0)
   });
-  const latestHandleRef = useRef(null);
-  const viewerApiRef = useRef(null);
+  const latestHandleRef = React19.useRef(null);
+  const viewerApiRef = React19.useRef(null);
   viewerApiRef.current ??= new Proxy({}, {
     get: (_target, key) => latestHandleRef.current?.[key]
   });
-  useImperativeHandle(
+  React19.useImperativeHandle(
     ref,
-    () => latestHandleRef.current = gateViewerEdits(
+    () => latestHandleRef.current = pptx.gateViewerEdits(
       {
         ...customizationApi,
         async getContent() {
@@ -10502,7 +10509,7 @@ function useViewerIntegration(input) {
           return zoom.scale;
         },
         setZoom(level) {
-          zoom.setScale(clampZoomScale(level));
+          zoom.setScale(pptx.clampZoomScale(level));
         },
         zoomIn() {
           zoom.handleZoomIn();
@@ -10514,7 +10521,7 @@ function useViewerIntegration(input) {
           zoom.handleResetZoom();
         },
         getMode() {
-          return resolveReportedViewerMode(mode, canEdit);
+          return pptx.resolveReportedViewerMode(mode, canEdit);
         },
         setMode(newMode) {
           state.setMode(newMode);
@@ -10587,11 +10594,11 @@ function useViewerIntegration(input) {
         getElementById(elementId, slideIndex) {
           const idx = slideIndex ?? activeSlideIndex;
           const s = slides[idx];
-          return s ? slideSpaceElement(s.elements, elementId) ?? void 0 : void 0;
+          return s ? pptx.slideSpaceElement(s.elements, elementId) ?? void 0 : void 0;
         },
         // -- Element manipulation --
         addElement(element) {
-          const inserted = prepareElementForInsertion(element, {
+          const inserted = pptx.prepareElementForInsertion(element, {
             canEdit: canEdit && canInsertElement,
             mode,
             hasActiveSlide: !loading && !error && Boolean(activeSlide),
@@ -10643,40 +10650,40 @@ function useViewerIntegration(input) {
       saveRevision
     ]
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     if (onDirtyChange) {
       onDirtyChange(state.isDirty);
     }
   }, [state.isDirty, onDirtyChange]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (onActiveSlideChange) {
       onActiveSlideChange(activeSlideIndex);
     }
   }, [activeSlideIndex, onActiveSlideChange]);
-  useEffect(() => {
+  React19.useEffect(() => {
     state.activeSlideIndexRef.current = activeSlideIndex;
   }, [activeSlideIndex, state.activeSlideIndexRef]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (onModeChange) {
       onModeChange(mode);
     }
   }, [mode, onModeChange]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (onZoomChange) {
       onZoomChange(zoom.scale);
     }
   }, [zoom.scale, onZoomChange]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (onSelectionChange) {
       onSelectionChange(state.effectiveSelectedIds);
     }
   }, [state.effectiveSelectedIds, onSelectionChange]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (onSlideCountChange) {
       onSlideCountChange(slides.length);
     }
   }, [slides.length, onSlideCountChange]);
-  useReportOnChange(autosaveStatusKind(autosaveStatus), onAutosaveStatus);
+  useReportOnChange(pptx.autosaveStatusKind(autosaveStatus), onAutosaveStatus);
   useReportOnChange(mode === "present", onPresentationChange);
   useKeyboardShortcutWiring({
     state,
@@ -10737,13 +10744,13 @@ function subscribe(callback) {
   return () => mql.removeEventListener("change", callback);
 }
 function useReducedMotion() {
-  const osReducedMotion = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
-  const [manualReducedMotion, setManualReducedMotion] = useState(false);
+  const osReducedMotion = React19.useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+  const [manualReducedMotion, setManualReducedMotion] = React19.useState(false);
   const reducedMotion = osReducedMotion || manualReducedMotion;
-  const toggleReducedMotion = useCallback(() => {
+  const toggleReducedMotion = React19.useCallback(() => {
     setManualReducedMotion((prev) => !prev);
   }, []);
-  useEffect(() => {
+  React19.useEffect(() => {
     const root = document.documentElement;
     if (reducedMotion) {
       root.classList.add("pptx-reduced-motion");
@@ -10763,10 +10770,10 @@ function useReducedMotion() {
   };
 }
 function useViewerOptions() {
-  const storeRef = useRef(null);
-  storeRef.current ??= createViewerOptionsStore();
+  const storeRef = React19.useRef(null);
+  storeRef.current ??= pptx.createViewerOptionsStore();
   const store = storeRef.current;
-  const options = useSyncExternalStore(
+  const options = React19.useSyncExternalStore(
     (onStoreChange) => store.subscribe(onStoreChange),
     () => store.getOptions(),
     () => store.getOptions()
@@ -10774,10 +10781,10 @@ function useViewerOptions() {
   return { optionsStore: store, options };
 }
 var KNOWN_TAB_IDS = /* @__PURE__ */ new Set(
-  /* @__PURE__ */ TOOLBAR_TABS.map((tab) => tab.id)
+  /* @__PURE__ */ pptx.TOOLBAR_TABS.map((tab) => tab.id)
 );
 function computeToolbarVisibility(hiddenActions, hiddenTabIds = []) {
-  const isHidden = (id) => isActionHidden(id, hiddenActions);
+  const isHidden = (id) => pptx.isActionHidden(id, hiddenActions);
   const userHidden = new Set(hiddenTabIds);
   userHidden.delete("file");
   const isTabVisible = (id) => !KNOWN_TAB_IDS.has(id) || !isHidden(id) && !userHidden.has(id);
@@ -10785,7 +10792,7 @@ function computeToolbarVisibility(hiddenActions, hiddenTabIds = []) {
 }
 function useToolbarVisibility(hiddenActions) {
   const hiddenTabIds = useViewerOptionsContext().ribbon.hiddenTabIds;
-  return useMemo(
+  return React19.useMemo(
     () => computeToolbarVisibility(hiddenActions, hiddenTabIds),
     [hiddenActions, hiddenTabIds]
   );
@@ -10797,15 +10804,15 @@ function useCollaborativeHistory({
   canUndo,
   canRedo
 }) {
-  const localChangeCountRef = useRef(0);
-  const wrappedUndo = useCallback(() => {
+  const localChangeCountRef = React19.useRef(0);
+  const wrappedUndo = React19.useCallback(() => {
     if (!canUndo) {
       return;
     }
     handleUndo();
     localChangeCountRef.current = Math.max(0, localChangeCountRef.current - 1);
   }, [handleUndo, canUndo]);
-  const wrappedRedo = useCallback(() => {
+  const wrappedRedo = React19.useCallback(() => {
     if (!canRedo) {
       return;
     }
@@ -10820,30 +10827,30 @@ function useCollaborativeHistory({
   };
 }
 function useCollaborationWriteBack(input) {
-  const latest = useRef(input);
+  const latest = React19.useRef(input);
   latest.current = input;
-  const scheduler = useMemo(() => {
-    const created = createWriteBackScheduler({
+  const scheduler = React19.useMemo(() => {
+    const created = pptx.createWriteBackScheduler({
       getYDoc: () => latest.current.doc,
       getSourceBytes: () => latest.current.getSourceBytes?.() ?? null,
       getSaveOptions: () => latest.current.getSaveOptions?.(),
       getTemplateElements: () => latest.current.templateElementsBySlideId,
-      mergeTemplateElements: buildSaveSlides,
+      mergeTemplateElements: chunkK5KZYY7I_js.buildSaveSlides,
       onWriteBackStatus: () => latest.current.onWriteBackStatus?.(
-        writeBackReport(latest.current.config, created.getState())
+        pptx.writeBackReport(latest.current.config, created.getState())
       )
     });
     return created;
   }, [latest]);
   const hasWriteBack = Boolean(input.config?.onWriteBack);
-  useEffect(
+  React19.useEffect(
     () => () => {
       scheduler.cancel();
       latest.current.onWriteBackStatus?.(void 0);
     },
     [scheduler, input.doc, input.config?.role, hasWriteBack, input.config?.externalSession]
   );
-  return useCallback(() => {
+  return React19.useCallback(() => {
     const { config, doc } = latest.current;
     if (config) {
       const session = config.externalSession;
@@ -10862,17 +10869,17 @@ function useCollaborationWriteBack(input) {
   }, [scheduler, latest]);
 }
 function useExternalDocumentSync(input, scheduleWriteBack) {
-  const latest = useRef(input);
+  const latest = React19.useRef(input);
   latest.current = input;
-  const controller = useRef(null);
-  const publish = useRef(() => {
+  const controller = React19.useRef(null);
+  const publish = React19.useRef(() => {
   });
-  const lastLoad = useRef(input.loadVersion ?? 0);
+  const lastLoad = React19.useRef(input.loadVersion ?? 0);
   const session = input.config?.externalSession;
   const role = input.config?.role;
   const intent = input.config?.sessionIntent;
   const { doc, isConnected, livePatcher } = input;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!session || !doc || !isConnected) {
       return;
     }
@@ -10882,7 +10889,7 @@ function useExternalDocumentSync(input, scheduleWriteBack) {
     let lastSynced = "";
     let superseded = null;
     const initialLoad = latest.current.loadVersion ?? 0;
-    const gate = createSyncGate(() => {
+    const gate = pptx.createSyncGate(() => {
     });
     const adopt = (slides) => {
       revision++;
@@ -10900,7 +10907,7 @@ function useExternalDocumentSync(input, scheduleWriteBack) {
         createMap: () => new Y.Map(),
         createArray: () => new Y.Array(),
         createText: () => new Y.Text(),
-        createTextPositions: (text) => createSnapshotTextPositions(text, {
+        createTextPositions: (text) => pptx.createSnapshotTextPositions(text, {
           read: () => Y.snapshot(doc),
           equal: Y.equalSnapshots,
           subscribeBeforeObservers: (listener) => {
@@ -10918,12 +10925,12 @@ function useExternalDocumentSync(input, scheduleWriteBack) {
           if (!active || !controller.current?.canWrite() || token !== revision || slides === superseded || loadVersion !== lastLoad.current || serialized === lastSynced) {
             return;
           }
-          reconcileSlidesInYDoc(slides, doc, factories);
+          pptx.reconcileSlidesInYDoc(slides, doc, factories);
           lastSynced = serialized;
           scheduleWriteBack();
         });
       };
-      controller.current = observeExternalCollaborationReadiness(session, {
+      controller.current = pptx.observeExternalCollaborationReadiness(session, {
         gate,
         factories,
         livePatcher,
@@ -10957,12 +10964,12 @@ function useExternalDocumentSync(input, scheduleWriteBack) {
       };
     };
   }, [session, doc, isConnected, role, intent, livePatcher, scheduleWriteBack]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (typeof input.isSynced === "boolean") {
       controller.current?.refresh();
     }
   }, [input.isSynced]);
-  useEffect(() => {
+  React19.useEffect(() => {
     const version = input.loadVersion ?? 0;
     if (version !== lastLoad.current) {
       lastLoad.current = version;
@@ -10985,28 +10992,28 @@ function useYjsDocumentSync(input) {
     loadOrigin = "user"
   } = input;
   const external = Boolean(config?.externalSession);
-  const latestMedia = useRef(input);
+  const latestMedia = React19.useRef(input);
   latestMedia.current = input;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (doc) {
-      configureCollaborationMedia(doc, {
+      pptx.configureCollaborationMedia(doc, {
         localMediaUrl: (path) => latestMedia.current.mediaDataUrls?.get(path)
       });
     }
   }, [doc]);
   const scheduleWriteBack = useCollaborationWriteBack(input);
   useExternalDocumentSync(input, scheduleWriteBack);
-  const lastSynced = useRef("");
-  const superseded = useRef(null);
-  const latestSlides = useRef(slides);
+  const lastSynced = React19.useRef("");
+  const superseded = React19.useRef(null);
+  const latestSlides = React19.useRef(slides);
   latestSlides.current = slides;
-  const lastLoad = useRef(loadVersion);
-  const revision = useRef(0);
-  const [join] = useState(createRoomJoinTracker);
-  const latestInput = useRef(input);
+  const lastLoad = React19.useRef(loadVersion);
+  const revision = React19.useRef(0);
+  const [join] = React19.useState(pptx.createRoomJoinTracker);
+  const latestInput = React19.useRef(input);
   latestInput.current = input;
   const replacedDeck = () => latestInput.current.onRoomReplacedDeck?.();
-  useEffect(() => {
+  React19.useEffect(() => {
     if (external || !doc) {
       return;
     }
@@ -11015,12 +11022,12 @@ function useYjsDocumentSync(input) {
     revision.current++;
     join.attached(latestInput.current.config?.sessionIntent);
   }, [doc, external, join]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (external || !doc || !isConnected) {
       return;
     }
     const adopt = () => {
-      const remote = readSlidesFromYDoc(doc);
+      const remote = pptx.readSlidesFromYDoc(doc);
       if (!remote.length) {
         return;
       }
@@ -11036,8 +11043,8 @@ function useYjsDocumentSync(input) {
         replacedDeck();
       }
     };
-    const unobserve = observeYDocSlides(doc, (_events, transaction) => {
-      if (transaction?.origin === LOCAL_SYNC_ORIGIN) {
+    const unobserve = pptx.observeYDocSlides(doc, (_events, transaction) => {
+      if (transaction?.origin === pptx.LOCAL_SYNC_ORIGIN) {
         return;
       }
       adopt();
@@ -11052,7 +11059,7 @@ function useYjsDocumentSync(input) {
       revokeWrites();
     };
   }, [external, doc, isConnected, setSlides, scheduleWriteBack, join]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (external || loadVersion === lastLoad.current) {
       return;
     }
@@ -11061,8 +11068,8 @@ function useYjsDocumentSync(input) {
     if (!doc || !isConnected) {
       return;
     }
-    const room = readSlidesFromYDoc(doc);
-    if (shouldRoomSlidesReplaceLoad(loadOrigin, room.length)) {
+    const room = pptx.readSlidesFromYDoc(doc);
+    if (pptx.shouldRoomSlidesReplaceLoad(loadOrigin, room.length)) {
       lastSynced.current = JSON.stringify(room);
       superseded.current = latestSlides.current;
       revision.current++;
@@ -11071,7 +11078,7 @@ function useYjsDocumentSync(input) {
       replacedDeck();
     }
   }, [external, loadVersion, loadOrigin, doc, isConnected, setSlides, join]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (external || !doc || !isConnected || !isSynced || config?.role === "viewer" || !slides.length || slides === superseded.current || !join.mayWrite()) {
       return;
     }
@@ -11086,7 +11093,7 @@ function useYjsDocumentSync(input) {
       if (cancelled || token !== revision.current || loadVersion !== lastLoad.current) {
         return;
       }
-      reconcileSlidesInYDoc(slides, doc, {
+      pptx.reconcileSlidesInYDoc(slides, doc, {
         createMap: () => new Y.Map(),
         createArray: () => new Y.Array(),
         createText: () => new Y.Text()
@@ -11117,9 +11124,9 @@ function useBroadcastFollower({
   slideCount,
   paused = false
 }) {
-  const follower = useRef(null);
-  follower.current ??= createBroadcastFollower();
-  useEffect(() => {
+  const follower = React19.useRef(null);
+  follower.current ??= pptx.createBroadcastFollower();
+  React19.useEffect(() => {
     if (!collab) {
       return;
     }
@@ -11141,20 +11148,20 @@ function useFollowMode({
   setActiveSlideIndex,
   slideCount
 }) {
-  const [followedClientId, setFollowedClientId] = useState(null);
-  const lastAppliedRef = useRef(-1);
-  const followUser = useCallback((clientId) => {
+  const [followedClientId, setFollowedClientId] = React19.useState(null);
+  const lastAppliedRef = React19.useRef(-1);
+  const followUser = React19.useCallback((clientId) => {
     lastAppliedRef.current = -1;
     setFollowedClientId(clientId);
   }, []);
   const followedPeer = followedClientId === null ? null : collab?.remoteUsers.find((u) => u.clientId === followedClientId) ?? null;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (followedClientId !== null && collab && followedPeer === null) {
       setFollowedClientId(null);
     }
   }, [collab, followedClientId, followedPeer]);
   const targetSlide = followedPeer?.activeSlideIndex ?? null;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (targetSlide === null || targetSlide < 0 || targetSlide >= slideCount) {
       return;
     }
@@ -11165,7 +11172,7 @@ function useFollowMode({
     lastAppliedRef.current = targetSlide;
     setActiveSlideIndex(targetSlide);
   }, [targetSlide, slideCount, setActiveSlideIndex]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (followedClientId === null) {
       return;
     }
@@ -11183,10 +11190,10 @@ function useCollaborationLivePatch({
   externalSession,
   onBeforeDetach
 }) {
-  const latestDetach = useRef(onBeforeDetach);
+  const latestDetach = React19.useRef(onBeforeDetach);
   latestDetach.current = onBeforeDetach;
-  const [initialized, setInitialized] = useState(null);
-  useEffect(() => {
+  const [initialized, setInitialized] = React19.useState(null);
+  React19.useEffect(() => {
     if (externalSession) {
       return;
     }
@@ -11209,7 +11216,7 @@ function useCollaborationLivePatch({
         createMap: () => new Y.Map(),
         createArray: () => new Y.Array(),
         createText: () => new Y.Text(),
-        createTextPositions: (text) => createSnapshotTextPositions(text, {
+        createTextPositions: (text) => pptx.createSnapshotTextPositions(text, {
           read: () => Y.snapshot(doc),
           equal: Y.equalSnapshots,
           subscribeBeforeObservers: (listener) => {
@@ -11233,12 +11240,12 @@ function useCollaborationLivePatch({
 }
 function useLayoutSwitching(input) {
   const { handler, slides, activeSlideIndex, ops, history, onTemplateElementsChanged } = input;
-  const [availableLayouts, setAvailableLayouts] = useState([]);
-  const [isLoading, setIsLoading] = useState(false);
-  const slidesRef = useRef(slides);
+  const [availableLayouts, setAvailableLayouts] = React19.useState([]);
+  const [isLoading, setIsLoading] = React19.useState(false);
+  const slidesRef = React19.useRef(slides);
   slidesRef.current = slides;
   const currentLayoutPath = slides[activeSlideIndex]?.layoutPath;
-  const loadAvailableLayouts = useCallback(async () => {
+  const loadAvailableLayouts = React19.useCallback(async () => {
     if (!handler) {
       return;
     }
@@ -11253,7 +11260,7 @@ function useLayoutSwitching(input) {
       setIsLoading(false);
     }
   }, [handler, activeSlideIndex]);
-  const applyLayout = useCallback(
+  const applyLayout = React19.useCallback(
     async (layoutPath) => {
       if (!handler) {
         return;
@@ -11285,7 +11292,7 @@ function useLayoutSwitching(input) {
     // oxlint-disable-next-line react/memo-dependencies -- see comment above
     [handler, activeSlideIndex, ops, history, onTemplateElementsChanged]
   );
-  const loadLayoutPreviews = useCallback(
+  const loadLayoutPreviews = React19.useCallback(
     async () => handler ? handler.getLayoutPreviews() : [],
     [handler]
   );
@@ -11298,7 +11305,7 @@ function useLayoutSwitching(input) {
     currentLayoutPath
   };
 }
-var MIN_TOUCH_TARGET = MIN_TOUCH_TARGET_PX;
+var MIN_TOUCH_TARGET = pptx.MIN_TOUCH_TARGET_PX;
 function subscribeTouchCapability(callback) {
   if (typeof window === "undefined") {
     return () => {
@@ -11309,24 +11316,24 @@ function subscribeTouchCapability(callback) {
   return () => window.removeEventListener("pointerdown", handler);
 }
 function useIsMobile() {
-  const isTouchDevice = useSyncExternalStore(
+  const isTouchDevice = React19.useSyncExternalStore(
     subscribeTouchCapability,
-    detectTouchDevice,
+    pptx.detectTouchDevice,
     () => false
     // server snapshot
   );
-  const [viewportWidth, setViewportWidth] = useState(
+  const [viewportWidth, setViewportWidth] = React19.useState(
     () => typeof window === "undefined" ? 1024 : window.innerWidth
   );
-  const [viewportHeight, setViewportHeight] = useState(
+  const [viewportHeight, setViewportHeight] = React19.useState(
     () => typeof window === "undefined" ? 768 : window.innerHeight
   );
-  const [orientation, setOrientation] = useState(detectOrientation);
-  const [isVirtualKeyboardOpen, setIsVirtualKeyboardOpen] = useState(false);
-  const [initialViewportHeight] = useState(
+  const [orientation, setOrientation] = React19.useState(pptx.detectOrientation);
+  const [isVirtualKeyboardOpen, setIsVirtualKeyboardOpen] = React19.useState(false);
+  const [initialViewportHeight] = React19.useState(
     () => typeof window !== "undefined" ? window.innerHeight : 800
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     if (typeof window === "undefined") {
       return;
     }
@@ -11337,12 +11344,12 @@ function useIsMobile() {
     window.addEventListener("resize", handleViewportResize);
     return () => window.removeEventListener("resize", handleViewportResize);
   }, []);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (typeof window === "undefined") {
       return;
     }
     const handleOrientationChange = () => {
-      setOrientation(detectOrientation());
+      setOrientation(pptx.detectOrientation());
     };
     if (screen.orientation) {
       screen.orientation.addEventListener("change", handleOrientationChange);
@@ -11355,7 +11362,7 @@ function useIsMobile() {
       window.removeEventListener("resize", handleOrientationChange);
     };
   }, []);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!isTouchDevice || typeof window === "undefined") {
       return;
     }
@@ -11372,7 +11379,7 @@ function useIsMobile() {
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
   }, [isTouchDevice, initialViewportHeight]);
-  const { isMobile, isTablet, isDesktop } = deriveViewportBreakpoints(
+  const { isMobile, isTablet, isDesktop } = pptx.deriveViewportBreakpoints(
     viewportWidth,
     viewportHeight,
     isTouchDevice
@@ -11390,25 +11397,25 @@ function useIsMobile() {
 }
 function useTouchGestures(input) {
   const { targetRef, currentScale, callbacks, enabled = true } = input;
-  const callbacksRef = useRef(callbacks);
+  const callbacksRef = React19.useRef(callbacks);
   callbacksRef.current = callbacks;
-  const scaleRef = useRef(currentScale);
+  const scaleRef = React19.useRef(currentScale);
   scaleRef.current = currentScale;
-  const [targetVersion, setTargetVersion] = useState(0);
-  const lastTargetRef = useRef(null);
+  const [targetVersion, setTargetVersion] = React19.useState(0);
+  const lastTargetRef = React19.useRef(null);
   if (targetRef.current !== lastTargetRef.current) {
     lastTargetRef.current = targetRef.current;
     queueMicrotask(() => setTargetVersion((v) => v + 1));
   }
-  useEffect(() => {
+  React19.useEffect(() => {
     const el = targetRef.current;
     if (!el || !enabled) {
       return;
     }
-    const recognizer = createTouchGestureRecognizer({
+    const recognizer = pptx.createTouchGestureRecognizer({
       getScale: () => scaleRef.current,
-      minScale: MIN_ZOOM_SCALE,
-      maxScale: MAX_ZOOM_SCALE,
+      minScale: chunkK5KZYY7I_js.MIN_ZOOM_SCALE,
+      maxScale: chunkK5KZYY7I_js.MAX_ZOOM_SCALE,
       callbacks: {
         onPinchZoom: (newScale) => callbacksRef.current.onPinchZoom?.(newScale),
         onSwipe: (direction) => callbacksRef.current.onSwipe?.(direction),
@@ -11448,7 +11455,7 @@ function scrollFocusedIntoView(keyboardInset) {
     return;
   }
   const rect = active.getBoundingClientRect();
-  const delta = computeScrollDelta(
+  const delta = pptx.computeScrollDelta(
     { top: rect.top, bottom: rect.bottom },
     window.innerHeight,
     keyboardInset
@@ -11458,8 +11465,8 @@ function scrollFocusedIntoView(keyboardInset) {
   }
 }
 function useKeyboardInsets(enabled = true) {
-  const [keyboardInset, setKeyboardInset] = useState(0);
-  useEffect(() => {
+  const [keyboardInset, setKeyboardInset] = React19.useState(0);
+  React19.useEffect(() => {
     if (!enabled || typeof window === "undefined") {
       return;
     }
@@ -11468,8 +11475,8 @@ function useKeyboardInsets(enabled = true) {
       return;
     }
     const update = () => {
-      const metrics = readViewportMetrics(window);
-      const inset = metrics ? computeKeyboardInset(metrics) : 0;
+      const metrics = pptx.readViewportMetrics(window);
+      const inset = metrics ? pptx.computeKeyboardInset(metrics) : 0;
       setKeyboardInset(inset);
       if (inset > 0) {
         window.requestAnimationFrame(() => scrollFocusedIntoView(inset));
@@ -11480,8 +11487,8 @@ function useKeyboardInsets(enabled = true) {
     vv.addEventListener("scroll", update);
     const onFocusIn = () => {
       window.requestAnimationFrame(() => {
-        const metrics = readViewportMetrics(window);
-        const inset = metrics ? computeKeyboardInset(metrics) : 0;
+        const metrics = pptx.readViewportMetrics(window);
+        const inset = metrics ? pptx.computeKeyboardInset(metrics) : 0;
         if (inset > 0) {
           scrollFocusedIntoView(inset);
         }
@@ -11494,7 +11501,7 @@ function useKeyboardInsets(enabled = true) {
       document.removeEventListener("focusin", onFocusIn);
     };
   }, [enabled]);
-  return { keyboardInset, isKeyboardOpen: isKeyboardOpen(keyboardInset) };
+  return { keyboardInset, isKeyboardOpen: pptx.isKeyboardOpen(keyboardInset) };
 }
 function buildCanvasProps(input) {
   const {
@@ -11521,7 +11528,7 @@ function buildCanvasProps(input) {
   } = input;
   const effectiveSlide = mode === "master" ? masterPseudoSlide : activeSlide;
   const effectiveTemplateElements = mode === "master" ? s.activeLayout ? s.activeMaster?.elements ?? [] : [] : templateElements;
-  const fieldContext = buildFieldSubstitutionContext({
+  const fieldContext = pptx.buildFieldSubstitutionContext({
     headerFooter: s.headerFooter,
     customProperties: s.customProperties,
     slide: activeSlide,
@@ -11529,11 +11536,11 @@ function buildCanvasProps(input) {
   });
   const tableStyleContext = s.theme || s.tableStyleMap ? { theme: s.theme, tableStyleMap: s.tableStyleMap } : void 0;
   const openExternalUrl = (url) => {
-    void openExternalHyperlinkConfirmed(viewerOptions, url, { t });
+    void pptx.openExternalHyperlinkConfirmed(viewerOptions, url, { t });
   };
   const handleActionClick = (elementId, action) => {
     if (mode === "present") {
-      const resolved = resolvePresentationAction(action, { slideCount: slides.length });
+      const resolved = pptx.resolvePresentationAction(action, { slideCount: slides.length });
       if (resolved.intent.kind === "openUrl") {
         openExternalUrl(resolved.intent.url);
         return;
@@ -11544,9 +11551,9 @@ function buildCanvasProps(input) {
     }
   };
   const handleHyperlinkClick = (url) => {
-    if (isPpactionUrl(url)) {
+    if (chunkK5KZYY7I_js.isPpactionUrl(url)) {
       if (mode === "present") {
-        const parsed = parsePpactionUrl(url);
+        const parsed = chunkK5KZYY7I_js.parsePpactionUrl(url);
         if (parsed) {
           presentation.handlePresentationAction({
             action: parsed.action,
@@ -11668,29 +11675,29 @@ function useSlidesPaneProps({
   onOpenLayoutGallery
 }) {
   const { setActiveSlideIndex, setIsSlidesPaneOpen } = state;
-  const fieldContext = useMemo(
-    () => buildSlidesPaneFieldContext({
+  const fieldContext = React19.useMemo(
+    () => pptx.buildSlidesPaneFieldContext({
       headerFooter: state.headerFooter,
       customProperties: state.customProperties,
       firstSlideNumber: state.firstSlideNumber
     }),
     [state.headerFooter, state.customProperties, state.firstSlideNumber]
   );
-  const tableStyleContext = useMemo(
-    () => buildSlidesPaneTableStyleContext(state.theme, state.tableStyleMap),
+  const tableStyleContext = React19.useMemo(
+    () => pptx.buildSlidesPaneTableStyleContext(state.theme, state.tableStyleMap),
     [state.theme, state.tableStyleMap]
   );
-  const rehearsalTimings = useMemo(
-    () => slidesPaneRehearsalTimings(recordedTimings),
+  const rehearsalTimings = React19.useMemo(
+    () => pptx.slidesPaneRehearsalTimings(recordedTimings),
     [recordedTimings]
   );
-  const onOpenLayoutForSlide = useCallback(
+  const onOpenLayoutForSlide = React19.useCallback(
     (slideIndex, x, y) => {
-      openSlidesPaneLayoutGallery({ slideIndex, x, y }, setActiveSlideIndex, onOpenLayoutGallery);
+      pptx.openSlidesPaneLayoutGallery({ slideIndex, x, y }, setActiveSlideIndex, onOpenLayoutGallery);
     },
     [setActiveSlideIndex, onOpenLayoutGallery]
   );
-  const onCollapse = useCallback(() => setIsSlidesPaneOpen(false), [setIsSlidesPaneOpen]);
+  const onCollapse = React19.useCallback(() => setIsSlidesPaneOpen(false), [setIsSlidesPaneOpen]);
   return {
     slides,
     templateElementsBySlideId: state.templateElementsBySlideId,
@@ -11746,7 +11753,7 @@ function createReviewCommentsHost(input) {
   };
 }
 function scopeLayoutOptionsToActiveSlide(options, activeSlide) {
-  return scopeLayoutOptionsToSlide(options, activeSlide?.layoutPath);
+  return pptx.scopeLayoutOptionsToSlide(options, activeSlide?.layoutPath);
 }
 function buildToolbarAnimationHandlers(input) {
   const { selectedElement, activeSlide, propertyHandlers, ops, history } = input;
@@ -11757,7 +11764,7 @@ function buildToolbarAnimationHandlers(input) {
     const current = activeSlide.animations ?? [];
     if (group === "motionPath") {
       propertyHandlers.handleUpdateSlide({
-        animations: applyMotionPathPreset(current, selectedElement.id, preset)
+        animations: pptx.applyMotionPathPreset(current, selectedElement.id, preset)
       });
       return;
     }
@@ -11915,7 +11922,7 @@ function buildToolbarProps(input) {
       slides: s.slides,
       slideIndex: activeSlideIndex,
       canvasSize: s.canvasSize,
-      themeColors: templateSchemeFromTheme(s.theme?.colorScheme),
+      themeColors: pptx.templateSchemeFromTheme(s.theme?.colorScheme),
       insert: insertHandlers.addElement,
       insertTextBox: insertHandlers.handleAddTextBox,
       commitSlides: (slides) => {
@@ -11988,7 +11995,7 @@ function buildToolbarProps(input) {
     onOpenFile,
     onOpenRecentFile,
     onCreatePresentation: (templateId) => {
-      s.setSlides(createBackstagePresentation(templateId));
+      s.setSlides(pptx.createBackstagePresentation(templateId));
       s.setActiveSlideIndex(0);
       s.setSelectedElementId(null);
       s.setSelectedElementIds([]);
@@ -12026,7 +12033,7 @@ function buildToolbarProps(input) {
     loadLayoutPreviews: input.loadLayoutPreviews,
     onInsertSlideFromLayout: slideOps.handleInsertSlideFromLayout,
     onInsertSlideFromTemplate: slideOps.handleInsertSlideFromTemplate,
-    templateScheme: templateSchemeFromTheme(s.theme?.colorScheme),
+    templateScheme: pptx.templateSchemeFromTheme(s.theme?.colorScheme),
     customShows: s.customShows,
     activeCustomShowId: s.activeCustomShowId,
     onSetActiveCustomShowId: s.setActiveCustomShowId,
@@ -12075,7 +12082,7 @@ function buildToolbarProps(input) {
       markDirty: history.markDirty
     }),
     formatPainterActive: s.formatPainterActive,
-    canActivateFormatPainter: hasCopyableFormat(selectedElement),
+    canActivateFormatPainter: chunkK5KZYY7I_js.hasCopyableFormat(selectedElement),
     onToggleFormatPainter: () => s.setFormatPainterActive((p) => !p),
     isSelectionPaneOpen: s.isSelectionPaneOpen,
     onToggleSelectionPane: () => s.setIsSelectionPaneOpen((p) => !p),
@@ -12110,16 +12117,16 @@ function buildToolbarProps(input) {
   };
 }
 function useDialogFlagRequest(isOpen2, handle) {
-  const handleRef = useRef(handle);
+  const handleRef = React19.useRef(handle);
   handleRef.current = handle;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (isOpen2) {
       handleRef.current();
     }
   }, [isOpen2]);
 }
 function useFileDialogPorts(input) {
-  const latest = useRef(input);
+  const latest = React19.useRef(input);
   latest.current = input;
   const { dialogs, request } = input;
   useDialogFlagRequest(dialogs.isPasswordDialogOpen, () => {
@@ -12138,7 +12145,7 @@ function useFileDialogPorts(input) {
     dialogs.setIsDigitalSigDialogOpen(false);
     request({ kind: "digitalSignatures" });
   });
-  const ports = useRef(null);
+  const ports = React19.useRef(null);
   ports.current ??= /* @__PURE__ */ (() => {
     const now = () => latest.current;
     const markDirty = () => now().history.markDirty();
@@ -12233,12 +12240,12 @@ function findReplacePort(findReplace) {
 }
 function useShowDialogPorts(input) {
   const { state, dialogs, presentation, session } = input;
-  const { t } = useTranslation();
-  const latest = useRef({ ...input, t });
+  const { t } = chunkK5KZYY7I_js.useTranslation();
+  const latest = React19.useRef({ ...input, t });
   latest.current = { ...input, t };
-  const showsRef = useRef(state.customShows);
+  const showsRef = React19.useRef(state.customShows);
   showsRef.current = state.customShows;
-  const [startRequest, setStartRequest] = useState(0);
+  const [startRequest, setStartRequest] = React19.useState(0);
   useDialogFlagRequest(dialogs.isSetUpSlideShowOpen, () => {
     dialogs.setIsSetUpSlideShowOpen(false);
     session.request({ kind: "setUpSlideShow" });
@@ -12252,20 +12259,20 @@ function useShowDialogPorts(input) {
     () => dialogs.setIsBroadcastDialogOpen(false)
   );
   const shortcutsOpen = state.isShortcutHelpOpen;
-  const firstShortcutsRender = useRef(true);
-  useEffect(() => {
+  const firstShortcutsRender = React19.useRef(true);
+  React19.useEffect(() => {
     if (firstShortcutsRender.current) {
       firstShortcutsRender.current = false;
       return;
     }
     session.announce({ kind: "shortcuts", open: shortcutsOpen }, shortcutsOpen);
   }, [shortcutsOpen, session]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (startRequest > 0) {
       presentation.enterPresentModeFromBeginning();
     }
   }, [startRequest]);
-  const ports = useRef(null);
+  const ports = React19.useRef(null);
   ports.current ??= /* @__PURE__ */ (() => {
     const now = () => latest.current;
     return {
@@ -12303,7 +12310,7 @@ function useShowDialogPorts(input) {
 function useViewerBuildingBlocksActions(input) {
   const { state, dialogs, activeSlide, handlerRef } = input;
   const selectedElement = state.selectedElements[0] ?? null;
-  const scopedLayouts = useMemo(
+  const scopedLayouts = React19.useMemo(
     () => scopeLayoutOptionsToActiveSlide(state.layoutOptions, activeSlide),
     [state.layoutOptions, activeSlide]
   );
@@ -12323,16 +12330,16 @@ function useViewerBuildingBlocksActions(input) {
     canInsert: input.canInsert,
     hasSelection: selectedElement !== null,
     selectionHasHyperlink: Boolean(selectedElement?.actionClick),
-    selectionHasEquation: selectionEquation(selectedElement) !== null,
+    selectionHasEquation: pptx.selectionEquation(selectedElement) !== null,
     layoutCount: scopedLayouts.length,
-    hasCurrentLayout: resetSlideLayoutPath(activeSlide) !== void 0,
+    hasCurrentLayout: pptx.resetSlideLayoutPath(activeSlide) !== void 0,
     hasHandler: handlerRef.current !== null
   };
   const next = { ...input, availabilityInput, scopedLayouts, layoutSwitching, selectedElement };
-  const latest = useRef(next);
+  const latest = React19.useRef(next);
   latest.current = next;
-  const sessionRef = useRef(null);
-  sessionRef.current ??= createPptxBuildingBlockSession(createReactPort(latest));
+  const sessionRef = React19.useRef(null);
+  sessionRef.current ??= pptx.createPptxBuildingBlockSession(createReactPort(latest));
   const session = sessionRef.current;
   useController(session.requests);
   const fileDialogPorts = useFileDialogPorts({
@@ -12352,10 +12359,10 @@ function useViewerBuildingBlocksActions(input) {
     slides: input.slides,
     session
   });
-  const registered = useRef(false);
+  const registered = React19.useRef(false);
   if (!registered.current) {
     registered.current = true;
-    registerBuildingBlockGroups(session, { ...fileDialogPorts, ...showDialogPorts });
+    pptx.registerBuildingBlockGroups(session, { ...fileDialogPorts, ...showDialogPorts });
   }
   useDialogFlagRequest(dialogs.isHyperlinkDialogOpen, () => {
     dialogs.setIsHyperlinkDialogOpen(false);
@@ -12424,14 +12431,14 @@ function CollaborationCursorOverlay({
   const context = useCollaboration();
   const collab = collaboration === void 0 ? context : collaboration;
   const broadcastPresence = collab?.broadcastPresence;
-  const containerRef = useRef(null);
-  useEffect(() => {
+  const containerRef = React19.useRef(null);
+  React19.useEffect(() => {
     broadcastPresence?.({
       selectedElementId: selectedElementId ?? void 0,
       activeSlideIndex
     });
   }, [broadcastPresence, selectedElementId, activeSlideIndex]);
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!broadcastPresence) {
       return;
     }
@@ -12455,14 +12462,14 @@ function CollaborationCursorOverlay({
   if (!collab) {
     return null;
   }
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       ref: containerRef,
       "data-testid": "collab-pointer-tracker",
       "data-export-ignore": "true",
       style: { display: "contents" },
-      children: /* @__PURE__ */ jsx(
+      children: /* @__PURE__ */ jsxRuntime.jsx(
         RemoteUserCursors,
         {
           remoteUsers: collab.remoteUsers,
@@ -12504,7 +12511,7 @@ function RemoteSelectionOverlay({
   if (selections.length === 0) {
     return null;
   }
-  return /* @__PURE__ */ jsx(Fragment, { children: selections.map((sel) => /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(jsxRuntime.Fragment, { children: selections.map((sel) => /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       "data-testid": `remote-selection-${sel.element.id}`,
@@ -12520,7 +12527,7 @@ function RemoteSelectionOverlay({
         border: `2px solid ${sel.userColor}`,
         borderRadius: 2
       },
-      children: /* @__PURE__ */ jsx(
+      children: /* @__PURE__ */ jsxRuntime.jsx(
         "span",
         {
           className: "absolute -top-5 left-0 px-1 py-0.5 text-[9px] font-medium text-white rounded-sm whitespace-nowrap leading-none",
@@ -12534,25 +12541,25 @@ function RemoteSelectionOverlay({
 }
 function useCollaborationDocumentSync(input) {
   const { collaboration, history, ...state } = input;
-  const latest = useRef(input);
+  const latest = React19.useRef(input);
   latest.current = input;
-  const getSourceBytes = useCallback(() => {
+  const getSourceBytes = React19.useCallback(() => {
     const bytes = latest.current.content;
     return bytes instanceof Uint8Array ? bytes : bytes ? new Uint8Array(bytes) : null;
   }, []);
-  const getSaveOptions = useCallback(() => buildDeckSaveOptions(latest.current.deckSaveState), []);
+  const getSaveOptions = React19.useCallback(() => pptx.buildDeckSaveOptions(latest.current.deckSaveState), []);
   const config = collaboration?.config;
   const doc = collaboration?.doc;
   const status = collaboration?.status;
-  const preserveAcceptedEdits = useCallback((detachingDoc) => {
+  const preserveAcceptedEdits = React19.useCallback((detachingDoc) => {
     const current = latest.current;
     const session = current.collaboration;
     if (session?.doc === detachingDoc && !session.config.externalSession && (session.status !== "connected" || !session.synced || session.config.role === "viewer")) {
-      current.setSlides(readSlidesFromYDoc(detachingDoc));
+      current.setSlides(pptx.readSlidesFromYDoc(detachingDoc));
     }
   }, []);
   const isConnected = config?.externalSession ? Boolean(collaboration?.doc) : collaboration?.status === "connected";
-  const historyReady = collaborationHistoryReady({
+  const historyReady = pptx.collaborationHistoryReady({
     hasDoc: Boolean(doc),
     external: Boolean(config?.externalSession),
     connected: isConnected && !config?.externalSession,
@@ -12560,11 +12567,11 @@ function useCollaborationDocumentSync(input) {
     viewer: config?.role === "viewer"
   });
   const attachCollaboration = history?.attachCollaboration;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!attachCollaboration || !doc || !historyReady) {
       return;
     }
-    return bindCollaborationHistory({ attachCollaboration }, doc, collabModules.loadYjs);
+    return pptx.bindCollaborationHistory({ attachCollaboration }, doc, collabModules.loadYjs);
   }, [attachCollaboration, doc, historyReady]);
   useYjsDocumentSync({
     ...state,
@@ -12585,7 +12592,7 @@ function useCollaborationDocumentSync(input) {
     isSynced: collaboration?.synced ?? false,
     onBeforeDetach: preserveAcceptedEdits
   });
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!config?.externalSession || !doc) {
       latest.current.onReadOnlyChange?.(
         config?.externalSession ? status !== "error" : Boolean(config) && status !== "error" && (!initialized || Boolean(doc) && config?.role === "viewer")
@@ -12615,14 +12622,14 @@ function useViewerBuildingBlocksCollaboration(input) {
     deckSaveState: {
       ...state,
       embedFonts: input.embedFonts,
-      slideSize: resolveSlideSizeSelection({
+      slideSize: pptx.resolveSlideSizeSelection({
         current: state.slideSizeEmu,
         canvas: state.canvasSize
       }).size
     }
   });
-  const overlay = collaboration ? /* @__PURE__ */ jsxs(Fragment, { children: [
-    /* @__PURE__ */ jsx(
+  const overlay = collaboration ? /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
       RemoteSelectionOverlay,
       {
         collaboration,
@@ -12630,7 +12637,7 @@ function useViewerBuildingBlocksCollaboration(input) {
         activeSlideIndex
       }
     ),
-    /* @__PURE__ */ jsx(
+    /* @__PURE__ */ jsxRuntime.jsx(
       CollaborationCursorOverlay,
       {
         collaboration,
@@ -12662,7 +12669,7 @@ function useViewerBuildingBlocksCore(input) {
     activeSlide,
     selectedElement
   } = state;
-  const hasActivePointerInteraction = useCallback(
+  const hasActivePointerInteraction = React19.useCallback(
     () => Boolean(
       state.dragStateRef.current || state.resizeStateRef.current || state.marqueeStateRef.current || state.shapeAdjustmentDragStateRef.current || state.isDrawingRef.current || state.cropSessionRef.current
     ),
@@ -12686,7 +12693,7 @@ function useViewerBuildingBlocksCore(input) {
   });
   const { options: viewerOptions, optionsStore } = useViewerOptions();
   const { setIsDirty } = state;
-  const markDocumentDirty = useCallback(() => {
+  const markDocumentDirty = React19.useCallback(() => {
     setIsDirty(true);
   }, [setIsDirty]);
   const history = useEditorHistory({
@@ -12701,7 +12708,7 @@ function useViewerBuildingBlocksCore(input) {
     headerFooter: state.headerFooter,
     loading,
     error,
-    maxHistoryEntries: resolveHistoryDepth(viewerOptions),
+    maxHistoryEntries: pptx.resolveHistoryDepth(viewerOptions),
     hasActivePointerInteraction,
     pointerCommitNonce: state.pointerCommitNonce,
     onDirty: markDocumentDirty,
@@ -12725,8 +12732,8 @@ function useViewerBuildingBlocksCore(input) {
     activeMaster: state.activeMaster,
     documentGridSpacing: state.viewProperties?.gridSpacing
   });
-  const themeColorMap = useMemo(
-    () => state.theme?.colorScheme ? buildThemeColorMap(state.theme.colorScheme) : void 0,
+  const themeColorMap = React19.useMemo(
+    () => state.theme?.colorScheme ? pptx$1.buildThemeColorMap(state.theme.colorScheme) : void 0,
     [state.theme?.colorScheme]
   );
   const { presentation, annotations, actionSoundHandlerRef, setExitModeHandler } = usePresentationSetup({
@@ -12777,18 +12784,18 @@ function useViewerBuildingBlocksCore(input) {
     slideSectionGroups,
     // Multiplied against the pre-existing 2x baseline; see the matching
     // comment in `PowerPointViewer.tsx`.
-    imageExportScale: 2 * resolveImageResolutionScale(viewerOptions),
-    imageResolutionScale: resolveImageResolutionScale(viewerOptions),
-    pdfExportSettings: resolvePdfExportSettings(viewerOptions),
+    imageExportScale: 2 * pptx.resolveImageResolutionScale(viewerOptions),
+    imageResolutionScale: pptx.resolveImageResolutionScale(viewerOptions),
+    pdfExportSettings: pptx.resolvePdfExportSettings(viewerOptions),
     viewerOptions,
     optionsStore
   };
 }
 var SIGNATURE_ICONS = {
-  "shield-check": LuShieldCheck,
-  "shield-alert": LuShieldAlert,
-  "shield-x": LuShieldX,
-  "shield-question": LuShieldQuestion
+  "shield-check": lu.LuShieldCheck,
+  "shield-alert": lu.LuShieldAlert,
+  "shield-x": lu.LuShieldX,
+  "shield-question": lu.LuShieldQuestion
 };
 var SIGNATURE_BADGE_TONE = {
   success: "bg-green-900/30 border-green-700/40 text-green-300 hover:bg-green-900/50",
@@ -12809,24 +12816,24 @@ var SIGNATURE_ICON_TONE = {
   neutral: "text-muted-foreground"
 };
 function useSignatureStatusView(summary) {
-  const { locale } = useTranslation();
-  return useMemo(() => signatureStatusView(summary, locale), [summary, locale]);
+  const { locale } = chunkK5KZYY7I_js.useTranslation();
+  return React19.useMemo(() => pptx.signatureStatusView(summary, locale), [summary, locale]);
 }
 
 // src/viewer/hooks/useCompatibilityToastsState.ts
 function useCompatibilityToastsState() {
-  const [toasts, setToasts] = useState([]);
-  const dismiss = useCallback((id) => {
+  const [toasts, setToasts] = React19.useState([]);
+  const dismiss = React19.useCallback((id) => {
     setToasts((prev) => prev.filter((toast) => toast.id !== id));
   }, []);
-  const dismissAll = useCallback(() => {
+  const dismissAll = React19.useCallback(() => {
     setToasts([]);
   }, []);
   return { toasts, setToasts, dismiss, dismissAll };
 }
 function useRemoteValueToast(slides, setToasts) {
-  const [notice] = useState(createRemoteValueNotifier);
-  useEffect(() => {
+  const [notice] = React19.useState(pptx.createRemoteValueNotifier);
+  React19.useEffect(() => {
     const toast = notice(slides);
     if (toast) {
       setToasts((prev) => [toast, ...prev.filter((entry) => entry.id !== toast.id)]);
@@ -12834,28 +12841,28 @@ function useRemoteValueToast(slides, setToasts) {
   }, [notice, slides, setToasts]);
 }
 function useCollaborationRefusalToast(refusal, setToasts) {
-  useEffect(() => {
+  React19.useEffect(() => {
     if (!refusal) {
       return;
     }
-    const toast = collaborationRefusalToast(refusal);
+    const toast = pptx.collaborationRefusalToast(refusal);
     setToasts((prev) => [toast, ...prev.filter((entry) => entry.id !== toast.id)]);
   }, [refusal, setToasts]);
 }
 function useSignatureNotice(signatures, stack) {
   const view = useSignatureStatusView(signatures);
-  const [dismissedFor, setDismissedFor] = useState();
-  const notice = dismissedFor === signatures ? void 0 : signatureLoadNotice(view);
+  const [dismissedFor, setDismissedFor] = React19.useState();
+  const notice = dismissedFor === signatures ? void 0 : pptx.signatureLoadNotice(view);
   const { toasts: stored, dismiss: dismissStored, dismissAll: dismissAllStored } = stack;
-  const toasts = useMemo(() => notice ? [notice, ...stored] : stored, [notice, stored]);
-  const dismiss = useCallback(
+  const toasts = React19.useMemo(() => notice ? [notice, ...stored] : stored, [notice, stored]);
+  const dismiss = React19.useCallback(
     (id) => {
       if (id === notice?.id) setDismissedFor(signatures);
       else dismissStored(id);
     },
     [notice, signatures, dismissStored]
   );
-  const dismissAll = useCallback(() => {
+  const dismissAll = React19.useCallback(() => {
     setDismissedFor(signatures);
     dismissAllStored();
   }, [signatures, dismissAllStored]);
@@ -12863,20 +12870,20 @@ function useSignatureNotice(signatures, stack) {
 }
 var NO_CONSENT = { content: null, enabled: false, closed: false };
 function useExternalContentConsent(content, host, options, drawn) {
-  const [consent, setConsent] = useState(NO_CONSENT);
+  const [consent, setConsent] = React19.useState(NO_CONSENT);
   const own = consent.content === content;
-  const view = resolveExternalContentView({
+  const view = pptx.resolveExternalContentView({
     host,
     options,
     enabled: own && consent.enabled,
     closed: own && consent.closed,
     content: drawn
   });
-  const enable = useCallback(
+  const enable = React19.useCallback(
     () => setConsent((previous) => ({ ...ownConsent(previous, content), enabled: true })),
     [content]
   );
-  const close = useCallback(
+  const close = React19.useCallback(
     () => setConsent((previous) => ({ ...ownConsent(previous, content), closed: true })),
     [content]
   );
@@ -12886,13 +12893,13 @@ function ownConsent(previous, content) {
   return previous.content === content ? previous : { ...NO_CONSENT, content };
 }
 function useReadOnlyRecommendationState(content) {
-  const [recommendation, setRecommendation] = useState(
-    () => readOnlyRecommendation(void 0)
+  const [recommendation, setRecommendation] = React19.useState(
+    () => pptx.readOnlyRecommendation(void 0)
   );
-  const [modifyVerifier, setModifyVerifier] = useState(void 0);
-  const [session, setSession] = useState(INITIAL_READ_ONLY_SESSION);
-  const latestSession = useRef(session);
-  const store = useMemo(
+  const [modifyVerifier, setModifyVerifier] = React19.useState(void 0);
+  const [session, setSession] = React19.useState(pptx.INITIAL_READ_ONLY_SESSION);
+  const latestSession = React19.useRef(session);
+  const store = React19.useMemo(
     () => ({
       get: () => latestSession.current,
       set: (next) => {
@@ -12902,15 +12909,15 @@ function useReadOnlyRecommendationState(content) {
     }),
     []
   );
-  const actions = useMemo(
-    () => readOnlySessionActions(store, {
+  const actions = React19.useMemo(
+    () => pptx.readOnlySessionActions(store, {
       recommendation: () => recommendation,
       modifyVerifier: () => modifyVerifier
     }),
     [store, recommendation, modifyVerifier]
   );
-  useEffect(() => {
-    applyReadOnlySessionEvent(store, { type: "reset" });
+  React19.useEffect(() => {
+    pptx.applyReadOnlySessionEvent(store, { type: "reset" });
   }, [content, store]);
   return {
     recommendation,
@@ -12919,8 +12926,8 @@ function useReadOnlyRecommendationState(content) {
     /** The deck's raw `p:modifyVerifier`, for reporting protection state. */
     modifyVerifier,
     /** Whether the viewer's `canEdit` should be forced off. */
-    locked: readOnlyLocked(recommendation, session),
-    bannerVisible: readOnlyBannerVisible(recommendation, session),
+    locked: pptx.readOnlyLocked(recommendation, session),
+    bannerVisible: pptx.readOnlyBannerVisible(recommendation, session),
     /** The banner's "Edit anyway": opens the password prompt when one is required, else unlocks. */
     editAnyway: actions.editAnyway,
     dismiss: actions.dismiss,
@@ -12947,20 +12954,20 @@ function useViewPreferencesSync(input) {
     showGuides,
     setShowGuides
   } = input;
-  useEffect(() => {
-    const seeded = viewerPreferencesFromViewProperties(
+  React19.useEffect(() => {
+    const seeded = pptx.viewerPreferencesFromViewProperties(
       { viewProperties },
-      { ...DEFAULT_VIEWER_PREFERENCES, snapToGrid, snapToObjects: snapToShape, showGuides }
+      { ...pptx.DEFAULT_VIEWER_PREFERENCES, snapToGrid, snapToObjects: snapToShape, showGuides }
     );
     setSnapToGrid(seeded.snapToGrid);
     setSnapToShape(seeded.snapToObjects ?? snapToShape);
     setShowGuides(seeded.showGuides ?? showGuides);
   }, [loadVersion]);
-  const patchViewProperties = useCallback(
+  const patchViewProperties = React19.useCallback(
     (prefsOverride) => {
       setViewProperties((prev) => {
         const merged = {
-          ...DEFAULT_VIEWER_PREFERENCES,
+          ...pptx.DEFAULT_VIEWER_PREFERENCES,
           snapToGrid,
           snapToObjects: snapToShape,
           showGuides,
@@ -12968,7 +12975,7 @@ function useViewPreferencesSync(input) {
           gridSpacingCy: prev?.gridSpacing?.cy,
           ...prefsOverride
         };
-        const patch = viewPropertiesPatchFromPreferences(merged);
+        const patch = pptx.viewPropertiesPatchFromPreferences(merged);
         return {
           ...prev,
           slideViewPr: { ...prev?.slideViewPr, ...patch.slideViewPr },
@@ -12978,21 +12985,21 @@ function useViewPreferencesSync(input) {
     },
     [setViewProperties, snapToGrid, snapToShape, showGuides]
   );
-  const handleSetSnapToGrid = useCallback(
+  const handleSetSnapToGrid = React19.useCallback(
     (value) => {
       setSnapToGrid(value);
       patchViewProperties({ snapToGrid: value });
     },
     [setSnapToGrid, patchViewProperties]
   );
-  const handleSetSnapToShape = useCallback(
+  const handleSetSnapToShape = React19.useCallback(
     (value) => {
       setSnapToShape(value);
       patchViewProperties({ snapToObjects: value });
     },
     [setSnapToShape, patchViewProperties]
   );
-  const handleSetShowGuides = useCallback(
+  const handleSetShowGuides = React19.useCallback(
     (value) => {
       setShowGuides(value);
       patchViewProperties({ showGuides: value });
@@ -13006,18 +13013,18 @@ function useViewPreferencesSync(input) {
 function useViewerBuildingBlocksState(input) {
   const { core, content, canEdit, filePath, autosaveEnabled, userName, handle, setContent } = input;
   const { initialSlide, googleFonts, listConversionScope, allowExternalContent, limits } = input;
-  const hostLockedRef = useRef(false);
+  const hostLockedRef = React19.useRef(false);
   const { optionsStore } = core;
-  const fontDownloadLock = hostFontDownloadLock(googleFonts);
-  useLayoutEffect(() => {
+  const fontDownloadLock = pptx.hostFontDownloadLock(googleFonts);
+  React19.useLayoutEffect(() => {
     const anyLock = allowExternalContent !== void 0 || fontDownloadLock !== void 0;
     if (!anyLock && !hostLockedRef.current) {
       return;
     }
     hostLockedRef.current = anyLock;
-    const locked = lockExternalContentSetting({}, allowExternalContent);
+    const locked = pptx.lockExternalContentSetting({}, allowExternalContent);
     optionsStore.setConstraints({
-      locked: fontDownloadLock === void 0 ? locked : { ...locked, [FONT_DOWNLOAD_SETTING_ID]: fontDownloadLock }
+      locked: fontDownloadLock === void 0 ? locked : { ...locked, [pptx.FONT_DOWNLOAD_SETTING_ID]: fontDownloadLock }
     });
   }, [optionsStore, allowExternalContent, fontDownloadLock]);
   const {
@@ -13133,7 +13140,7 @@ function useViewerBuildingBlocksState(input) {
     autosaveEnabled,
     initialSlide,
     // Host `googleFonts` first, else Trust Center > "Download fonts", as in `PowerPointViewer`.
-    googleFonts: resolveEffectiveGoogleFonts(googleFonts, viewerOptions),
+    googleFonts: pptx.resolveEffectiveGoogleFonts(googleFonts, viewerOptions),
     limits,
     fonts: input.fonts,
     // The model keeps the linked addresses; the blocks draw them per `externalContent.allowed`.
@@ -13232,27 +13239,27 @@ function useViewerBuildingBlocks(input) {
     onOpenShareDialog,
     onOpenLayoutGallery
   } = input;
-  const collaborationConfig = resolveCollaborationConfig(input.collaboration);
-  const [collaborationReadOnly, setCollaborationReadOnly] = useState(Boolean(collaborationConfig));
-  const { t } = useTranslation();
-  const [content, setContent] = useState(incomingContent ?? null);
-  const [loadOrigin, setLoadOrigin] = useState("bootstrap");
-  useEffect(() => {
+  const collaborationConfig = pptx.resolveCollaborationConfig(input.collaboration);
+  const [collaborationReadOnly, setCollaborationReadOnly] = React19.useState(Boolean(collaborationConfig));
+  const { t } = chunkK5KZYY7I_js.useTranslation();
+  const [content, setContent] = React19.useState(incomingContent ?? null);
+  const [loadOrigin, setLoadOrigin] = React19.useState("bootstrap");
+  React19.useEffect(() => {
     setContent(incomingContent ?? null);
     setLoadOrigin("bootstrap");
   }, [incomingContent]);
-  const onOpenFile = useCallback(() => {
+  const onOpenFile = React19.useCallback(() => {
     void (async () => {
-      const picked = await openPptxFile();
+      const picked = await pptx.openPptxFile();
       if (picked) {
         setLoadOrigin("user");
         setContent(picked.buffer);
       }
     })();
   }, []);
-  const onOpenRecentFile = useCallback((key) => {
+  const onOpenRecentFile = React19.useCallback((key) => {
     void (async () => {
-      const bytes = await readBackstageRecentFile(key);
+      const bytes = await pptx.readBackstageRecentFile(key);
       if (bytes) {
         setLoadOrigin("user");
         setContent(bytes);
@@ -13282,7 +13289,7 @@ function useViewerBuildingBlocks(input) {
     slideSectionGroups,
     viewerOptions
   } = core;
-  const canEdit = resolveCollaborationShellEditability({
+  const canEdit = pptx.resolveCollaborationShellEditability({
     authorizedCanEdit: requestedCanEdit,
     configured: Boolean(collaborationConfig),
     readOnly: collaborationReadOnly,
@@ -13436,8 +13443,8 @@ function useViewerBuildingBlocks(input) {
   });
   slidesPaneProps.onElementRenderError = input.onElementRenderError;
   slidesPaneProps.linkedContent = externalContent.allowed;
-  const { shellState, collaborationState } = useMemo(
-    () => describeBuildingBlockShell({
+  const { shellState, collaborationState } = React19.useMemo(
+    () => pptx.describeBuildingBlockShell({
       shell: {
         authorizedCanEdit: requestedCanEdit,
         configured: Boolean(collaborationConfig),
@@ -13457,7 +13464,7 @@ function useViewerBuildingBlocks(input) {
         userName: collaboration?.config.userName,
         userColor: collaboration?.config.userColor,
         remoteUsers: collaboration?.remoteUsers ?? [],
-        writeBack: writeBackReport(collaboration?.config, collaboration?.writeBack)
+        writeBack: pptx.writeBackReport(collaboration?.config, collaboration?.writeBack)
       }
     }),
     [
@@ -13481,7 +13488,7 @@ function useViewerBuildingBlocks(input) {
     canvasProps,
     slidesPaneProps,
     // The effective mode: `preview` while the blocks may not edit, as in every binding.
-    mode: resolveBuildingBlockMode(mode, canEdit),
+    mode: pptx.resolveBuildingBlockMode(mode, canEdit),
     loading,
     error,
     autosaveStatus,
@@ -13493,18 +13500,18 @@ function useViewerBuildingBlocks(input) {
     actions: blockActions.session.actions()
   };
 }
-var LinkedContentContext = /* @__PURE__ */ createContext(false);
+var LinkedContentContext = /* @__PURE__ */ React19.createContext(false);
 function useLinkedContentView(value) {
-  return linkedContentView(value, useContext(LinkedContentContext));
+  return pptx.linkedContentView(value, React19.useContext(LinkedContentContext));
 }
 function useLinkedContentUrl(url) {
-  return linkedContentUrl(url, useContext(LinkedContentContext));
+  return pptx.linkedContentUrl(url, React19.useContext(LinkedContentContext));
 }
 function LinkedContentScope({
   allowed,
   children
 }) {
-  return allowed === void 0 ? children : /* @__PURE__ */ jsx(LinkedContentContext.Provider, { value: allowed, children });
+  return allowed === void 0 ? children : /* @__PURE__ */ jsxRuntime.jsx(LinkedContentContext.Provider, { value: allowed, children });
 }
 function ColorChangedImage({
   src,
@@ -13514,23 +13521,23 @@ function ColorChangedImage({
   className,
   alt
 }) {
-  const tolerance = tolerancePct ?? DEFAULT_COLOR_CHANGE_TOLERANCE;
-  const cacheKey = buildCacheKey(
+  const tolerance = tolerancePct ?? chunkK5KZYY7I_js.DEFAULT_COLOR_CHANGE_TOLERANCE;
+  const cacheKey = chunkK5KZYY7I_js.buildCacheKey(
     src,
     clrChange.clrFrom,
     clrChange.clrTo,
     tolerance,
     Boolean(clrChange.clrToTransparent)
   );
-  const cached = getCachedResult(cacheKey);
-  const [processedSrc, setProcessedSrc] = useState(cached ?? null);
-  useEffect(() => {
-    if (getCachedResult(cacheKey)) {
-      setProcessedSrc(getCachedResult(cacheKey) ?? null);
+  const cached = chunkK5KZYY7I_js.getCachedResult(cacheKey);
+  const [processedSrc, setProcessedSrc] = React19.useState(cached ?? null);
+  React19.useEffect(() => {
+    if (chunkK5KZYY7I_js.getCachedResult(cacheKey)) {
+      setProcessedSrc(chunkK5KZYY7I_js.getCachedResult(cacheKey) ?? null);
       return;
     }
     let cancelled = false;
-    applyColorChange(
+    chunkK5KZYY7I_js.applyColorChange(
       src,
       clrChange.clrFrom,
       clrChange.clrTo,
@@ -13538,7 +13545,7 @@ function ColorChangedImage({
       Boolean(clrChange.clrToTransparent)
     ).then((result) => {
       if (!cancelled) {
-        setCachedResult(cacheKey, result.dataUrl);
+        chunkK5KZYY7I_js.setCachedResult(cacheKey, result.dataUrl);
         setProcessedSrc(result.dataUrl);
       }
       return void 0;
@@ -13548,7 +13555,7 @@ function ColorChangedImage({
       cancelled = true;
     };
   }, [src, cacheKey, clrChange.clrFrom, clrChange.clrTo, tolerance, clrChange.clrToTransparent]);
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "img",
     {
       src: processedSrc ?? src,
@@ -13569,19 +13576,19 @@ function DuotoneImage({
   className,
   alt
 }) {
-  const cacheKey = buildDuotoneCacheKey(src, duotone.color1, duotone.color2);
-  const cached = getDuotoneCachedResult(cacheKey);
-  const [processedSrc, setProcessedSrc] = useState(cached ?? null);
-  useEffect(() => {
-    const cachedResult = getDuotoneCachedResult(cacheKey);
+  const cacheKey = pptx.buildDuotoneCacheKey(src, duotone.color1, duotone.color2);
+  const cached = pptx.getDuotoneCachedResult(cacheKey);
+  const [processedSrc, setProcessedSrc] = React19.useState(cached ?? null);
+  React19.useEffect(() => {
+    const cachedResult = pptx.getDuotoneCachedResult(cacheKey);
     if (cachedResult) {
       setProcessedSrc(cachedResult);
       return;
     }
     let cancelled = false;
-    applyDuotone(src, duotone.color1, duotone.color2).then((result) => {
+    pptx.applyDuotone(src, duotone.color1, duotone.color2).then((result) => {
       if (!cancelled) {
-        setDuotoneCachedResult(cacheKey, result.dataUrl);
+        pptx.setDuotoneCachedResult(cacheKey, result.dataUrl);
         setProcessedSrc(result.dataUrl);
       }
       return void 0;
@@ -13591,7 +13598,7 @@ function DuotoneImage({
       cancelled = true;
     };
   }, [src, cacheKey, duotone.color1, duotone.color2]);
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "img",
     {
       src: processedSrc ?? src,
@@ -13611,15 +13618,15 @@ function TiledImageLayer({
   className,
   style
 }) {
-  const [nativeSize, setNativeSize] = useState(() => getCachedNativeImageSize(src));
-  useEffect(() => {
-    const cached = getCachedNativeImageSize(src);
+  const [nativeSize, setNativeSize] = React19.useState(() => pptx.getCachedNativeImageSize(src));
+  React19.useEffect(() => {
+    const cached = pptx.getCachedNativeImageSize(src);
     if (cached) {
       setNativeSize(cached);
       return;
     }
     let cancelled = false;
-    probeNativeImageSize(src).then((size) => {
+    pptx.probeNativeImageSize(src).then((size) => {
       if (!cancelled && size) {
         setNativeSize(size);
       }
@@ -13630,19 +13637,19 @@ function TiledImageLayer({
       cancelled = true;
     };
   }, [src]);
-  return /* @__PURE__ */ jsx("div", { className, style: { ...getImageTilingStyle(element, nativeSize), ...style } });
+  return /* @__PURE__ */ jsxRuntime.jsx("div", { className, style: { ...chunkK5KZYY7I_js.getImageTilingStyle(element, nativeSize), ...style } });
 }
 function renderImageEffectDefinitions(element, excludeDuotone = false) {
-  return getImageSvgFilters(element).filter(
-    (definition) => !excludeDuotone || definition.id !== getImageDuotoneFilterId(element.id)
-  ).map((definition) => /* @__PURE__ */ jsx(
+  return pptx.getImageSvgFilters(element).filter(
+    (definition) => !excludeDuotone || definition.id !== pptx.getImageDuotoneFilterId(element.id)
+  ).map((definition) => /* @__PURE__ */ jsxRuntime.jsx(
     "svg",
     {
       width: 0,
       height: 0,
       style: { position: "absolute", overflow: "hidden" },
       "aria-hidden": "true",
-      children: /* @__PURE__ */ jsx("defs", { children: /* @__PURE__ */ jsx(
+      children: /* @__PURE__ */ jsxRuntime.jsx("defs", { children: /* @__PURE__ */ jsxRuntime.jsx(
         "filter",
         {
           id: definition.id,
@@ -13656,11 +13663,11 @@ function renderImageEffectDefinitions(element, excludeDuotone = false) {
 }
 function imgSrc(el) {
   const svg = "svgData" in el ? el.svgData : void 0;
-  if (isSafeImageSrc(svg)) {
+  if (pptx.isSafeImageSrc(svg)) {
     return svg;
   }
   const raster = "imageData" in el ? el.imageData : void 0;
-  return isSafeImageSrc(raster) ? raster : void 0;
+  return pptx.isSafeImageSrc(raster) ? raster : void 0;
 }
 function renderImg(el, style, filter, alt, opacity) {
   const src = imgSrc(el);
@@ -13669,8 +13676,8 @@ function renderImg(el, style, filter, alt, opacity) {
     if (imagePath) {
       const ext = imagePath.split(".").pop()?.toLowerCase();
       if (ext === "emf" || ext === "wmf") {
-        return /* @__PURE__ */ jsxs("div", { className: "w-full h-full flex flex-col items-center justify-center text-[11px] text-gray-400 bg-gray-50 border border-dashed border-gray-200 rounded", children: [
-          /* @__PURE__ */ jsxs(
+        return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "w-full h-full flex flex-col items-center justify-center text-[11px] text-gray-400 bg-gray-50 border border-dashed border-gray-200 rounded", children: [
+          /* @__PURE__ */ jsxRuntime.jsxs(
             "svg",
             {
               xmlns: "http://www.w3.org/2000/svg",
@@ -13684,33 +13691,33 @@ function renderImg(el, style, filter, alt, opacity) {
               strokeLinejoin: "round",
               className: "mb-1 text-gray-300",
               children: [
-                /* @__PURE__ */ jsx("rect", { x: "3", y: "3", width: "18", height: "18", rx: "2", ry: "2" }),
-                /* @__PURE__ */ jsx("circle", { cx: "8.5", cy: "8.5", r: "1.5" }),
-                /* @__PURE__ */ jsx("polyline", { points: "21 15 16 10 5 21" })
+                /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "3", y: "3", width: "18", height: "18", rx: "2", ry: "2" }),
+                /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: "8.5", cy: "8.5", r: "1.5" }),
+                /* @__PURE__ */ jsxRuntime.jsx("polyline", { points: "21 15 16 10 5 21" })
               ]
             }
           ),
-          /* @__PURE__ */ jsxs("span", { children: [
+          /* @__PURE__ */ jsxRuntime.jsxs("span", { children: [
             ext.toUpperCase(),
             " metafile"
           ] })
         ] });
       }
     }
-    return /* @__PURE__ */ jsx("div", { className: "w-full h-full flex items-center justify-center text-[11px] text-gray-500 bg-gray-100", children: translationsEn["pptx.elementType.image"] });
+    return /* @__PURE__ */ jsxRuntime.jsx("div", { className: "w-full h-full flex items-center justify-center text-[11px] text-gray-500 bg-gray-100", children: i18n.translationsEn["pptx.elementType.image"] });
   }
   const effectStyles = {
     ...filter ? { filter } : {},
     ...opacity !== void 0 ? { opacity } : {}
   };
-  if (isImageTiled(el)) {
+  if (chunkK5KZYY7I_js.isImageTiled(el)) {
     const tileSrc = imgSrc(el);
     if (!tileSrc) {
-      return /* @__PURE__ */ jsx("div", { className: "w-full h-full flex items-center justify-center text-[11px] text-gray-500 bg-gray-100", children: "Image" });
+      return /* @__PURE__ */ jsxRuntime.jsx("div", { className: "w-full h-full flex items-center justify-center text-[11px] text-gray-500 bg-gray-100", children: "Image" });
     }
-    return /* @__PURE__ */ jsxs(Fragment, { children: [
+    return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
       renderImageEffectDefinitions(el),
-      /* @__PURE__ */ jsx(
+      /* @__PURE__ */ jsxRuntime.jsx(
         TiledImageLayer,
         {
           element: el,
@@ -13721,20 +13728,20 @@ function renderImg(el, style, filter, alt, opacity) {
       )
     ] });
   }
-  const colorWash = getImageColorWashStyle(
-    isImageLikeElement(el) ? el.imageEffects?.colorWash : void 0
+  const colorWash = pptx.getImageColorWashStyle(
+    pptx$1.isImageLikeElement(el) ? el.imageEffects?.colorWash : void 0
   );
   const clrChange = "imageEffects" in el ? el.imageEffects?.clrChange : void 0;
-  const duotoneColors = getDuotoneColors(el);
+  const duotoneColors = chunkK5KZYY7I_js.getDuotoneColors(el);
   const useDuotoneCanvas = Boolean(duotoneColors && !clrChange);
-  const filterForImg = useDuotoneCanvas ? getImageEffectsFilter(el, { excludeDuotone: true }) : filter;
+  const filterForImg = useDuotoneCanvas ? chunkK5KZYY7I_js.getImageEffectsFilter(el, { excludeDuotone: true }) : filter;
   const canvasEffectStyles = {
     ...filterForImg ? { filter: filterForImg } : {},
     ...opacity !== void 0 ? { opacity } : {}
   };
-  return /* @__PURE__ */ jsxs(Fragment, { children: [
+  return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
     renderImageEffectDefinitions(el, useDuotoneCanvas),
-    useDuotoneCanvas && duotoneColors ? /* @__PURE__ */ jsx(
+    useDuotoneCanvas && duotoneColors ? /* @__PURE__ */ jsxRuntime.jsx(
       DuotoneImage,
       {
         src,
@@ -13743,7 +13750,7 @@ function renderImg(el, style, filter, alt, opacity) {
         className: "pointer-events-none select-none",
         style: { ...style, ...canvasEffectStyles }
       }
-    ) : clrChange ? /* @__PURE__ */ jsx(
+    ) : clrChange ? /* @__PURE__ */ jsxRuntime.jsx(
       ColorChangedImage,
       {
         src,
@@ -13752,7 +13759,7 @@ function renderImg(el, style, filter, alt, opacity) {
         className: "pointer-events-none select-none",
         style: { ...style, ...effectStyles }
       }
-    ) : /* @__PURE__ */ jsx(
+    ) : /* @__PURE__ */ jsxRuntime.jsx(
       "img",
       {
         src,
@@ -13765,7 +13772,7 @@ function renderImg(el, style, filter, alt, opacity) {
         }
       }
     ),
-    colorWash && /* @__PURE__ */ jsx(
+    colorWash && /* @__PURE__ */ jsxRuntime.jsx(
       "div",
       {
         className: "pointer-events-none absolute inset-0",
@@ -13796,7 +13803,7 @@ function SlideBackgroundImageLayer({
     ...properties,
     imageData: slide.backgroundImage
   };
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       "aria-hidden": "true",
@@ -13804,10 +13811,10 @@ function SlideBackgroundImageLayer({
       style: { zIndex: 0 },
       children: renderImg(
         backgroundElement,
-        getImageRenderStyle(backgroundElement),
-        getImageEffectsFilter(backgroundElement),
+        chunkK5KZYY7I_js.getImageRenderStyle(backgroundElement),
+        chunkK5KZYY7I_js.getImageEffectsFilter(backgroundElement),
         "",
-        getImageEffectsOpacity(backgroundElement)
+        chunkK5KZYY7I_js.getImageEffectsOpacity(backgroundElement)
       )
     }
   );
@@ -13818,10 +13825,10 @@ function withDisplayName(component, displayName) {
   component.displayName = displayName;
   return component;
 }
-var ElementRenderErrorReportingContext = createContext(
+var ElementRenderErrorReportingContext = React19.createContext(
   void 0
 );
-var ElementErrorBoundaryState = class extends React19.Component {
+var ElementErrorBoundaryState = class extends React19__default.default.Component {
   state = { element: this.props.element, failed: false };
   static getDerivedStateFromProps(props, state) {
     return props.element !== state.element ? { element: props.element, failed: false } : null;
@@ -13831,10 +13838,10 @@ var ElementErrorBoundaryState = class extends React19.Component {
   }
   componentDidCatch(error) {
     const { element, slideId, onElementRenderError } = this.props;
-    reportElementRenderError(
+    pptx.reportElementRenderError(
       onElementRenderError,
       error,
-      elementRenderErrorContext(element, slideId)
+      pptx.elementRenderErrorContext(element, slideId)
     );
   }
   render() {
@@ -13845,13 +13852,13 @@ function ElementRenderErrorScope({
   onElementRenderError,
   children
 }) {
-  const inherited = useContext(ElementRenderErrorReportingContext);
+  const inherited = React19.useContext(ElementRenderErrorReportingContext);
   const reporter = onElementRenderError ?? inherited?.onElementRenderError;
-  const scope = useMemo(
+  const scope = React19.useMemo(
     () => ({ slideId: inherited?.slideId, onElementRenderError: reporter }),
     [inherited?.slideId, reporter]
   );
-  return /* @__PURE__ */ jsx(ElementRenderErrorReportingContext.Provider, { value: scope, children });
+  return /* @__PURE__ */ jsxRuntime.jsx(ElementRenderErrorReportingContext.Provider, { value: scope, children });
 }
 function ElementErrorBoundary({
   element,
@@ -13859,14 +13866,14 @@ function ElementErrorBoundary({
   onElementRenderError,
   children
 }) {
-  const inherited = useContext(ElementRenderErrorReportingContext);
+  const inherited = React19.useContext(ElementRenderErrorReportingContext);
   const effectiveSlideId = slideId ?? inherited?.slideId;
   const reporter = onElementRenderError ?? inherited?.onElementRenderError;
-  const scope = useMemo(
+  const scope = React19.useMemo(
     () => ({ slideId: effectiveSlideId, onElementRenderError: reporter }),
     [effectiveSlideId, reporter]
   );
-  return /* @__PURE__ */ jsx(ElementRenderErrorReportingContext.Provider, { value: scope, children: /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(ElementRenderErrorReportingContext.Provider, { value: scope, children: /* @__PURE__ */ jsxRuntime.jsx(
     ElementErrorBoundaryState,
     {
       element,
@@ -13877,11 +13884,11 @@ function ElementErrorBoundary({
     element.id
   ) });
 }
-var ChartFormatContext = /* @__PURE__ */ createContext(null);
+var ChartFormatContext = /* @__PURE__ */ React19.createContext(null);
 function useChartFormatContext() {
-  return useContext(ChartFormatContext);
+  return React19.useContext(ChartFormatContext);
 }
-var ChartPartSelectionContext = /* @__PURE__ */ createContext({
+var ChartPartSelectionContext = /* @__PURE__ */ React19.createContext({
   selection: null,
   setSelection: () => {
   }
@@ -13889,12 +13896,12 @@ var ChartPartSelectionContext = /* @__PURE__ */ createContext({
 function ChartPartSelectionProvider({
   children
 }) {
-  const [selection, setSelection] = useState(null);
-  const value = useMemo(() => ({ selection, setSelection }), [selection]);
-  return /* @__PURE__ */ jsx(ChartPartSelectionContext.Provider, { value, children });
+  const [selection, setSelection] = React19.useState(null);
+  const value = React19.useMemo(() => ({ selection, setSelection }), [selection]);
+  return /* @__PURE__ */ jsxRuntime.jsx(ChartPartSelectionContext.Provider, { value, children });
 }
 function useChartPartSelection() {
-  return useContext(ChartPartSelectionContext);
+  return React19.useContext(ChartPartSelectionContext);
 }
 var DEFAULT_RENDERING_3D_FLAGS = {
   smartArt3D: false,
@@ -13904,12 +13911,12 @@ var DEFAULT_RENDERING_3D_FLAGS = {
   areaChart3D: false,
   pieChart3D: false
 };
-var Rendering3DFlagsContext = /* @__PURE__ */ createContext(
+var Rendering3DFlagsContext = /* @__PURE__ */ React19.createContext(
   DEFAULT_RENDERING_3D_FLAGS
 );
-defineThreeViewElement();
+pptx.defineThreeViewElement();
 function useThreeViewEvent(ref, type, handler) {
-  useLayoutEffect(() => {
+  React19.useLayoutEffect(() => {
     const host = ref.current;
     if (!host) {
       return void 0;
@@ -13931,40 +13938,40 @@ function ThreeView({
   onStateChange,
   children
 }) {
-  const ref = useRef(null);
-  useLayoutEffect(() => {
+  const ref = React19.useRef(null);
+  React19.useLayoutEffect(() => {
     if (ref.current) {
       ref.current.spec = spec;
     }
   }, [spec]);
-  useLayoutEffect(() => {
+  React19.useLayoutEffect(() => {
     if (ref.current) {
       ref.current.interactive = interactive;
     }
   }, [interactive]);
-  useLayoutEffect(() => {
+  React19.useLayoutEffect(() => {
     if (ref.current) {
       ref.current.selectedPart = selectedPart;
     }
   }, [selectedPart]);
-  useLayoutEffect(() => {
+  React19.useLayoutEffect(() => {
     if (ref.current) {
       ref.current.textStyle = textStyle;
     }
   }, [textStyle]);
-  const handleSelectEvent = useCallback(
+  const handleSelectEvent = React19.useCallback(
     (detail) => onSelect?.(detail.part),
     [onSelect]
   );
-  const handleDragEvent = useCallback((detail) => onDrag?.(detail), [onDrag]);
-  const handleStateEvent = useCallback(
+  const handleDragEvent = React19.useCallback((detail) => onDrag?.(detail), [onDrag]);
+  const handleStateEvent = React19.useCallback(
     (detail) => onStateChange?.(detail.state),
     [onStateChange]
   );
   useThreeViewEvent(ref, "pptx-three-select", handleSelectEvent);
   useThreeViewEvent(ref, "pptx-three-drag", handleDragEvent);
   useThreeViewEvent(ref, "pptx-three-state", handleStateEvent);
-  return /* @__PURE__ */ jsx("pptx-three-view", { ref, className, style, children });
+  return /* @__PURE__ */ jsxRuntime.jsx("pptx-three-view", { ref, className, style, children });
 }
 function useChart3DView({
   element,
@@ -13975,7 +13982,7 @@ function useChart3DView({
   setSelection,
   setDragValue
 }) {
-  const spec = useMemo(() => resolveChartThreeViewSpec(element, flags), [element, flags]);
+  const spec = React19.useMemo(() => pptx.resolveChartThreeViewSpec(element, flags), [element, flags]);
   const bridge = {
     elementId: element.id,
     chartData: element.chartData,
@@ -13987,8 +13994,8 @@ function useChart3DView({
   };
   return {
     spec,
-    onSelect: (part) => applyChart3DSelect(bridge, part),
-    onDrag: (detail) => applyChart3DDrag(bridge, detail)
+    onSelect: (part) => pptx.applyChart3DSelect(bridge, part),
+    onDrag: (detail) => pptx.applyChart3DDrag(bridge, detail)
   };
 }
 function useChartMarkInteraction({
@@ -13999,10 +14006,10 @@ function useChartMarkInteraction({
   wrapperRef,
   setSelection
 }) {
-  const dragRef = useRef(null);
-  const markDragRef = useRef(null);
-  const [previewData, setPreviewData] = useState(null);
-  const [dragValue, setDragValue] = useState(null);
+  const dragRef = React19.useRef(null);
+  const markDragRef = React19.useRef(null);
+  const [previewData, setPreviewData] = React19.useState(null);
+  const [dragValue, setDragValue] = React19.useState(null);
   const endDrag = (commit) => {
     const active = dragRef.current;
     const markActive = markDragRef.current;
@@ -14019,7 +14026,7 @@ function useChartMarkInteraction({
       onUpdateElement({ chartData: markActive.lastData });
     }
   };
-  useEffect(() => {
+  React19.useEffect(() => {
     if (dragValue === null) {
       return;
     }
@@ -14035,7 +14042,7 @@ function useChartMarkInteraction({
     if (!canEdit) {
       return;
     }
-    const part = findChartPartTarget(e.target);
+    const part = pptx.findChartPartTarget(e.target);
     if (!part) {
       return;
     }
@@ -14045,9 +14052,9 @@ function useChartMarkInteraction({
       return;
     }
     let captured = false;
-    const chartKind = resolveChartKind(element.chartData.chartType ?? "bar");
+    const chartKind = pptx.resolveChartKind(element.chartData.chartType ?? "bar");
     if (part.pointIndex !== void 0 && chartKind !== "unsupported") {
-      const markGeometry = buildChartMarkDragGeometry({
+      const markGeometry = pptx.buildChartMarkDragGeometry({
         kind: chartKind,
         element,
         chartData: element.chartData,
@@ -14055,7 +14062,7 @@ function useChartMarkInteraction({
         seriesIndex: part.seriesIndex,
         pointIndex: part.pointIndex
       });
-      const startedMark = beginChartMarkDrag({
+      const startedMark = pptx.beginChartMarkDrag({
         part,
         geometry: markGeometry,
         chartData: element.chartData,
@@ -14070,7 +14077,7 @@ function useChartMarkInteraction({
       }
     }
     if (!captured) {
-      const started = beginChartValueDrag({
+      const started = pptx.beginChartValueDrag({
         part,
         viewModel,
         chartData: element.chartData,
@@ -14097,7 +14104,7 @@ function useChartMarkInteraction({
       if (!rect) {
         return;
       }
-      const step2 = advanceChartMarkDrag(markActive, e.clientX, e.clientY, rect);
+      const step2 = pptx.advanceChartMarkDrag(markActive, e.clientX, e.clientY, rect);
       if (!step2) {
         return;
       }
@@ -14110,7 +14117,7 @@ function useChartMarkInteraction({
       return;
     }
     const height = wrapperRef.current?.querySelector("svg")?.getBoundingClientRect().height ?? 0;
-    const step = advanceChartValueDrag(active, e.clientY, height);
+    const step = pptx.advanceChartValueDrag(active, e.clientY, height);
     if (!step) {
       return;
     }
@@ -14137,25 +14144,25 @@ function ChartElementView({
   onUpdateElement,
   animationState
 }) {
-  const { t } = useTranslation();
-  const wrapperRef = useRef(null);
+  const { t } = chunkK5KZYY7I_js.useTranslation();
+  const wrapperRef = React19.useRef(null);
   const { selection, setSelection } = useChartPartSelection();
-  const [titleDraft, setTitleDraft] = useState(null);
+  const [titleDraft, setTitleDraft] = React19.useState(null);
   const selectedPart = selection?.elementId === element.id ? selection.part : null;
   const canEdit = editable && Boolean(onUpdateElement);
   const chartFormat = useChartFormatContext();
   const formatsThisChart = canEdit && chartFormat?.chart?.id === element.id;
-  const rendering3DFlags = useContext(Rendering3DFlagsContext);
-  const barFacePictureSampleVersion = useSyncExternalStore(
-    subscribeBarFacePicturePixelSamples,
-    getBarFacePicturePixelSampleVersion,
-    getBarFacePicturePixelSampleVersion
+  const rendering3DFlags = React19.useContext(Rendering3DFlagsContext);
+  const barFacePictureSampleVersion = React19.useSyncExternalStore(
+    pptx.subscribeBarFacePicturePixelSamples,
+    pptx.getBarFacePicturePixelSampleVersion,
+    pptx.getBarFacePicturePixelSampleVersion
   );
-  const viewModel = useMemo(() => {
-    return canEdit ? buildReactChartViewModel(element) : null;
+  const viewModel = React19.useMemo(() => {
+    return canEdit ? chunkK5KZYY7I_js.buildReactChartViewModel(element) : null;
   }, [canEdit, element, barFacePictureSampleVersion]);
-  useEffect(ensureChartInteractionStyles, []);
-  useEffect(() => {
+  React19.useEffect(pptx.ensureChartInteractionStyles, []);
+  React19.useEffect(() => {
     if (!onUpdateElement) {
       return;
     }
@@ -14163,8 +14170,8 @@ function ChartElementView({
       setSelection(null);
     }
   }, [canEdit, selection, element.id, setSelection, onUpdateElement]);
-  useEffect(() => {
-    applyChartPartHighlight(wrapperRef.current, selectedPart);
+  React19.useEffect(() => {
+    pptx.applyChartPartHighlight(wrapperRef.current, selectedPart);
   });
   const {
     previewData,
@@ -14182,7 +14189,7 @@ function ChartElementView({
     setSelection
   });
   const handleDoubleClick = (e) => {
-    if (!canEdit || !canDrillDown(element)) {
+    if (!canEdit || !pptx.canDrillDown(element)) {
       return;
     }
     const target = e.target;
@@ -14196,23 +14203,23 @@ function ChartElementView({
     }
     if (formatsThisChart) {
       e.stopPropagation();
-      chartFormat?.openPane(chartFormatTargetFromEvent(e.nativeEvent, wrapperRef.current, element));
+      chartFormat?.openPane(pptx.chartFormatTargetFromEvent(e.nativeEvent, wrapperRef.current, element));
       return;
     }
-    if (findChartPartTarget(e.target)) {
+    if (pptx.findChartPartTarget(e.target)) {
       e.stopPropagation();
     }
   };
   const commitTitle = () => {
     if (titleDraft !== null && element.chartData && onUpdateElement) {
       onUpdateElement({
-        chartData: withChartTitle(element.chartData, titleDraft)
+        chartData: pptx.withChartTitle(element.chartData, titleDraft)
       });
     }
     setTitleDraft(null);
   };
   const baseChartData = previewData ?? element.chartData;
-  const revealedChartData = baseChartData ? resolveRevealedChartData(baseChartData, animationState) : baseChartData;
+  const revealedChartData = baseChartData ? pptx.resolveRevealedChartData(baseChartData, animationState) : baseChartData;
   const renderedElement = revealedChartData === element.chartData ? element : { ...element, chartData: revealedChartData };
   const chart3D = useChart3DView({
     element: renderedElement,
@@ -14223,7 +14230,7 @@ function ChartElementView({
     setSelection,
     setDragValue
   });
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       ref: wrapperRef,
@@ -14231,7 +14238,7 @@ function ChartElementView({
       onPointerDown: (e) => {
         if (formatsThisChart) {
           chartFormat?.setTarget(
-            chartFormatTargetFromEvent(e.nativeEvent, wrapperRef.current, element)
+            pptx.chartFormatTargetFromEvent(e.nativeEvent, wrapperRef.current, element)
           );
         }
         handlePointerDown(e);
@@ -14243,13 +14250,13 @@ function ChartElementView({
       onContextMenu: (e) => {
         if (onUpdateElement && chartFormat) {
           chartFormat.setTarget(
-            chartFormatTargetFromEvent(e.nativeEvent, wrapperRef.current, element),
+            pptx.chartFormatTargetFromEvent(e.nativeEvent, wrapperRef.current, element),
             element.id
           );
         }
       },
       children: [
-        chart3D.spec ? /* @__PURE__ */ jsx(
+        chart3D.spec ? /* @__PURE__ */ jsxRuntime.jsx(
           ThreeView,
           {
             spec: chart3D.spec,
@@ -14258,11 +14265,11 @@ function ChartElementView({
             textStyle: animationState?.textStyle,
             onSelect: chart3D.onSelect,
             onDrag: chart3D.onDrag,
-            children: renderChartElement(renderedElement, (key) => t(key))
+            children: chunkK5KZYY7I_js.renderChartElement(renderedElement, (key) => t(key))
           }
-        ) : renderChartElement(renderedElement, (key) => t(key)),
-        dragValue !== null && /* @__PURE__ */ jsx("div", { className: "absolute top-1 right-1 z-10 rounded bg-primary/90 px-1.5 py-0.5 text-[10px] font-medium text-white pointer-events-none", children: formatAxisValue(dragValue) }),
-        titleDraft !== null && /* @__PURE__ */ jsx(
+        ) : chunkK5KZYY7I_js.renderChartElement(renderedElement, (key) => t(key)),
+        dragValue !== null && /* @__PURE__ */ jsxRuntime.jsx("div", { className: "absolute top-1 right-1 z-10 rounded bg-primary/90 px-1.5 py-0.5 text-[10px] font-medium text-white pointer-events-none", children: pptx.formatAxisValue(dragValue) }),
+        titleDraft !== null && /* @__PURE__ */ jsxRuntime.jsx(
           "input",
           {
             type: "text",
@@ -14288,25 +14295,25 @@ function ChartElementView({
   );
 }
 function useActionAffordance(element, canInteract) {
-  const { t } = useTranslation();
-  ensureActionAffordanceStyles();
-  return useMemo(
-    () => resolveElementActionAffordance(element, {
+  const { t } = chunkK5KZYY7I_js.useTranslation();
+  pptx.ensureActionAffordanceStyles();
+  return React19.useMemo(
+    () => pptx.resolveElementActionAffordance(element, {
       canInteract,
       // Wrapped rather than passed by reference: i18next's `TFunction` is
       // heavily overloaded and does not assign to a plain key -> string.
-      labels: actionAffordanceLabels((key) => t(key))
+      labels: pptx.actionAffordanceLabels((key) => t(key))
     }),
     [element, canInteract, t]
   );
 }
 function ActionIndicator({ title }) {
-  return /* @__PURE__ */ jsx("div", { className: ACTION_INDICATOR_CLASS, title, children: /* @__PURE__ */ jsx("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ jsx("path", { d: ACTION_INDICATOR_ICON_PATH }) }) });
+  return /* @__PURE__ */ jsxRuntime.jsx("div", { className: pptx.ACTION_INDICATOR_CLASS, title, children: /* @__PURE__ */ jsxRuntime.jsx("svg", { viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ jsxRuntime.jsx("path", { d: pptx.ACTION_INDICATOR_ICON_PATH }) }) });
 }
 function LinkTooltip({ label, hint }) {
-  return /* @__PURE__ */ jsx("div", { className: LINK_TOOLTIP_CLASS, children: /* @__PURE__ */ jsxs("div", { className: LINK_TOOLTIP_PANEL_CLASS, children: [
-    /* @__PURE__ */ jsx("div", { className: LINK_TOOLTIP_LABEL_CLASS, children: label }),
-    /* @__PURE__ */ jsx("div", { className: LINK_TOOLTIP_HINT_CLASS, children: hint })
+  return /* @__PURE__ */ jsxRuntime.jsx("div", { className: pptx.LINK_TOOLTIP_CLASS, children: /* @__PURE__ */ jsxRuntime.jsxs("div", { className: pptx.LINK_TOOLTIP_PANEL_CLASS, children: [
+    /* @__PURE__ */ jsxRuntime.jsx("div", { className: pptx.LINK_TOOLTIP_LABEL_CLASS, children: label }),
+    /* @__PURE__ */ jsxRuntime.jsx("div", { className: pptx.LINK_TOOLTIP_HINT_CLASS, children: hint })
   ] }) });
 }
 function ActionAffordances({
@@ -14315,9 +14322,9 @@ function ActionAffordances({
   if (!affordance.showIndicator && !affordance.showLinkTooltip) {
     return null;
   }
-  return /* @__PURE__ */ jsxs(Fragment, { children: [
-    affordance.showIndicator && /* @__PURE__ */ jsx(ActionIndicator, { title: affordance.indicatorTitle }),
-    affordance.showLinkTooltip && /* @__PURE__ */ jsx(LinkTooltip, { label: affordance.linkTooltipLabel, hint: affordance.linkTooltipHint })
+  return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
+    affordance.showIndicator && /* @__PURE__ */ jsxRuntime.jsx(ActionIndicator, { title: affordance.indicatorTitle }),
+    affordance.showLinkTooltip && /* @__PURE__ */ jsxRuntime.jsx(LinkTooltip, { label: affordance.linkTooltipLabel, hint: affordance.linkTooltipHint })
   ] });
 }
 function ConnectorTextOverlay({
@@ -14328,7 +14335,7 @@ function ConnectorTextOverlay({
   if (!connectorText || !connectorTextSegments || connectorTextSegments.length === 0) {
     return null;
   }
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       className: "absolute inset-0 flex items-center justify-center overflow-hidden",
@@ -14336,7 +14343,7 @@ function ConnectorTextOverlay({
         pointerEvents: "none",
         textAlign: (connectorTextStyle?.align === "justLow" || connectorTextStyle?.align === "dist" || connectorTextStyle?.align === "thaiDist" ? "justify" : connectorTextStyle?.align) ?? "center"
       },
-      children: /* @__PURE__ */ jsx(
+      children: /* @__PURE__ */ jsxRuntime.jsx(
         "div",
         {
           className: "px-1",
@@ -14351,7 +14358,7 @@ function ConnectorTextOverlay({
             lineHeight: 1.2,
             maxWidth: "100%"
           },
-          children: connectorTextSegments.map((seg, idx) => /* @__PURE__ */ jsx(
+          children: connectorTextSegments.map((seg, idx) => /* @__PURE__ */ jsxRuntime.jsx(
             "span",
             {
               style: {
@@ -14425,7 +14432,7 @@ var wholeDegrees = (deg) => Math.round((deg % 360 + 360) % 360) % 360;
 function startRotateKnobGesture(options) {
   const { button, elementId, rotation, onRotate } = options;
   const scope = button.closest("[data-pptx-viewport]") ?? document;
-  const wrapper = scope.querySelector(elementIdSelector(elementId));
+  const wrapper = scope.querySelector(pptx.elementIdSelector(elementId));
   if (!wrapper) {
     return;
   }
@@ -14439,7 +14446,7 @@ function startRotateKnobGesture(options) {
   if (options.pointerId !== void 0) {
     button.setPointerCapture?.(options.pointerId);
   }
-  const gesture = createGestureController({
+  const gesture = pptx.createGestureController({
     getScale: () => 1,
     getElementBox: () => ({
       x: rect.left,
@@ -14473,26 +14480,26 @@ var rotateSize = "var(--pptx-react-rotate-default, 20px)";
 var RESIZE_DEFAULT_CLASSES = "[--pptx-react-corner-default:12px] max-md:[--pptx-react-corner-default:22px] [--pptx-react-edge-length-default:20px] max-md:[--pptx-react-edge-length-default:32px] [--pptx-react-edge-thickness-default:8px] max-md:[--pptx-react-edge-thickness-default:12px]";
 var ROTATE_DEFAULT_CLASSES = "[--pptx-react-rotate-default:20px] max-md:[--pptx-react-rotate-default:28px]";
 var RESIZE_ARTWORK = {
-  corner: /* @__PURE__ */ getSelectionControlArtworkStyle("corner", {
+  corner: /* @__PURE__ */ pptx.getSelectionControlArtworkStyle("corner", {
     ...appearance,
     width: cornerSize,
     height: cornerSize,
     radius: "9999px"
   }),
-  horizontal: /* @__PURE__ */ getSelectionControlArtworkStyle("horizontal-edge", {
+  horizontal: /* @__PURE__ */ pptx.getSelectionControlArtworkStyle("horizontal-edge", {
     ...appearance,
     width: edgeLength,
     height: edgeThickness,
     radius: "var(--radius-sm, 0.25rem)"
   }),
-  vertical: /* @__PURE__ */ getSelectionControlArtworkStyle("vertical-edge", {
+  vertical: /* @__PURE__ */ pptx.getSelectionControlArtworkStyle("vertical-edge", {
     ...appearance,
     width: edgeThickness,
     height: edgeLength,
     radius: "var(--radius-sm, 0.25rem)"
   })
 };
-var ROTATE_ARTWORK = /* @__PURE__ */ getSelectionControlArtworkStyle("rotate", {
+var ROTATE_ARTWORK = /* @__PURE__ */ pptx.getSelectionControlArtworkStyle("rotate", {
   ...appearance,
   width: rotateSize,
   height: rotateSize,
@@ -14500,34 +14507,34 @@ var ROTATE_ARTWORK = /* @__PURE__ */ getSelectionControlArtworkStyle("rotate", {
   foreground: "#ffffff"
 });
 function selectionOutlineStyle(color) {
-  const outlineColor = getSelectionOutlineColor(`var(--color-${color})`);
+  const outlineColor = pptx.getSelectionOutlineColor(`var(--color-${color})`);
   return {
     outlineColor,
     "--tw-ring-color": `color-mix(in oklab, ${outlineColor} 50%, transparent)`
   };
 }
 function RotateHandleArtwork() {
-  return /* @__PURE__ */ jsxs(Fragment, { children: [
-    /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
       "span",
       {
         "data-pptx-rotate-stem": true,
         className: "pointer-events-none absolute top-[calc(100%-1px)] left-1/2 h-3.5 max-md:h-2.5 w-px",
         "aria-hidden": "true",
-        style: { background: getSelectionOutlineColor("var(--color-primary)") }
+        style: { background: pptx.getSelectionOutlineColor("var(--color-primary)") }
       }
     ),
-    /* @__PURE__ */ jsx(
+    /* @__PURE__ */ jsxRuntime.jsx(
       "span",
       {
         "data-pptx-handle-artwork": true,
         "aria-hidden": "true",
         className: "flex items-center justify-center border shadow",
         style: ROTATE_ARTWORK.artwork,
-        children: /* @__PURE__ */ jsx(LuRotateCw, { className: "w-3 h-3 max-md:w-4 max-md:h-4" })
+        children: /* @__PURE__ */ jsxRuntime.jsx(lu.LuRotateCw, { className: "w-3 h-3 max-md:w-4 max-md:h-4" })
       }
     ),
-    /* @__PURE__ */ jsx(
+    /* @__PURE__ */ jsxRuntime.jsx(
       "span",
       {
         "data-pptx-handle-hit": true,
@@ -14538,13 +14545,13 @@ function RotateHandleArtwork() {
   ] });
 }
 function useRotateHandlePlacement(elementId, enabled) {
-  const ref = useRef(null);
-  useLayoutEffect(() => {
+  const ref = React19.useRef(null);
+  React19.useLayoutEffect(() => {
     const button = ref.current;
     if (!enabled || !button) {
       return;
     }
-    return attachRotateHandlePlacement(button, {
+    return pptx.attachRotateHandlePlacement(button, {
       stem: button.querySelector("[data-pptx-rotate-stem]")
     });
   }, [elementId, enabled]);
@@ -14566,7 +14573,7 @@ function ResizeHandles({
   nonRotationTransform,
   onRotate
 }) {
-  const { t } = useTranslation();
+  const { t } = chunkK5KZYY7I_js.useTranslation();
   const rotateRef = useRotateHandlePlacement(elementId, Boolean(onRotate));
   const peStyle = forcePointerEvents ? { ...HANDLE_TOUCH_ACTION, pointerEvents: "auto" } : HANDLE_TOUCH_ACTION;
   const resizeStyle = { ...HANDLE_TOUCH_ACTION, pointerEvents: "none" };
@@ -14587,11 +14594,11 @@ function ResizeHandles({
     ...nonRotationTransform ? { nonRotationTransform } : {},
     ...onRotate ? { onRotate } : {}
   });
-  return /* @__PURE__ */ jsxs(Fragment, { children: [
+  return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
     [...CORNER_HANDLES, ...EDGE_HANDLES].map(({ handle, posClass, cursor }) => {
       const corner = handle.length === 2;
       const styles = RESIZE_ARTWORK[corner ? "corner" : handle === "n" || handle === "s" ? "horizontal" : "vertical"];
-      return /* @__PURE__ */ jsxs(
+      return /* @__PURE__ */ jsxRuntime.jsxs(
         "button",
         {
           "data-export-ignore": "true",
@@ -14599,7 +14606,7 @@ function ResizeHandles({
           "aria-label": t("pptx.selectionOverlay.resize", { handle }),
           "data-pptx-handle-kind": "resize",
           "data-pptx-compact": true,
-          className: cn(
+          className: chunkK5KZYY7I_js.cn(
             "absolute z-10 group border-0 bg-transparent p-0",
             RESIZE_DEFAULT_CLASSES,
             posClass,
@@ -14612,7 +14619,7 @@ function ResizeHandles({
             onResizePointerDown(elementId, e, handle);
           },
           children: [
-            /* @__PURE__ */ jsx(
+            /* @__PURE__ */ jsxRuntime.jsx(
               "div",
               {
                 "data-pptx-handle-artwork": true,
@@ -14621,15 +14628,15 @@ function ResizeHandles({
                 style: styles.artwork
               }
             ),
-            /* @__PURE__ */ jsx(
+            /* @__PURE__ */ jsxRuntime.jsx(
               "div",
               {
                 "data-pptx-handle-hit": true,
-                className: cn(
+                className: chunkK5KZYY7I_js.cn(
                   "absolute -inset-px pointer-events-auto [--pptx-handle-hit-inset:-1px]",
                   corner ? "max-md:-inset-1.5 max-md:[--pptx-handle-hit-inset:-6px]" : "max-md:-inset-2 max-md:[--pptx-handle-hit-inset:-8px]"
                 ),
-                style: getResizeHandleHitAreaStyle(handle)
+                style: pptx.getResizeHandleHitAreaStyle(handle)
               }
             )
           ]
@@ -14637,7 +14644,7 @@ function ResizeHandles({
         handle
       );
     }),
-    onRotate ? /* @__PURE__ */ jsx(
+    onRotate ? /* @__PURE__ */ jsxRuntime.jsx(
       "button",
       {
         "data-export-ignore": "true",
@@ -14646,7 +14653,7 @@ function ResizeHandles({
         "aria-label": t("pptx.selectionOverlay.rotate"),
         "data-pptx-handle-kind": "rotate",
         "data-pptx-compact": true,
-        className: cn(
+        className: chunkK5KZYY7I_js.cn(
           "absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 z-20 border-0 bg-transparent p-0 cursor-grab active:cursor-grabbing",
           ROTATE_DEFAULT_CLASSES
         ),
@@ -14662,10 +14669,10 @@ function ResizeHandles({
         onMouseDown: (e) => {
           e.stopPropagation();
         },
-        children: /* @__PURE__ */ jsx(RotateHandleArtwork, {})
+        children: /* @__PURE__ */ jsxRuntime.jsx(RotateHandleArtwork, {})
       }
     ) : null,
-    adjustmentHandles.map((adjH) => /* @__PURE__ */ jsx(
+    adjustmentHandles.map((adjH) => /* @__PURE__ */ jsxRuntime.jsx(
       "button",
       {
         "data-export-ignore": "true",
@@ -14699,7 +14706,7 @@ function ResizeHandles({
     ))
   ] });
 }
-var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
+var ConnectorElementRendererMemo = /* @__PURE__ */ React19__default.default.memo(
   // oxlint-disable-next-line prefer-arrow-callback -- named fn gives the memo component its displayName
   function ConnectorElementRendererInner({
     el,
@@ -14716,17 +14723,17 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
     animationState,
     textStyleOverrideCss
   }) {
-    const shapeEl = hasShapeProperties(el) ? el : void 0;
+    const shapeEl = pptx$1.hasShapeProperties(el) ? el : void 0;
     const viewWidth = Math.max(el.width, 0);
     const viewHeight = Math.max(el.height, 0);
     const svgWidth = Math.max(el.width, 1);
     const svgHeight = Math.max(el.height, 1);
     const ss = shapeEl?.shapeStyle;
     const strokeWidth = Math.max(0, ss?.strokeWidth ?? 2);
-    const strokeColor = normalizeHexColor(ss?.strokeColor, DEFAULT_STROKE_COLOR);
-    const strokePaint = colorWithOpacity(strokeColor, ss?.strokeOpacity);
-    const dashType = normalizeStrokeDashType(ss?.strokeDash);
-    const dashArray = getSvgStrokeDasharray(
+    const strokeColor = chunkK5KZYY7I_js.normalizeHexColor(ss?.strokeColor, chunkK5KZYY7I_js.DEFAULT_STROKE_COLOR);
+    const strokePaint = chunkK5KZYY7I_js.colorWithOpacity(strokeColor, ss?.strokeOpacity);
+    const dashType = chunkK5KZYY7I_js.normalizeStrokeDashType(ss?.strokeDash);
+    const dashArray = chunkK5KZYY7I_js.getSvgStrokeDasharray(
       dashType,
       Math.max(strokeWidth, 1),
       ss?.customDashSegments,
@@ -14735,17 +14742,17 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
     const startArrow = ss?.connectorStartArrow;
     const endArrow = ss?.connectorEndArrow;
     const compoundLine = ss?.compoundLine;
-    const markerSeed = svgIdToken(el.id);
+    const markerSeed = pptx.svgIdToken(el.id);
     const startMarkerId = `${markerSeed}-sel-start`;
     const endMarkerId = `${markerSeed}-sel-end`;
-    const compoundOffsets = getCompoundLineOffsets(compoundLine, strokeWidth);
-    const compoundWidths = getCompoundLineWidths(compoundLine, strokeWidth);
-    const strokeCap = svgLineCap(ss?.lineCap, dashArray !== void 0);
-    const textEl = hasTextProperties(el) ? el : void 0;
+    const compoundOffsets = chunkK5KZYY7I_js.getCompoundLineOffsets(compoundLine, strokeWidth);
+    const compoundWidths = chunkK5KZYY7I_js.getCompoundLineWidths(compoundLine, strokeWidth);
+    const strokeCap = pptx.svgLineCap(ss?.lineCap, dashArray !== void 0);
+    const textEl = pptx$1.hasTextProperties(el) ? el : void 0;
     const connectorText = textEl?.text?.trim() ?? "";
     const connectorTextSegments = textEl?.textSegments;
     const connectorTextStyle = textEl?.textStyle;
-    const pathGeometry = shapeEl ? getConnectorPathGeometry(shapeEl) : {
+    const pathGeometry = shapeEl ? chunkK5KZYY7I_js.getConnectorPathGeometry(shapeEl) : {
       pathData: `M 0 0 L ${viewWidth} ${viewHeight}`,
       startX: 0,
       startY: 0,
@@ -14753,29 +14760,29 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
       endY: viewHeight
     };
     const hitTargetWidth = Math.max(strokeWidth * 3, 14);
-    const paintPathData = connectorSquareCapPath(
+    const paintPathData = pptx.connectorSquareCapPath(
       pathGeometry.pathData,
       ss,
       strokeWidth,
       compoundOffsets.length > 1 || !!startArrow && startArrow !== "none" || !!endArrow && endArrow !== "none"
     ) ?? pathGeometry.pathData;
-    const snapTransform = connectorSnapTransform(
+    const snapTransform = pptx.connectorSnapTransform(
       el,
-      !connectorNeedsPath(shapeEl?.shapeType),
+      !pptx.connectorNeedsPath(shapeEl?.shapeType),
       compoundOffsets.length,
       strokeWidth
     );
     const selColor = selClr === "blue-400" ? "#60a5fa" : "#3b82f6";
-    const lineShadow = buildLineShadowCss(el);
-    const lineGlow = buildLineGlowFilter(el);
-    return /* @__PURE__ */ jsxs(
+    const lineShadow = chunkK5KZYY7I_js.buildLineShadowCss(el);
+    const lineGlow = chunkK5KZYY7I_js.buildLineGlowFilter(el);
+    return /* @__PURE__ */ jsxRuntime.jsxs(
       "div",
       {
         "data-pptx-element": "true",
         "data-element-id": el.id,
-        role: getAriaRole(el, { actionable: false }),
-        "aria-label": getAriaLabel$1(el),
-        "aria-roledescription": getAriaRoleDescription$1(el),
+        role: chunkK5KZYY7I_js.getAriaRole(el, { actionable: false }),
+        "aria-label": chunkK5KZYY7I_js.getAriaLabel(el),
+        "aria-roledescription": chunkK5KZYY7I_js.getAriaRoleDescription(el),
         "aria-selected": isSelected ? true : void 0,
         className: "absolute",
         style: {
@@ -14785,7 +14792,7 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
           height: viewHeight,
           ["--pptx-selection-width"]: `${viewWidth}px`,
           ["--pptx-selection-height"]: `${viewHeight}px`,
-          transform: connectorWrapperTransform(el),
+          transform: pptx.connectorWrapperTransform(el),
           transformOrigin: "center",
           background: "transparent",
           border: "none",
@@ -14797,8 +14804,8 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
           ...lineGlow ? { filter: lineGlow } : {}
         },
         children: [
-          textStyleOverrideCss && /* @__PURE__ */ jsx("style", { children: textStyleOverrideCss }),
-          /* @__PURE__ */ jsxs(
+          textStyleOverrideCss && /* @__PURE__ */ jsxRuntime.jsx("style", { children: textStyleOverrideCss }),
+          /* @__PURE__ */ jsxRuntime.jsxs(
             "svg",
             {
               width: svgWidth,
@@ -14807,22 +14814,22 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
               preserveAspectRatio: "none",
               style: { overflow: "visible", pointerEvents: "none" },
               children: [
-                /* @__PURE__ */ jsxs("defs", { children: [
-                  renderConnectorMarker(
+                /* @__PURE__ */ jsxRuntime.jsxs("defs", { children: [
+                  chunkK5KZYY7I_js.renderConnectorMarker(
                     startMarkerId,
                     startArrow,
                     strokePaint,
                     ss?.connectorStartArrowWidth,
                     ss?.connectorStartArrowLength
                   ),
-                  renderConnectorMarker(
+                  chunkK5KZYY7I_js.renderConnectorMarker(
                     endMarkerId,
                     endArrow,
                     strokePaint,
                     ss?.connectorEndArrowWidth,
                     ss?.connectorEndArrowLength
                   ),
-                  lineShadow && /* @__PURE__ */ jsx("filter", { id: `${markerSeed}-line-shadow`, x: "-50%", y: "-50%", width: "200%", height: "200%", children: /* @__PURE__ */ jsx(
+                  lineShadow && /* @__PURE__ */ jsxRuntime.jsx("filter", { id: `${markerSeed}-line-shadow`, x: "-50%", y: "-50%", width: "200%", height: "200%", children: /* @__PURE__ */ jsxRuntime.jsx(
                     "feDropShadow",
                     {
                       dx: ss?.lineShadowOffsetX ?? 2,
@@ -14833,13 +14840,13 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
                     }
                   ) })
                 ] }),
-                isSelected && /* @__PURE__ */ jsx(
+                isSelected && /* @__PURE__ */ jsxRuntime.jsx(
                   "path",
                   {
                     "data-export-ignore": "true",
                     d: pathGeometry.pathData,
                     fill: "none",
-                    stroke: getSelectionOutlineColor(selColor),
+                    stroke: pptx.getSelectionOutlineColor(selColor),
                     strokeWidth: Math.max(strokeWidth, 2) + 6,
                     strokeOpacity: 0.35,
                     strokeLinecap: "round",
@@ -14848,7 +14855,7 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
                     style: { pointerEvents: "none" }
                   }
                 ),
-                !isSelected && showHoverBorder && /* @__PURE__ */ jsx(
+                !isSelected && showHoverBorder && /* @__PURE__ */ jsxRuntime.jsx(
                   "path",
                   {
                     "data-export-ignore": "true",
@@ -14864,7 +14871,7 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
                     style: { pointerEvents: "none" }
                   }
                 ),
-                /* @__PURE__ */ jsx(
+                /* @__PURE__ */ jsxRuntime.jsx(
                   "path",
                   {
                     d: pathGeometry.pathData,
@@ -14879,7 +14886,7 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
                     }
                   }
                 ),
-                compoundOffsets.map((offset, idx) => /* @__PURE__ */ jsx(
+                compoundOffsets.map((offset, idx) => /* @__PURE__ */ jsxRuntime.jsx(
                   "path",
                   {
                     "data-pptx-line": "",
@@ -14897,7 +14904,7 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
                     style: {
                       pointerEvents: "none",
                       // Never under one device pixel on screen (shared `device-pixel-stroke`).
-                      strokeWidth: connectorStrandScreenWidth(compoundWidths, strokeWidth, idx),
+                      strokeWidth: pptx.connectorStrandScreenWidth(compoundWidths, strokeWidth, idx),
                       ...offset !== 0 ? {
                         transform: `translate(0, ${offset}px)`
                       } : snapTransform ? { transform: snapTransform } : {}
@@ -14905,8 +14912,8 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
                   },
                   idx
                 )),
-                isSelected && /* @__PURE__ */ jsxs("g", { "data-export-ignore": "true", children: [
-                  /* @__PURE__ */ jsx(
+                isSelected && /* @__PURE__ */ jsxRuntime.jsxs("g", { "data-export-ignore": "true", children: [
+                  /* @__PURE__ */ jsxRuntime.jsx(
                     "circle",
                     {
                       cx: pathGeometry.startX,
@@ -14918,7 +14925,7 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
                       style: { pointerEvents: "none" }
                     }
                   ),
-                  /* @__PURE__ */ jsx(
+                  /* @__PURE__ */ jsxRuntime.jsx(
                     "circle",
                     {
                       cx: pathGeometry.endX,
@@ -14934,7 +14941,7 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
               ]
             }
           ),
-          connectorTextSegments && /* @__PURE__ */ jsx(
+          connectorTextSegments && /* @__PURE__ */ jsxRuntime.jsx(
             ConnectorTextOverlay,
             {
               connectorText,
@@ -14942,7 +14949,7 @@ var ConnectorElementRendererMemo = /* @__PURE__ */ React19.memo(
               connectorTextStyle
             }
           ),
-          showResizeHandles && /* @__PURE__ */ jsx(
+          showResizeHandles && /* @__PURE__ */ jsxRuntime.jsx(
             ResizeHandles,
             {
               elementId: el.id,
@@ -14972,7 +14979,7 @@ function getElementInteractionProps({
   onActionClick
 }) {
   const hasHoverAction = Boolean(element.actionHover);
-  const highlight = resolveElementHighlightClick(element.actionClick, element.actionHover);
+  const highlight = pptx.resolveElementHighlightClick(element.actionClick, element.actionHover);
   const hoverLeaveStyle = highlight.hover?.leaveStyle;
   return {
     onKeyDown: (event) => {
@@ -15003,36 +15010,36 @@ function getElementInteractionProps({
       if (highlight.click) {
         const target = event.currentTarget;
         const { style, clearStyle, durationMs } = highlight.click;
-        applyHighlightClickStyle(target, style);
+        pptx.applyHighlightClickStyle(target, style);
         window.setTimeout(() => {
-          applyHighlightClickStyle(target, clearStyle);
+          pptx.applyHighlightClickStyle(target, clearStyle);
         }, durationMs);
       }
       onActionClick(element.id, element.actionClick);
     },
     onMouseEnter: (event) => {
       if (highlight.hover) {
-        applyHighlightClickStyle(event.currentTarget, highlight.hover.enterStyle);
+        pptx.applyHighlightClickStyle(event.currentTarget, highlight.hover.enterStyle);
       }
       if (isPresentationPassive && element.actionHover && onActionClick && (element.actionHover.url || element.actionHover.targetSlideIndex !== void 0)) {
         onActionClick(element.id, element.actionHover);
       }
     },
     onMouseLeave: hasHoverAction && hoverLeaveStyle ? (event) => {
-      applyHighlightClickStyle(event.currentTarget, hoverLeaveStyle);
+      pptx.applyHighlightClickStyle(event.currentTarget, hoverLeaveStyle);
     } : void 0,
     title: canInteract && element.actionClick ? void 0 : element.actionClick?.tooltip || element.actionHover?.tooltip || void 0
   };
 }
 function renderDagDuotoneFilterForElement(el) {
-  if (!hasDagDuotoneEffect(el)) {
+  if (!chunkK5KZYY7I_js.hasDagDuotoneEffect(el)) {
     return null;
   }
   const duotone = el.shapeStyle?.dagDuotone;
   if (!duotone) {
     return null;
   }
-  return renderDagDuotoneSvgFilter(el.id, duotone.color1, duotone.color2);
+  return chunkK5KZYY7I_js.renderDagDuotoneSvgFilter(el.id, duotone.color1, duotone.color2);
 }
 function getContainerStyle({
   el,
@@ -15046,24 +15053,24 @@ function getContainerStyle({
   templateEditing,
   edgeBleed
 }) {
-  const ss = hasShapeProperties(el) ? el.shapeStyle : void 0;
+  const ss = pptx$1.hasShapeProperties(el) ? el.shapeStyle : void 0;
   const isPicture = el.type === "picture" || el.type === "image";
   const blurGrowVisible = Boolean(
     ss?.blurGrow && typeof ss.blurRadius === "number" && ss.blurRadius > 0
   );
   const overflowValue = has3DExtrusion || blurGrowVisible || isPicture ? "visible" : isImg || el.type === "media" ? "hidden" : void 0;
-  const painted = paintedElementSize(el);
-  const fs = MEDIA_FULLSCREEN_OVERLAY_STYLE;
-  const heightStyle = isFullscreenMedia ? { height: fs.height } : el.type === "table" ? elementContainerHeightStyle(el, painted.height) : { height: painted.height };
+  const painted = pptx.paintedElementSize(el);
+  const fs = pptx.MEDIA_FULLSCREEN_OVERLAY_STYLE;
+  const heightStyle = isFullscreenMedia ? { height: fs.height } : el.type === "table" ? pptx.elementContainerHeightStyle(el, painted.height) : { height: painted.height };
   const style = {
     left: isFullscreenMedia ? fs.left : el.x,
     top: isFullscreenMedia ? fs.top : el.y,
     width: isFullscreenMedia ? fs.width : painted.width,
     ...heightStyle,
-    transform: isFullscreenMedia ? fs.transform : getElementTransform(el),
+    transform: isFullscreenMedia ? fs.transform : chunkK5KZYY7I_js.getElementTransform(el),
     transformOrigin: "center",
     overflow: overflowValue,
-    clipPath: isPicture ? void 0 : isImg && !has3DExtrusion ? getCropShapeClipPath(el) : void 0,
+    clipPath: isPicture ? void 0 : isImg && !has3DExtrusion ? chunkK5KZYY7I_js.getCropShapeClipPath(el) : void 0,
     zIndex: isFullscreenMedia ? fs.zIndex : zIndex,
     visibility: animationState?.visible === false ? "hidden" : "visible",
     animation: animationState?.cssAnimation,
@@ -15086,7 +15093,7 @@ function getContainerStyle({
     // bindings multiply the two; React spread the shape style over its own
     // `opacity` key, so a half-transparent element carrying a DAG alpha
     // rendered at the DAG's alpha alone.
-    opacity: getAnimationOpacity(
+    opacity: pptx.getAnimationOpacity(
       animationState,
       typeof shapeVisualStyle.opacity === "number" ? (opacity ?? 1) * shapeVisualStyle.opacity : opacity
     ),
@@ -15098,7 +15105,7 @@ function getContainerStyle({
   };
   return {
     ...style,
-    ...abuttingEdgeBleedStyle(
+    ...pptx.abuttingEdgeBleedStyle(
       el,
       edgeBleed,
       style
@@ -15106,21 +15113,21 @@ function getContainerStyle({
   };
 }
 function shapeParams(element) {
-  const style = hasShapeProperties(element) ? element.shapeStyle : void 0;
-  const strokeWidth = paintedStrokeWidth(style);
-  const strokeColor = normalizeHexColor(style?.strokeColor, DEFAULT_STROKE_COLOR);
-  const fillColor = normalizeHexColor(style?.fillColor, DEFAULT_FILL_COLOR);
-  const hasFill = style?.fillColor !== void 0 && style.fillColor !== "transparent" || Boolean(buildCssGradientFromShapeStyle(style) || style?.fillGradient) || style?.fillMode === "pattern" && Boolean(style.fillPatternPreset);
+  const style = pptx$1.hasShapeProperties(element) ? element.shapeStyle : void 0;
+  const strokeWidth = pptx.paintedStrokeWidth(style);
+  const strokeColor = chunkK5KZYY7I_js.normalizeHexColor(style?.strokeColor, chunkK5KZYY7I_js.DEFAULT_STROKE_COLOR);
+  const fillColor = chunkK5KZYY7I_js.normalizeHexColor(style?.fillColor, chunkK5KZYY7I_js.DEFAULT_FILL_COLOR);
+  const hasFill = style?.fillColor !== void 0 && style.fillColor !== "transparent" || Boolean(chunkK5KZYY7I_js.buildCssGradientFromShapeStyle(style) || style?.fillGradient) || style?.fillMode === "pattern" && Boolean(style.fillPatternPreset);
   return { hf: hasFill, fc: fillColor, sw: strokeWidth, sc: strokeColor };
 }
-var Extrusion3DOverlayMemo = /* @__PURE__ */ React19.memo(
+var Extrusion3DOverlayMemo = /* @__PURE__ */ React19__default.default.memo(
   // oxlint-disable-next-line prefer-arrow-callback -- named fn gives the memo component its displayName
   function Extrusion3DOverlayInner({ data }) {
     if (!data.hasExtrusion || data.panels.length === 0) {
       return null;
     }
-    return /* @__PURE__ */ jsxs("div", { className: "extrusion-3d-wrapper", style: data.wrapperStyle, "aria-hidden": "true", children: [
-      data.panels.map((panel) => /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "extrusion-3d-wrapper", style: data.wrapperStyle, "aria-hidden": "true", children: [
+      data.panels.map((panel) => /* @__PURE__ */ jsxRuntime.jsx(
         "div",
         {
           className: `extrusion-3d-panel extrusion-3d-panel--${panel.side}`,
@@ -15128,7 +15135,7 @@ var Extrusion3DOverlayMemo = /* @__PURE__ */ React19.memo(
         },
         panel.side
       )),
-      data.materialOverlay && /* @__PURE__ */ jsx(
+      data.materialOverlay && /* @__PURE__ */ jsxRuntime.jsx(
         "div",
         {
           className: "extrusion-3d-material-overlay",
@@ -15160,7 +15167,7 @@ function getScopedElementHandlers(elementId, options) {
   const smartArtUpdateHandler = options.onUpdateSmartArtElement ? (
     // The SmartArt and chart renderers build `updates` from the element as drawn, linked
     // content withheld; what the edit kept goes back to the model's own data.
-    (updates) => options.onUpdateSmartArtElement?.(elementId, restoreLinkedContent(updates))
+    (updates) => options.onUpdateSmartArtElement?.(elementId, pptx.restoreLinkedContent(updates))
   ) : void 0;
   return {
     cellSelectHandler,
@@ -15172,19 +15179,19 @@ function getScopedElementHandlers(elementId, options) {
 }
 function renderOutlinePaint(paint) {
   if (paint.kind === "pattern") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "pattern",
       {
         id: paint.id,
         width: paint.width,
         height: paint.height,
         patternUnits: "userSpaceOnUse",
-        children: /* @__PURE__ */ jsx("image", { href: paint.href, width: paint.width, height: paint.height })
+        children: /* @__PURE__ */ jsxRuntime.jsx("image", { href: paint.href, width: paint.width, height: paint.height })
       }
     );
   }
   if (paint.kind === "rectPath") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "pattern",
       {
         id: paint.id,
@@ -15192,11 +15199,11 @@ function renderOutlinePaint(paint) {
         patternContentUnits: "objectBoundingBox",
         width: 1,
         height: 1,
-        children: /* @__PURE__ */ jsx("image", { href: paint.href, x: 0, y: 0, width: 1, height: 1, preserveAspectRatio: "none" })
+        children: /* @__PURE__ */ jsxRuntime.jsx("image", { href: paint.href, x: 0, y: 0, width: 1, height: 1, preserveAspectRatio: "none" })
       }
     );
   }
-  const stops = paint.stops.map((stop, idx) => /* @__PURE__ */ jsx(
+  const stops = paint.stops.map((stop, idx) => /* @__PURE__ */ jsxRuntime.jsx(
     "stop",
     {
       offset: stop.offset,
@@ -15206,9 +15213,9 @@ function renderOutlinePaint(paint) {
     idx
   ));
   if (paint.kind === "radial") {
-    return /* @__PURE__ */ jsx("radialGradient", { id: paint.id, cx: paint.cx, cy: paint.cy, r: paint.r, children: stops });
+    return /* @__PURE__ */ jsxRuntime.jsx("radialGradient", { id: paint.id, cx: paint.cx, cy: paint.cy, r: paint.r, children: stops });
   }
-  return /* @__PURE__ */ jsx("linearGradient", { id: paint.id, x1: paint.x1, y1: paint.y1, x2: paint.x2, y2: paint.y2, children: stops });
+  return /* @__PURE__ */ jsxRuntime.jsx("linearGradient", { id: paint.id, x1: paint.x1, y1: paint.y1, x2: paint.x2, y2: paint.y2, children: stops });
 }
 function ShapeEffectOverlay({
   element,
@@ -15216,29 +15223,29 @@ function ShapeEffectOverlay({
   animatesStroke = false,
   suppressReflection = false
 }) {
-  const fx = getComputedEffectStyle(element);
+  const fx = pptx.getComputedEffectStyle(element);
   const overlay = fx.fillOverlay;
   const reflection = suppressReflection ? void 0 : fx.reflection;
-  const softEdge = getShapeEffectFilterDefs(element);
-  const bevelLightingFilter = getBevelLightingSvgFilter(element);
-  const strokeOutline = buildStrokeOutline(element);
-  const hollowHit = buildHollowHitOutline(element);
-  const fillLayer = getSilhouetteFillLayer(element);
-  const overlayFill = buildSubpathFillOverlay(element);
-  const subpathFill = overlayFill?.silhouette && (rendersCustomVectorPath(element) || rendersWedgeCalloutVector(element)) ? void 0 : overlayFill;
+  const softEdge = pptx.getShapeEffectFilterDefs(element);
+  const bevelLightingFilter = pptx.getBevelLightingSvgFilter(element);
+  const strokeOutline = pptx.buildStrokeOutline(element);
+  const hollowHit = pptx.buildHollowHitOutline(element);
+  const fillLayer = pptx.getSilhouetteFillLayer(element);
+  const overlayFill = pptx.buildSubpathFillOverlay(element);
+  const subpathFill = overlayFill?.silhouette && (chunkK5KZYY7I_js.rendersCustomVectorPath(element) || chunkK5KZYY7I_js.rendersWedgeCalloutVector(element)) ? void 0 : overlayFill;
   if (!overlay && !softEdge && !bevelLightingFilter && !strokeOutline && !hollowHit && !subpathFill && !fillLayer && !reflection) {
     return null;
   }
   const fillOverlayStyle = overlay ? {
     position: "absolute",
     inset: 0,
-    ...isImageLikeElement(element) ? getImageSurfaceMaskStyle(element) : {},
+    ...pptx$1.isImageLikeElement(element) ? chunkK5KZYY7I_js.getImageSurfaceMaskStyle(element) : {},
     background: overlay.color,
     mixBlendMode: overlay.blendMode,
     pointerEvents: "none"
   } : void 0;
-  return /* @__PURE__ */ jsxs(Fragment, { children: [
-    fillLayer ? /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
+    fillLayer ? /* @__PURE__ */ jsxRuntime.jsx(
       "div",
       {
         className: "pptx-react-silhouette-fill",
@@ -15246,7 +15253,7 @@ function ShapeEffectOverlay({
         style: fillLayer.style
       }
     ) : null,
-    subpathFill ? /* @__PURE__ */ jsx(
+    subpathFill ? /* @__PURE__ */ jsxRuntime.jsx(
       "svg",
       {
         className: "pptx-react-subpath-fill",
@@ -15260,7 +15267,7 @@ function ShapeEffectOverlay({
           width: "100%",
           height: "100%"
         },
-        children: subpathFill.paints.map((paint, idx) => /* @__PURE__ */ jsx(
+        children: subpathFill.paints.map((paint, idx) => /* @__PURE__ */ jsxRuntime.jsx(
           "path",
           {
             d: paint.d,
@@ -15271,7 +15278,7 @@ function ShapeEffectOverlay({
         ))
       }
     ) : null,
-    softEdge ? /* @__PURE__ */ jsx(
+    softEdge ? /* @__PURE__ */ jsxRuntime.jsx(
       "svg",
       {
         width: 0,
@@ -15283,10 +15290,10 @@ function ShapeEffectOverlay({
           height: 0,
           overflow: "hidden"
         },
-        children: /* @__PURE__ */ jsx("defs", { dangerouslySetInnerHTML: { __html: softEdge.filterMarkup } })
+        children: /* @__PURE__ */ jsxRuntime.jsx("defs", { dangerouslySetInnerHTML: { __html: softEdge.filterMarkup } })
       }
     ) : null,
-    bevelLightingFilter ? /* @__PURE__ */ jsx(
+    bevelLightingFilter ? /* @__PURE__ */ jsxRuntime.jsx(
       "svg",
       {
         width: 0,
@@ -15298,17 +15305,17 @@ function ShapeEffectOverlay({
           height: 0,
           overflow: "hidden"
         },
-        children: /* @__PURE__ */ jsx("defs", { dangerouslySetInnerHTML: { __html: bevelLightingFilter.filterMarkup } })
+        children: /* @__PURE__ */ jsxRuntime.jsx("defs", { dangerouslySetInnerHTML: { __html: bevelLightingFilter.filterMarkup } })
       }
     ) : null,
-    fillOverlayStyle ? /* @__PURE__ */ jsx("div", { className: "pptx-react-fill-overlay", "aria-hidden": "true", style: fillOverlayStyle }) : null,
-    strokeOutline ? /* @__PURE__ */ jsxs(
+    fillOverlayStyle ? /* @__PURE__ */ jsxRuntime.jsx("div", { className: "pptx-react-fill-overlay", "aria-hidden": "true", style: fillOverlayStyle }) : null,
+    strokeOutline ? /* @__PURE__ */ jsxRuntime.jsxs(
       "svg",
       {
         className: "pptx-react-gradient-outline",
         "data-pptx-outline": "",
         "aria-hidden": "true",
-        viewBox: strokeOutlineViewBox(element),
+        viewBox: pptx.strokeOutlineViewBox(element),
         preserveAspectRatio: "none",
         style: {
           position: "absolute",
@@ -15321,9 +15328,9 @@ function ShapeEffectOverlay({
           pointerEvents: "none"
         },
         children: [
-          strokeOutline.paint ? /* @__PURE__ */ jsx("defs", { children: renderOutlinePaint(strokeOutline.paint) }) : null,
-          strokeOutline.markers && /* @__PURE__ */ jsx("defs", { dangerouslySetInnerHTML: { __html: strokeOutline.markers.markup } }),
-          strokeOutline.strands.map((strand, idx) => /* @__PURE__ */ jsx(
+          strokeOutline.paint ? /* @__PURE__ */ jsxRuntime.jsx("defs", { children: renderOutlinePaint(strokeOutline.paint) }) : null,
+          strokeOutline.markers && /* @__PURE__ */ jsxRuntime.jsx("defs", { dangerouslySetInnerHTML: { __html: strokeOutline.markers.markup } }),
+          strokeOutline.strands.map((strand, idx) => /* @__PURE__ */ jsxRuntime.jsx(
             "path",
             {
               d: strand.d ?? strokeOutline.d,
@@ -15346,12 +15353,12 @@ function ShapeEffectOverlay({
         ]
       }
     ) : null,
-    hollowHit?.textCss ? /* @__PURE__ */ jsx("style", { children: hollowHit.textCss }) : null,
-    hollowHit ? /* @__PURE__ */ jsx(
+    hollowHit?.textCss ? /* @__PURE__ */ jsxRuntime.jsx("style", { children: hollowHit.textCss }) : null,
+    hollowHit ? /* @__PURE__ */ jsxRuntime.jsx(
       "svg",
       {
         "aria-hidden": "true",
-        viewBox: strokeOutlineViewBox(element),
+        viewBox: pptx.strokeOutlineViewBox(element),
         preserveAspectRatio: "none",
         style: {
           position: "absolute",
@@ -15363,7 +15370,7 @@ function ShapeEffectOverlay({
           overflow: "visible",
           pointerEvents: "none"
         },
-        children: /* @__PURE__ */ jsx(
+        children: /* @__PURE__ */ jsxRuntime.jsx(
           "path",
           {
             d: hollowHit.d,
@@ -15375,31 +15382,31 @@ function ShapeEffectOverlay({
         )
       }
     ) : null,
-    reflection ? /* @__PURE__ */ jsx(
+    reflection ? /* @__PURE__ */ jsxRuntime.jsx(
       "div",
       {
         className: "pptx-react-reflection",
         "aria-hidden": "true",
         style: reflection,
-        children: /* @__PURE__ */ jsx(StaticElementRenderer, { element, positioned: false, suppressReflection: true })
+        children: /* @__PURE__ */ jsxRuntime.jsx(StaticElementRenderer, { element, positioned: false, suppressReflection: true })
       }
     ) : null
   ] });
 }
-var ElementRenderer = /* @__PURE__ */ React19.memo(
+var ElementRenderer = /* @__PURE__ */ React19__default.default.memo(
   // oxlint-disable-next-line prefer-arrow-callback -- named fn gives the memo component its displayName
   function ElementRendererInner(props) {
     const element = useLinkedContentView(props.element);
     const activeSlide = useLinkedContentView(props.activeSlide);
     const allSlides = useLinkedContentView(props.allSlides);
     const tableStyleContext = useLinkedContentView(props.tableStyleContext);
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       ElementErrorBoundary,
       {
         element: props.element,
         slideId: props.activeSlide?.id,
         onElementRenderError: props.onElementRenderError,
-        children: /* @__PURE__ */ jsx(
+        children: /* @__PURE__ */ jsxRuntime.jsx(
           ElementRendererImpl,
           {
             ...props,
@@ -15414,7 +15421,7 @@ var ElementRenderer = /* @__PURE__ */ React19.memo(
     );
   }
 );
-var ElementRendererImpl = /* @__PURE__ */ React19.memo(
+var ElementRendererImpl = /* @__PURE__ */ React19__default.default.memo(
   // oxlint-disable-next-line prefer-arrow-callback -- keep the implementation named in React stacks
   function ElementRendererImpl2({
     element: el,
@@ -15461,7 +15468,7 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
     fieldContext,
     tableStyleContext
   }) {
-    probeElementRenderFault(el);
+    pptx.probeElementRenderFault(el);
     const {
       cellSelectHandler,
       cellCommitHandler,
@@ -15477,14 +15484,14 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
     });
     const chartUpdateHandler = smartArtUpdateHandler;
     const { hf, fc, sw, sc } = shapeParams(el);
-    const allow = resolveElementInteractivity(el);
-    const backgroundAnimationState = getBackgroundAnimationState(el, presentationElementStates);
-    const effectPlacement = getShapeEffectLayerPlacement(el);
+    const allow = pptx.resolveElementInteractivity(el);
+    const backgroundAnimationState = pptx.getBackgroundAnimationState(el, presentationElementStates);
+    const effectPlacement = pptx.getShapeEffectLayerPlacement(el);
     const visualAnimationState = backgroundAnimationState ?? animationState;
-    const isTxt = isEditableTextElement(el) && allow.textEditable;
-    const txtSE = hasTextProperties(el) ? el.textStyle : void 0;
-    const textStyleOverrideCss = buildTextStyleOverrideCss(el.id, visualAnimationState?.textStyle);
-    const ss = getShapeVisualStyle(
+    const isTxt = chunkK5KZYY7I_js.isEditableTextElement(el) && allow.textEditable;
+    const txtSE = pptx$1.hasTextProperties(el) ? el.textStyle : void 0;
+    const textStyleOverrideCss = pptx.buildTextStyleOverrideCss(el.id, visualAnimationState?.textStyle);
+    const ss = chunkK5KZYY7I_js.getShapeVisualStyle(
       el,
       hf,
       fc,
@@ -15493,9 +15500,9 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
       visualAnimationState?.animatesFill,
       visualAnimationState?.animatesStroke
     );
-    const ts = getTextStyleForElement(el, DEFAULT_TEXT_COLOR);
+    const ts = chunkK5KZYY7I_js.getTextStyleForElement(el, chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR);
     const isImg = el.type === "picture" || el.type === "image";
-    const vs = renderVectorShape(
+    const vs = chunkK5KZYY7I_js.renderVectorShape(
       el,
       isImg ? false : hf,
       fc,
@@ -15505,22 +15512,22 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
       visualAnimationState?.animatesStroke
     );
     const isModel3D = el.type === "model3d";
-    const isConn = isConnectorOrLineElement(el);
-    const shapeStyle3d = hasShapeProperties(el) ? el.shapeStyle : void 0;
-    const extrusionData = useMemo(
-      () => build3DExtrusionData(shapeStyle3d?.shape3d, shapeStyle3d?.scene3d, fc, el.width, el.height),
+    const isConn = chunkK5KZYY7I_js.isConnectorOrLineElement(el);
+    const shapeStyle3d = pptx$1.hasShapeProperties(el) ? el.shapeStyle : void 0;
+    const extrusionData = React19.useMemo(
+      () => chunkK5KZYY7I_js.build3DExtrusionData(shapeStyle3d?.shape3d, shapeStyle3d?.scene3d, fc, el.width, el.height),
       [shapeStyle3d?.shape3d, shapeStyle3d?.scene3d, fc, el.width, el.height]
     );
     const actionAffordance = useActionAffordance(el, canInteract);
-    const [isMediaPlaying, setIsMediaPlaying] = useState(false);
-    const handleMediaPlayStateChange = useCallback((playing) => {
+    const [isMediaPlaying, setIsMediaPlaying] = React19.useState(false);
+    const handleMediaPlayStateChange = React19.useCallback((playing) => {
       setIsMediaPlaying(playing);
     }, []);
-    if (!isElementRendered(el)) {
+    if (!pptx.isElementRendered(el)) {
       return null;
     }
     if (isConn) {
-      return /* @__PURE__ */ jsx(
+      return /* @__PURE__ */ jsxRuntime.jsx(
         ConnectorElementRenderer,
         {
           el,
@@ -15545,7 +15552,7 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
     const canEditChart = effectiveCanInteract;
     const hasAction = Boolean(el.actionClick && onActionClick);
     const isZoom = el.type === "zoom" && Boolean(onZoomClick);
-    const aria = resolveElementAriaAttributes(el, {
+    const aria = pptx.resolveElementAriaAttributes(el, {
       hasActionHandler: Boolean(onActionClick),
       hasHyperlinkHandler: Boolean(onHyperlinkClick),
       hasZoomHandler: Boolean(onZoomClick)
@@ -15554,14 +15561,14 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
     const selB = isSelected ? `outline-1 -outline-offset-1 outline-${selClr} ring-2 ring-${selClr}/50` : showHoverBorder ? "outline-1 -outline-offset-1 outline-transparent hover:outline-primary/40" : "";
     const cur = effectiveIsInlineEditing ? "cursor-text" : effectiveCanInteract ? !allow.movable ? "cursor-default" : "cursor-move" : hasAction || isZoom ? "cursor-pointer" : "";
     const isPresentationPassive = presenting === true;
-    const isFullscreenMedia = el.type === "media" && isMediaFullscreenActive({
+    const isFullscreenMedia = el.type === "media" && pptx.isMediaFullscreenActive({
       fullScreen: el.fullScreen,
       presenting: isPresentationPassive,
       playing: isMediaPlaying
     });
-    const hitTargetStyle = shouldRenderHitTarget(effectiveCanInteract, isPresentationPassive) ? elementHitTargetStyle(el) : void 0;
+    const hitTargetStyle = pptx.shouldRenderHitTarget(effectiveCanInteract, isPresentationPassive) ? pptx.elementHitTargetStyle(el) : void 0;
     const isFocusable = effectiveCanInteract || isActionable;
-    const backgroundLayerStyle = backgroundAnimationState ? getShapeEffectAnimationLayerStyle(el, ss, backgroundAnimationState) : void 0;
+    const backgroundLayerStyle = backgroundAnimationState ? pptx.getShapeEffectAnimationLayerStyle(el, ss, backgroundAnimationState) : void 0;
     const containerStyle = getContainerStyle({
       el,
       isFullscreenMedia,
@@ -15584,7 +15591,7 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
       onInlineEditCancel,
       onActionClick
     });
-    return /* @__PURE__ */ jsxs(
+    return /* @__PURE__ */ jsxRuntime.jsxs(
       "div",
       {
         "data-pptx-element": "true",
@@ -15600,7 +15607,7 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
         "aria-hidden": aria.hidden ? true : void 0,
         "aria-selected": isSelected ? true : void 0,
         tabIndex: isFocusable ? 0 : -1,
-        className: cn(
+        className: chunkK5KZYY7I_js.cn(
           "absolute",
           "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500",
           cur,
@@ -15610,7 +15617,7 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
           // inside inert scenery - an inline `pointer-events: none` on the
           // group could never do that, and React was the one binding that
           // wrote it. Off the show stage the inline rule still applies.
-          inlineElementPointerEvents({
+          pptx.inlineElementPointerEvents({
             interactive: effectiveCanInteract || isActionable,
             presenting: presenting === true
           }) === "none" ? "pointer-events-none" : "",
@@ -15618,17 +15625,17 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
           // outline only, so its interior must not swallow clicks meant for what it
           // is drawn over. ShapeEffectOverlay paints a transparent
           // pointer-events:stroke band that opts the outline back in.
-          passesClicksThroughBox(el) ? "pointer-events-none" : "",
+          pptx.passesClicksThroughBox(el) ? "pointer-events-none" : "",
           isFullscreenMedia ? "pointer-events-auto" : "",
           selB,
           // Shared class the tooltip's `:hover` rule keys off (see
           // `ACTION_AFFORDANCE_CSS`), replacing React's Tailwind `group/link`
           // so the four non-Tailwind bindings reveal it the same way.
-          actionAffordance.showLinkTooltip && LINK_TOOLTIP_HOST_CLASS
+          actionAffordance.showLinkTooltip && pptx.LINK_TOOLTIP_HOST_CLASS
         ),
         style: {
           // The table style's drop shadow (Themed Style 1/2) sits on the clipping frame.
-          ...el.type === "table" ? tableFrameCss(el.tableData, {
+          ...el.type === "table" ? pptx.tableFrameCss(el.tableData, {
             tableStyleMap: tableStyleContext?.tableStyleMap,
             colorScheme: tableStyleContext?.theme?.colorScheme,
             fontScheme: tableStyleContext?.theme?.fontScheme,
@@ -15640,8 +15647,8 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
         ...interactionProps,
         children: [
           renderDagDuotoneFilterForElement(el),
-          textStyleOverrideCss && /* @__PURE__ */ jsx("style", { children: textStyleOverrideCss }),
-          hitTargetStyle && /* @__PURE__ */ jsx(
+          textStyleOverrideCss && /* @__PURE__ */ jsxRuntime.jsx("style", { children: textStyleOverrideCss }),
+          hitTargetStyle && /* @__PURE__ */ jsxRuntime.jsx(
             "div",
             {
               "aria-hidden": "true",
@@ -15649,8 +15656,8 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
               style: hitTargetStyle
             }
           ),
-          backgroundAnimationState && effectPlacement.beforeBody ? /* @__PURE__ */ jsxs("div", { "data-pptx-animation-layer": "background", style: backgroundLayerStyle, children: [
-            /* @__PURE__ */ jsx(
+          backgroundAnimationState && effectPlacement.beforeBody ? /* @__PURE__ */ jsxRuntime.jsxs("div", { "data-pptx-animation-layer": "background", style: backgroundLayerStyle, children: [
+            /* @__PURE__ */ jsxRuntime.jsx(
               ShapeEffectOverlay,
               {
                 element: el,
@@ -15658,10 +15665,10 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
                 animatesStroke: visualAnimationState?.animatesStroke
               }
             ),
-            extrusionData.hasExtrusion && /* @__PURE__ */ jsx(Extrusion3DOverlay, { data: extrusionData }),
+            extrusionData.hasExtrusion && /* @__PURE__ */ jsxRuntime.jsx(Extrusion3DOverlay, { data: extrusionData }),
             isImg ? null : vs
-          ] }) : /* @__PURE__ */ jsxs(Fragment, { children: [
-            effectPlacement.beforeBody && /* @__PURE__ */ jsx(
+          ] }) : /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
+            effectPlacement.beforeBody && /* @__PURE__ */ jsxRuntime.jsx(
               ShapeEffectOverlay,
               {
                 element: el,
@@ -15669,7 +15676,7 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
                 animatesStroke: visualAnimationState?.animatesStroke
               }
             ),
-            extrusionData.hasExtrusion && /* @__PURE__ */ jsx(Extrusion3DOverlay, { data: extrusionData })
+            extrusionData.hasExtrusion && /* @__PURE__ */ jsxRuntime.jsx(Extrusion3DOverlay, { data: extrusionData })
           ] }),
           renderBody({
             el,
@@ -15680,9 +15687,9 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
             txtSE,
             txtS: ts,
             vecShape: backgroundAnimationState && !isImg ? null : vs,
-            imgStyle: getImageRenderStyle(el),
-            imgFilter: getImageEffectsFilter(el),
-            imgOpacity: getImageEffectsOpacity(el),
+            imgStyle: chunkK5KZYY7I_js.getImageRenderStyle(el),
+            imgFilter: chunkK5KZYY7I_js.getImageEffectsFilter(el),
+            imgOpacity: chunkK5KZYY7I_js.getImageEffectsOpacity(el),
             imgAlt: imageAltText,
             isTxtEl: isTxt,
             media: mediaDataUrls,
@@ -15690,7 +15697,7 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
             isSel: isSelected,
             doInk,
             doGrp,
-            renderGroupChild: (child, index) => /* @__PURE__ */ jsx(
+            renderGroupChild: (child, index) => /* @__PURE__ */ jsxRuntime.jsx(
               StaticElementRenderer,
               {
                 element: child,
@@ -15701,7 +15708,7 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
                 zIndex: index,
                 animation: presentationElementStates?.get(child.id)?.cssAnimation,
                 exposeElementId: true,
-                parentGroupFill: getGroupChildParentFill(el),
+                parentGroupFill: pptx.getGroupChildParentFill(el),
                 onActionClick: el.actionClick ? void 0 : onActionClick,
                 actionRequiresModifier: effectiveCanInteract
               },
@@ -15735,12 +15742,12 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
             onUpdateChartElement: chartUpdateHandler,
             onFormatText
           }),
-          effectPlacement.afterBody && /* @__PURE__ */ jsx(
+          effectPlacement.afterBody && /* @__PURE__ */ jsxRuntime.jsx(
             "div",
             {
               "data-pptx-animation-layer": backgroundAnimationState ? "background" : void 0,
               style: backgroundLayerStyle ?? { display: "contents" },
-              children: /* @__PURE__ */ jsx(
+              children: /* @__PURE__ */ jsxRuntime.jsx(
                 ShapeEffectOverlay,
                 {
                   element: el,
@@ -15750,29 +15757,29 @@ var ElementRendererImpl = /* @__PURE__ */ React19.memo(
               )
             }
           ),
-          /* @__PURE__ */ jsx(ActionAffordances, { affordance: actionAffordance })
+          /* @__PURE__ */ jsxRuntime.jsx(ActionAffordances, { affordance: actionAffordance })
         ]
       }
     );
   }
 );
 function renderPressureStroke(circles, color, opacity, blendMode, keyPrefix) {
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "g",
     {
       opacity,
       style: blendMode === "multiply" ? { mixBlendMode: "multiply" } : void 0,
-      children: circles.map((c, j) => /* @__PURE__ */ jsx("circle", { cx: c.cx, cy: c.cy, r: c.r, fill: color }, `${keyPrefix}-pc-${j}`))
+      children: circles.map((c, j) => /* @__PURE__ */ jsxRuntime.jsx("circle", { cx: c.cx, cy: c.cy, r: c.r, fill: color }, `${keyPrefix}-pc-${j}`))
     }
   );
 }
 function renderNibMarkStroke(marks, color, opacity, blendMode, keyPrefix) {
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "g",
     {
       opacity,
       style: blendMode === "multiply" ? { mixBlendMode: "multiply" } : void 0,
-      children: marks.map((m, j) => /* @__PURE__ */ jsx(
+      children: marks.map((m, j) => /* @__PURE__ */ jsxRuntime.jsx(
         "ellipse",
         {
           cx: m.cx,
@@ -15789,16 +15796,16 @@ function renderNibMarkStroke(marks, color, opacity, blendMode, keyPrefix) {
 }
 function renderStrokeView(view, pressureSensitive, replayStyle, key) {
   if (view.nibMarks) {
-    return /* @__PURE__ */ jsx("g", { children: renderNibMarkStroke(view.nibMarks, view.color, view.opacity, view.blendMode, key) }, key);
+    return /* @__PURE__ */ jsxRuntime.jsx("g", { children: renderNibMarkStroke(view.nibMarks, view.color, view.opacity, view.blendMode, key) }, key);
   }
   if (pressureSensitive && view.circles) {
-    return /* @__PURE__ */ jsx("g", { children: renderPressureStroke(view.circles, view.color, view.opacity, view.blendMode, key) }, key);
+    return /* @__PURE__ */ jsxRuntime.jsx("g", { children: renderPressureStroke(view.circles, view.color, view.opacity, view.blendMode, key) }, key);
   }
   const style = {
     ...replayStyle ? { animation: replayStyle.animation, "--ink-path-length": replayStyle.pathLength } : {},
     ...view.blendMode === "multiply" ? { mixBlendMode: "multiply" } : {}
   };
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "path",
     {
       d: view.d,
@@ -15820,18 +15827,18 @@ function renderStrokeView(view, pressureSensitive, replayStyle, key) {
 }
 function renderInk(el, options) {
   const replay = options?.replay ?? false;
-  const strokes = buildInkGroupStrokes(el, { color: "#000", width: 3 });
+  const strokes = chunkK5KZYY7I_js.buildInkGroupStrokes(el, { color: "#000", width: 3 });
   const hasVariableStroke = strokes.some((s) => s.circles || s.nibMarks);
   const pressureSensitive = options?.pressureSensitive ?? hasVariableStroke;
-  const replayStyles = replay ? getInkReplayStyles(el, options?.replayConfig) : null;
-  return /* @__PURE__ */ jsxs(
+  const replayStyles = replay ? chunkK5KZYY7I_js.getInkReplayStyles(el, options?.replayConfig) : null;
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "svg",
     {
       className: "w-full h-full pointer-events-none",
       viewBox: `0 0 ${Math.max(el.width, 1)} ${Math.max(el.height, 1)}`,
       preserveAspectRatio: "none",
       children: [
-        replay && /* @__PURE__ */ jsx("style", { children: INK_REPLAY_KEYFRAMES }),
+        replay && /* @__PURE__ */ jsxRuntime.jsx("style", { children: chunkK5KZYY7I_js.INK_REPLAY_KEYFRAMES }),
         strokes.map(
           (s, i) => renderStrokeView(s, pressureSensitive, replayStyles?.[i], `${el.id}-ink-${i}`)
         )
@@ -15840,10 +15847,10 @@ function renderInk(el, options) {
   );
 }
 function renderGroup(children, parentGroupFill) {
-  return /* @__PURE__ */ jsx("div", { className: "relative w-full h-full pointer-events-none", children: filterRenderedElements(children).map((c, childIndex) => {
+  return /* @__PURE__ */ jsxRuntime.jsx("div", { className: "relative w-full h-full pointer-events-none", children: pptx.filterRenderedElements(children).map((c, childIndex) => {
     const { hf, fc, sw, sc } = shapeParams(c);
-    const baseSs = getShapeVisualStyle(c, hf, fc, sw, sc);
-    const inheritedFill = resolveGroupChildFill(c, parentGroupFill);
+    const baseSs = chunkK5KZYY7I_js.getShapeVisualStyle(c, hf, fc, sw, sc);
+    const inheritedFill = pptx.resolveGroupChildFill(c, parentGroupFill);
     const ss = inheritedFill ? {
       ...baseSs,
       backgroundColor: inheritedFill.backgroundColor,
@@ -15854,10 +15861,10 @@ function renderGroup(children, parentGroupFill) {
     } : baseSs;
     const isI = c.type === "picture" || c.type === "image";
     const src = isI ? imgSrc(c) : void 0;
-    const vs = renderVectorShape(c, isI ? false : hf, fc, sw, sc);
-    const ts = getTextStyleForElement(c, DEFAULT_TEXT_COLOR);
-    const isTxt = isEditableTextElement(c);
-    return /* @__PURE__ */ jsxs(
+    const vs = chunkK5KZYY7I_js.renderVectorShape(c, isI ? false : hf, fc, sw, sc);
+    const ts = chunkK5KZYY7I_js.getTextStyleForElement(c, chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR);
+    const isTxt = chunkK5KZYY7I_js.isEditableTextElement(c);
+    return /* @__PURE__ */ jsxRuntime.jsxs(
       "div",
       {
         "data-element-id": c.id,
@@ -15865,9 +15872,9 @@ function renderGroup(children, parentGroupFill) {
         style: {
           left: c.x,
           top: c.y,
-          width: Math.max(c.width, MIN_ELEMENT_SIZE),
-          height: Math.max(c.height, MIN_ELEMENT_SIZE),
-          transform: getElementTransform(c),
+          width: Math.max(c.width, chunkK5KZYY7I_js.MIN_ELEMENT_SIZE),
+          height: Math.max(c.height, chunkK5KZYY7I_js.MIN_ELEMENT_SIZE),
+          transform: chunkK5KZYY7I_js.getElementTransform(c),
           transformOrigin: "center",
           ...ss,
           ...isI ? {
@@ -15887,38 +15894,38 @@ function renderGroup(children, parentGroupFill) {
           zIndex: childIndex
         },
         children: [
-          /* @__PURE__ */ jsx(ShapeEffectOverlay, { element: c }),
+          /* @__PURE__ */ jsxRuntime.jsx(ShapeEffectOverlay, { element: c }),
           c.type === "group" ? (
             // A nested group: recurse, chaining the inherited fill so a
             // `grpFill` shape under a fill-less sub-group still paints.
-            renderGroup(c.children, getGroupChildParentFill(c, parentGroupFill))
-          ) : isI && isSafeImageSrc(src) ? /* @__PURE__ */ jsxs("div", { className: "absolute inset-0 pointer-events-none", style: getImageSurfaceStyle(c), children: [
-            isImageTiled(c) ? /* @__PURE__ */ jsx(
+            renderGroup(c.children, pptx.getGroupChildParentFill(c, parentGroupFill))
+          ) : isI && pptx.isSafeImageSrc(src) ? /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "absolute inset-0 pointer-events-none", style: chunkK5KZYY7I_js.getImageSurfaceStyle(c), children: [
+            chunkK5KZYY7I_js.isImageTiled(c) ? /* @__PURE__ */ jsxRuntime.jsx(
               TiledImageLayer,
               {
                 element: c,
                 src,
                 className: "pointer-events-none select-none w-full h-full"
               }
-            ) : /* @__PURE__ */ jsx(
+            ) : /* @__PURE__ */ jsxRuntime.jsx(
               "img",
               {
                 src,
-                alt: translationsEn["pptx.ink.groupChildAlt"],
+                alt: i18n.translationsEn["pptx.ink.groupChildAlt"],
                 className: "pointer-events-none select-none",
-                style: getImageRenderStyle(c),
+                style: chunkK5KZYY7I_js.getImageRenderStyle(c),
                 draggable: false
               }
             ),
-            vs ? /* @__PURE__ */ jsx("div", { className: "pointer-events-none absolute inset-0", children: vs }) : null
-          ] }) : /* @__PURE__ */ jsxs(Fragment, { children: [
+            vs ? /* @__PURE__ */ jsxRuntime.jsx("div", { className: "pointer-events-none absolute inset-0", children: vs }) : null
+          ] }) : /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
             vs,
-            isTxt ? /* @__PURE__ */ jsx(
+            isTxt ? /* @__PURE__ */ jsxRuntime.jsx(
               "div",
               {
                 className: "relative z-10 w-full h-full pointer-events-none whitespace-pre-wrap break-words leading-[1.3]",
                 style: ts,
-                children: renderTextSegments(c, DEFAULT_TEXT_COLOR)
+                children: chunkK5KZYY7I_js.renderTextSegments(c, chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR)
               }
             ) : null
           ] })
@@ -15932,16 +15939,16 @@ function renderContentPart(el, options) {
   if (el.inkStrokes && el.inkStrokes.length > 0) {
     const replay = options?.replay ?? false;
     const pressureSensitive = options?.pressureSensitive ?? true;
-    const strokes = buildContentPartStrokes(el);
-    const replayStyles = replay ? getContentPartReplayStyles(el.inkStrokes, options?.replayConfig) : null;
-    return /* @__PURE__ */ jsxs(
+    const strokes = chunkK5KZYY7I_js.buildContentPartStrokes(el);
+    const replayStyles = replay ? chunkK5KZYY7I_js.getContentPartReplayStyles(el.inkStrokes, options?.replayConfig) : null;
+    return /* @__PURE__ */ jsxRuntime.jsxs(
       "svg",
       {
         className: "w-full h-full pointer-events-none",
         viewBox: `0 0 ${Math.max(el.width, 1)} ${Math.max(el.height, 1)}`,
         preserveAspectRatio: "none",
         children: [
-          replay && /* @__PURE__ */ jsx("style", { children: INK_REPLAY_KEYFRAMES }),
+          replay && /* @__PURE__ */ jsxRuntime.jsx("style", { children: chunkK5KZYY7I_js.INK_REPLAY_KEYFRAMES }),
           strokes.map(
             (s, i) => renderStrokeView(s, pressureSensitive, replayStyles?.[i], `${el.id}-cp-ink-${i}`)
           )
@@ -15949,11 +15956,11 @@ function renderContentPart(el, options) {
       }
     );
   }
-  return /* @__PURE__ */ jsx("div", { className: "w-full h-full flex items-center justify-center text-[11px] text-white/80 pointer-events-none", children: translationsEn["pptx.ink.contentPartFallback"] });
+  return /* @__PURE__ */ jsxRuntime.jsx("div", { className: "w-full h-full flex items-center justify-center text-[11px] text-white/80 pointer-events-none", children: i18n.translationsEn["pptx.ink.contentPartFallback"] });
 }
 function ExcelIcon(color, size = 32) {
-  return /* @__PURE__ */ jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
-    /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
       "rect",
       {
         x: "3",
@@ -15966,15 +15973,15 @@ function ExcelIcon(color, size = 32) {
         fill: "none"
       }
     ),
-    /* @__PURE__ */ jsx("line", { x1: "3", y1: "9", x2: "21", y2: "9", stroke: color, strokeWidth: "1" }),
-    /* @__PURE__ */ jsx("line", { x1: "3", y1: "15", x2: "21", y2: "15", stroke: color, strokeWidth: "1" }),
-    /* @__PURE__ */ jsx("line", { x1: "9", y1: "3", x2: "9", y2: "21", stroke: color, strokeWidth: "1" }),
-    /* @__PURE__ */ jsx("line", { x1: "15", y1: "3", x2: "15", y2: "21", stroke: color, strokeWidth: "1" })
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "3", y1: "9", x2: "21", y2: "9", stroke: color, strokeWidth: "1" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "3", y1: "15", x2: "21", y2: "15", stroke: color, strokeWidth: "1" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "9", y1: "3", x2: "9", y2: "21", stroke: color, strokeWidth: "1" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "15", y1: "3", x2: "15", y2: "21", stroke: color, strokeWidth: "1" })
   ] });
 }
 function WordIcon(color, size = 32) {
-  return /* @__PURE__ */ jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
-    /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
       "rect",
       {
         x: "4",
@@ -15987,14 +15994,14 @@ function WordIcon(color, size = 32) {
         fill: "none"
       }
     ),
-    /* @__PURE__ */ jsx("line", { x1: "7", y1: "7", x2: "17", y2: "7", stroke: color, strokeWidth: "1.5", strokeLinecap: "round" }),
-    /* @__PURE__ */ jsx("line", { x1: "7", y1: "11", x2: "17", y2: "11", stroke: color, strokeWidth: "1.5", strokeLinecap: "round" }),
-    /* @__PURE__ */ jsx("line", { x1: "7", y1: "15", x2: "13", y2: "15", stroke: color, strokeWidth: "1.5", strokeLinecap: "round" })
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "7", y1: "7", x2: "17", y2: "7", stroke: color, strokeWidth: "1.5", strokeLinecap: "round" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "7", y1: "11", x2: "17", y2: "11", stroke: color, strokeWidth: "1.5", strokeLinecap: "round" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "7", y1: "15", x2: "13", y2: "15", stroke: color, strokeWidth: "1.5", strokeLinecap: "round" })
   ] });
 }
 function PdfIcon(color, size = 32) {
-  return /* @__PURE__ */ jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
-    /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
       "rect",
       {
         x: "4",
@@ -16007,18 +16014,18 @@ function PdfIcon(color, size = 32) {
         fill: "none"
       }
     ),
-    /* @__PURE__ */ jsx("text", { x: "12", y: "14", textAnchor: "middle", fill: color, fontSize: "7", fontWeight: "bold", children: translationsEn["pptx.file.pdf"] })
+    /* @__PURE__ */ jsxRuntime.jsx("text", { x: "12", y: "14", textAnchor: "middle", fill: color, fontSize: "7", fontWeight: "bold", children: i18n.translationsEn["pptx.file.pdf"] })
   ] });
 }
 function VisioIcon(color, size = 32) {
-  return /* @__PURE__ */ jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
-    /* @__PURE__ */ jsx("rect", { x: "8", y: "2", width: "8", height: "5", rx: "1", stroke: color, strokeWidth: "1.5", fill: "none" }),
-    /* @__PURE__ */ jsx("line", { x1: "12", y1: "7", x2: "12", y2: "10", stroke: color, strokeWidth: "1.5" }),
-    /* @__PURE__ */ jsx("line", { x1: "6", y1: "10", x2: "18", y2: "10", stroke: color, strokeWidth: "1.5" }),
-    /* @__PURE__ */ jsx("line", { x1: "6", y1: "10", x2: "6", y2: "13", stroke: color, strokeWidth: "1.5" }),
-    /* @__PURE__ */ jsx("line", { x1: "18", y1: "10", x2: "18", y2: "13", stroke: color, strokeWidth: "1.5" }),
-    /* @__PURE__ */ jsx("rect", { x: "2", y: "13", width: "8", height: "5", rx: "1", stroke: color, strokeWidth: "1.5", fill: "none" }),
-    /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
+    /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "8", y: "2", width: "8", height: "5", rx: "1", stroke: color, strokeWidth: "1.5", fill: "none" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "12", y1: "7", x2: "12", y2: "10", stroke: color, strokeWidth: "1.5" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "6", y1: "10", x2: "18", y2: "10", stroke: color, strokeWidth: "1.5" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "6", y1: "10", x2: "6", y2: "13", stroke: color, strokeWidth: "1.5" }),
+    /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "18", y1: "10", x2: "18", y2: "13", stroke: color, strokeWidth: "1.5" }),
+    /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "2", y: "13", width: "8", height: "5", rx: "1", stroke: color, strokeWidth: "1.5", fill: "none" }),
+    /* @__PURE__ */ jsxRuntime.jsx(
       "rect",
       {
         x: "14",
@@ -16034,8 +16041,8 @@ function VisioIcon(color, size = 32) {
   ] });
 }
 function MathIcon(color, size = 32) {
-  return /* @__PURE__ */ jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
-    /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
       "rect",
       {
         x: "2",
@@ -16048,7 +16055,7 @@ function MathIcon(color, size = 32) {
         fill: "none"
       }
     ),
-    /* @__PURE__ */ jsx(
+    /* @__PURE__ */ jsxRuntime.jsx(
       "text",
       {
         x: "12",
@@ -16064,8 +16071,8 @@ function MathIcon(color, size = 32) {
   ] });
 }
 function GenericOleIcon(color, size = 32) {
-  return /* @__PURE__ */ jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
-    /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", children: [
+    /* @__PURE__ */ jsxRuntime.jsx(
       "rect",
       {
         x: "2",
@@ -16078,7 +16085,7 @@ function GenericOleIcon(color, size = 32) {
         fill: "none"
       }
     ),
-    /* @__PURE__ */ jsx(
+    /* @__PURE__ */ jsxRuntime.jsx(
       "rect",
       {
         x: "13",
@@ -16091,7 +16098,7 @@ function GenericOleIcon(color, size = 32) {
         fill: "none"
       }
     ),
-    /* @__PURE__ */ jsx(
+    /* @__PURE__ */ jsxRuntime.jsx(
       "line",
       {
         x1: "11",
@@ -16123,11 +16130,11 @@ function getOleIcon(type, color, size = 32) {
   }
 }
 function renderOleBadge(oleType) {
-  const color = getOleTypeColor(oleType);
-  const shortLabel = getOleBadgeLabel(oleType);
-  return /* @__PURE__ */ jsxs("svg", { width: "24", height: "24", viewBox: "0 0 24 24", className: "absolute bottom-1 right-1 z-10", children: [
-    /* @__PURE__ */ jsx("rect", { x: "2", y: "2", width: "20", height: "20", rx: "3", fill: color }),
-    /* @__PURE__ */ jsx(
+  const color = pptx.getOleTypeColor(oleType);
+  const shortLabel = pptx.getOleBadgeLabel(oleType);
+  return /* @__PURE__ */ jsxRuntime.jsxs("svg", { width: "24", height: "24", viewBox: "0 0 24 24", className: "absolute bottom-1 right-1 z-10", children: [
+    /* @__PURE__ */ jsxRuntime.jsx("rect", { x: "2", y: "2", width: "20", height: "20", rx: "3", fill: color }),
+    /* @__PURE__ */ jsxRuntime.jsx(
       "text",
       {
         x: "12",
@@ -16141,36 +16148,36 @@ function renderOleBadge(oleType) {
     )
   ] });
 }
-var InlineCollaborationContext = /* @__PURE__ */ createContext(void 0);
+var InlineCollaborationContext = /* @__PURE__ */ React19.createContext(void 0);
 
 // src/viewer/components/elements/useInlineListEditor.tsx
 function useInlineListEditor(element, rootRef, onChange, onModelReplacement) {
-  const collaboration = useContext(InlineCollaborationContext);
-  const initial = useRef(null);
+  const collaboration = React19.useContext(InlineCollaborationContext);
+  const initial = React19.useRef(null);
   let activationMismatch = false;
   if (!initial.current?.seed) {
     const liveRoot = initial.current ? rootRef.current : null;
-    const modelBody = inlineListBodyText(
+    const modelBody = pptx.inlineListBodyText(
       "textSegments" in element ? element.textSegments : void 0
     );
     const connected = collaboration?.elementIds.has(element.id) && collaboration.patcher.isActive() && collaboration.patcher.beginTextEdit ? collaboration : void 0;
-    const candidate = createInlineListSeed(element, { includePlain: Boolean(connected) });
-    activationMismatch = Boolean(candidate && liveRoot && readEditableText(liveRoot) !== modelBody);
+    const candidate = pptx.createInlineListSeed(element, { includePlain: Boolean(connected) });
+    activationMismatch = Boolean(candidate && liveRoot && pptx.readEditableText(liveRoot) !== modelBody);
     const seed = activationMismatch ? void 0 : candidate;
-    const activationSelection = initial.current && seed && rootRef.current ? readListActivationSelection(
+    const activationSelection = initial.current && seed && rootRef.current ? pptx.readListActivationSelection(
       rootRef.current,
-      inlineListBodyText("textSegments" in element ? element.textSegments : void 0)
+      pptx.inlineListBodyText("textSegments" in element ? element.textSegments : void 0)
     ) : void 0;
     if (!initial.current || seed) {
       initial.current = {
         element,
         seed,
         collaboration: connected,
-        model: createInlineListModelObserver(element),
+        model: pptx.createInlineListModelObserver(element),
         activationSelection,
-        children: seed && !connected ? renderTextSegments(
+        children: seed && !connected ? chunkK5KZYY7I_js.renderTextSegments(
           element,
-          DEFAULT_TEXT_COLOR,
+          chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR,
           void 0,
           void 0,
           void 0,
@@ -16185,20 +16192,20 @@ function useInlineListEditor(element, rootRef, onChange, onModelReplacement) {
     }
   }
   const session = initial.current;
-  const onChangeRef = useRef(onChange);
+  const onChangeRef = React19.useRef(onChange);
   onChangeRef.current = onChange;
-  const onModelReplacementRef = useRef(onModelReplacement);
+  const onModelReplacementRef = React19.useRef(onModelReplacement);
   onModelReplacementRef.current = onModelReplacement;
-  const controllerRef = useRef(null);
-  const retiredRef = useRef(false);
-  useLayoutEffect(() => {
+  const controllerRef = React19.useRef(null);
+  const retiredRef = React19.useRef(false);
+  React19.useLayoutEffect(() => {
     if (!activationMismatch) {
       return;
     }
     retiredRef.current = true;
     onModelReplacementRef.current();
   }, [activationMismatch]);
-  useLayoutEffect(() => {
+  React19.useLayoutEffect(() => {
     const root = rootRef.current;
     const seed = session.seed;
     if (!root || !seed) {
@@ -16207,7 +16214,7 @@ function useInlineListEditor(element, rootRef, onChange, onModelReplacement) {
     retiredRef.current = false;
     if (session.collaboration) {
       const context = session.collaboration;
-      const controller2 = attachCollaborationInlineEditor(root, session.element, {
+      const controller2 = pptx.attachCollaborationInlineEditor(root, session.element, {
         patcher: context.patcher,
         slideId: context.slideId,
         onSnapshot: (snapshot) => onChangeRef.current(snapshot.text, snapshot),
@@ -16240,17 +16247,17 @@ function useInlineListEditor(element, rootRef, onChange, onModelReplacement) {
     for (const paragraph of seed.paragraphs) {
       const block = root.querySelector(`[data-pptx-list-paragraph="${paragraph.token}"]`);
       if (block) {
-        bindInlineListParagraph(seed, block, paragraph.sourceIndex);
+        pptx.bindInlineListParagraph(seed, block, paragraph.sourceIndex);
       }
       for (const run of paragraph.runs) {
         const node = block?.querySelector(`[data-pptx-list-run="${run.token}"]`);
         if (node) {
-          bindInlineListRun(seed, node, run.segmentIndex);
+          pptx.bindInlineListRun(seed, node, run.segmentIndex);
         }
       }
     }
     let active = true;
-    const controller = attachInlineListController(root, seed, {
+    const controller = pptx.attachInlineListController(root, seed, {
       isCurrent: () => active && rootRef.current === root,
       onFormat: (snapshot) => session.model.expect(snapshot),
       onRead: (result) => {
@@ -16265,7 +16272,7 @@ function useInlineListEditor(element, rootRef, onChange, onModelReplacement) {
     controller.refresh();
     if (session.activationSelection) {
       root.focus();
-      restoreInlineListBodySelection(seed, root, session.activationSelection);
+      pptx.restoreInlineListBodySelection(seed, root, session.activationSelection);
     }
     return () => {
       active = false;
@@ -16274,7 +16281,7 @@ function useInlineListEditor(element, rootRef, onChange, onModelReplacement) {
       controllerRef.current = null;
     };
   }, [rootRef, session]);
-  useLayoutEffect(() => {
+  React19.useLayoutEffect(() => {
     const controller = controllerRef.current;
     if (!controller) {
       return;
@@ -16333,24 +16340,24 @@ function InlineTextEditor({
   onEditChange,
   onFormatText
 }) {
-  const editorRef = useRef(null);
+  const editorRef = React19.useRef(null);
   const list = useInlineListEditor(element, editorRef, onEditChange, onCancel);
-  const seedRef = useRef(null);
+  const seedRef = React19.useRef(null);
   if (seedRef.current === null) {
     seedRef.current = {
       initialText,
       hasRichSegments: Boolean(
-        hasTextProperties(element) && element.textSegments && element.textSegments.length > 0
+        pptx$1.hasTextProperties(element) && element.textSegments && element.textSegments.length > 0
       )
     };
   }
   const seed = seedRef.current;
-  const plainRef = useRef(null);
+  const plainRef = React19.useRef(null);
   if (!list.seed && plainRef.current === null) {
     plainRef.current = {
-      children: seed.hasRichSegments ? renderTextSegments(
+      children: seed.hasRichSegments ? chunkK5KZYY7I_js.renderTextSegments(
         element,
-        DEFAULT_TEXT_COLOR,
+        chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR,
         void 0,
         void 0,
         void 0,
@@ -16364,20 +16371,20 @@ function InlineTextEditor({
       ) : seed.initialText
     };
   }
-  const extractText = useCallback(() => {
+  const extractText = React19.useCallback(() => {
     const el = editorRef.current;
     if (!el) {
       return seed.initialText;
     }
-    return readEditableText(el);
+    return pptx.readEditableText(el);
   }, [seed]);
-  const handleInput = useCallback(() => {
+  const handleInput = React19.useCallback(() => {
     if (!list.publish()) {
       onEditChange(extractText());
     }
   }, [extractText, list, onEditChange]);
-  const trimTrailingSpaceBeforeCaret = useCallback(() => {
-    const trimRange = spaceBeforeCaretRange(document);
+  const trimTrailingSpaceBeforeCaret = React19.useCallback(() => {
+    const trimRange = pptx.spaceBeforeCaretRange(document);
     if (!trimRange) {
       return;
     }
@@ -16387,39 +16394,39 @@ function InlineTextEditor({
       trimRange.deleteContents();
     }
   }, [list]);
-  useEffect(() => {
+  React19.useEffect(() => {
     const el = editorRef.current;
     if (!el) {
       return;
     }
     el.focus();
-    placeCaretAt(el, takePendingCaretPoint());
+    pptx.placeCaretAt(el, pptx.takePendingCaretPoint());
   }, []);
   const isList = Boolean(list.seed);
-  const trackedRef = useRef(false);
-  useLayoutEffect(() => {
+  const trackedRef = React19.useRef(false);
+  React19.useLayoutEffect(() => {
     const el = editorRef.current;
     if (!el || isList) {
       return;
     }
     if (trackedRef.current) {
-      syncLiveText(el, element);
+      pptx.syncLiveText(el, element);
     } else {
       trackedRef.current = true;
-      trackLiveText(el, element);
+      pptx.trackLiveText(el, element);
     }
   }, [element, isList]);
-  const mountedRef = useRef(false);
-  useLayoutEffect(() => {
+  const mountedRef = React19.useRef(false);
+  React19.useLayoutEffect(() => {
     if (!mountedRef.current) {
       mountedRef.current = true;
       return;
     }
-    const pending = getPendingSelectionRestore();
+    const pending = pptx.getPendingSelectionRestore();
     if (!pending || !editorRef.current || list.seed) {
       return;
     }
-    restoreSegmentSelection(
+    pptx.restoreSegmentSelection(
       editorRef.current,
       pending.startSegIdx,
       pending.startOffset,
@@ -16427,8 +16434,8 @@ function InlineTextEditor({
       pending.endOffset
     );
   });
-  const warpStyle = getTextWarpStyle(textStyleRaw);
-  const compensationTransform = getTextCompensationTransform(element);
+  const warpStyle = chunkK5KZYY7I_js.getTextWarpStyle(textStyleRaw);
+  const compensationTransform = chunkK5KZYY7I_js.getTextCompensationTransform(element);
   const warpTransform = warpStyle?.transform;
   const mergedTransform = [compensationTransform, warpTransform].filter(Boolean).join(" ") || void 0;
   const wrapperStyle = {
@@ -16436,29 +16443,29 @@ function InlineTextEditor({
     ...textStyle,
     ...warpStyle,
     transform: mergedTransform,
-    transformOrigin: warpStyle?.transformOrigin || (compensationTransform ? getTextCompensationOrigin(element) : "center")
+    transformOrigin: warpStyle?.transformOrigin || (compensationTransform ? chunkK5KZYY7I_js.getTextCompensationOrigin(element) : "center")
   };
   const nextInlineStyleValue = (property) => {
-    if (!hasTextProperties(element)) {
+    if (!pptx$1.hasTextProperties(element)) {
       return true;
     }
-    const result = getInlineEditorSelectionResult(element.textSegments);
+    const result = pptx.getInlineEditorSelectionResult(element.textSegments);
     if (result.kind === "unsupported" || result.snapshot && result.snapshot.elementId !== element.id) {
       return;
     }
     if (!result.snapshot) {
-      const live = elementAtLiveSelection(element);
-      const run = hasTextProperties(live) ? live.textSegments?.[0]?.style : void 0;
+      const live = pptx.elementAtLiveSelection(element);
+      const run = pptx$1.hasTextProperties(live) ? live.textSegments?.[0]?.style : void 0;
       return !(run?.[property] ?? element.textStyle?.[property]);
     }
     const selection = result.selection;
     const segments = result.snapshot.textSegments ?? element.textSegments;
     const segment = selection ? segments?.[selection.startSegIdx] : list.seed ? segments?.find(
-      (run) => !isBulletMarkerSegment(run) && !run.isParagraphBreak && run.text !== "\n"
+      (run) => !pptx.isBulletMarkerSegment(run) && !run.isParagraphBreak && run.text !== "\n"
     ) : segments?.[0];
     return !(segment?.style?.[property] ?? element.textStyle?.[property]);
   };
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       ref: editorRef,
@@ -16479,7 +16486,7 @@ function InlineTextEditor({
       onClick: (e) => e.stopPropagation(),
       onInput: list.seed ? void 0 : handleInput,
       onBlur: () => {
-        if (isChoosingInlineSymbol(editorRef.current) || !list.canCommit()) {
+        if (pptx.isChoosingInlineSymbol(editorRef.current) || !list.canCommit()) {
           return;
         }
         handleInput();
@@ -16489,7 +16496,7 @@ function InlineTextEditor({
         if (e.nativeEvent.isComposing) {
           return;
         }
-        const property = onFormatText ? mapInlineTextFormatKey(e) : null;
+        const property = onFormatText ? pptx.mapInlineTextFormatKey(e) : null;
         if (property) {
           e.preventDefault();
           e.stopPropagation();
@@ -16499,18 +16506,18 @@ function InlineTextEditor({
           }
           return;
         }
-        const chord = mapInlineEditorChord(e.nativeEvent);
+        const chord = pptx.mapInlineEditorChord(e.nativeEvent);
         if (chord) {
           e.preventDefault();
           e.stopPropagation();
           if (chord === "tab" || chord === "shift-tab") {
-            handleInlineEditorTab(e.currentTarget, chord === "shift-tab");
+            pptx.handleInlineEditorTab(e.currentTarget, chord === "shift-tab");
             return;
           }
           if (chord === "suppress" || !list.canCommit()) {
             return;
           }
-          if (!restoreEditorKeyboardFocus(e.currentTarget)) {
+          if (!pptx.restoreEditorKeyboardFocus(e.currentTarget)) {
             handleInput();
             onCommit();
           }
@@ -16533,18 +16540,18 @@ function InlineTextEditor({
     list.seed?.paragraphs[0].token ?? "plain"
   );
 }
-var LazyModel3DScene = /* @__PURE__ */ React19.lazy(() => import('./Model3DScene-NUJH2UKM.mjs'));
+var LazyModel3DScene = /* @__PURE__ */ React19__default.default.lazy(() => import('./Model3DScene-CCIG67DJ.js'));
 function dataUrlToBlobUrl(dataUrl, mimeType) {
-  return modelDataToBlobUrl(dataUrl, mimeType);
+  return pptx.modelDataToBlobUrl(dataUrl, mimeType);
 }
 function PosterFallback({
   element,
   width,
   height
 }) {
-  const src = model3dPosterSrc(element);
+  const src = pptx.model3dPosterSrc(element);
   if (src) {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "img",
       {
         src,
@@ -16559,13 +16566,13 @@ function PosterFallback({
       }
     );
   }
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       className: "w-full h-full flex flex-col items-center justify-center text-[11px] text-gray-400 bg-gray-50 border border-dashed border-gray-200 rounded",
       style: { width, height },
       children: [
-        /* @__PURE__ */ jsxs(
+        /* @__PURE__ */ jsxRuntime.jsxs(
           "svg",
           {
             xmlns: "http://www.w3.org/2000/svg",
@@ -16579,22 +16586,22 @@ function PosterFallback({
             strokeLinejoin: "round",
             className: "mb-1 text-gray-300",
             children: [
-              /* @__PURE__ */ jsx("path", { d: "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" }),
-              /* @__PURE__ */ jsx("polyline", { points: "3.27 6.96 12 12.01 20.73 6.96" }),
-              /* @__PURE__ */ jsx("line", { x1: "12", y1: "22.08", x2: "12", y2: "12" })
+              /* @__PURE__ */ jsxRuntime.jsx("path", { d: "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" }),
+              /* @__PURE__ */ jsxRuntime.jsx("polyline", { points: "3.27 6.96 12 12.01 20.73 6.96" }),
+              /* @__PURE__ */ jsxRuntime.jsx("line", { x1: "12", y1: "22.08", x2: "12", y2: "12" })
             ]
           }
         ),
-        /* @__PURE__ */ jsx("span", { children: "3D Model" })
+        /* @__PURE__ */ jsxRuntime.jsx("span", { children: "3D Model" })
       ]
     }
   );
 }
 function Model3DRenderer({ element, width, height, interactive }) {
-  const [threeAvailable, setThreeAvailable] = useState(null);
-  useEffect(() => {
+  const [threeAvailable, setThreeAvailable] = React19.useState(null);
+  React19.useEffect(() => {
     let cancelled = false;
-    import('./three.module-PMXOC26V.mjs').then(() => {
+    import('./three.module-JBKIR2OB.js').then(() => {
       if (!cancelled) {
         setThreeAvailable(true);
       }
@@ -16608,25 +16615,25 @@ function Model3DRenderer({ element, width, height, interactive }) {
       cancelled = true;
     };
   }, []);
-  const blobUrl = useMemo(
+  const blobUrl = React19.useMemo(
     () => dataUrlToBlobUrl(element.modelData, element.modelMimeType),
     [element.modelData, element.modelMimeType]
   );
-  useEffect(() => {
+  React19.useEffect(() => {
     return () => {
       if (blobUrl) {
         URL.revokeObjectURL(blobUrl);
       }
     };
   }, [blobUrl]);
-  const posterFallback = /* @__PURE__ */ jsx(PosterFallback, { element, width, height });
+  const posterFallback = /* @__PURE__ */ jsxRuntime.jsx(PosterFallback, { element, width, height });
   if (threeAvailable === null) {
     return posterFallback;
   }
   if (!threeAvailable || !blobUrl) {
     return posterFallback;
   }
-  return /* @__PURE__ */ jsx(Suspense, { fallback: posterFallback, children: /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(React19.Suspense, { fallback: posterFallback, children: /* @__PURE__ */ jsxRuntime.jsx(
     LazyModel3DScene,
     {
       modelUrl: blobUrl,
@@ -16640,11 +16647,11 @@ function Model3DRenderer({ element, width, height, interactive }) {
 function buildEmbedInfo(el) {
   return {
     fileName: el.oleEmbeddedFileName ?? el.fileName,
-    displayName: getOleDisplayName(el),
-    readableSize: formatBytes(el.oleEmbeddedByteSize),
+    displayName: pptx.getOleDisplayName(el),
+    readableSize: pptx.formatBytes(el.oleEmbeddedByteSize),
     progId: el.oleProgId,
-    typeLabel: getOleTypeLabel(resolveOleType(el)),
-    attachmentUrl: embeddedOleDataUrl(el.oleEmbeddedData)
+    typeLabel: pptx.getOleTypeLabel(pptx.resolveOleType(el)),
+    attachmentUrl: pptx.embeddedOleDataUrl(el.oleEmbeddedData)
   };
 }
 function buildTooltip(info) {
@@ -16664,14 +16671,14 @@ function OleActionFooter({
   info,
   showActions
 }) {
-  const { t } = useTranslation();
+  const { t } = chunkK5KZYY7I_js.useTranslation();
   const data = info.attachmentUrl;
   if (!showActions || data === void 0) {
     return null;
   }
   const downloadName = info.fileName ?? "embedded-object";
   const sizeSuffix = info.readableSize ? ` (${info.readableSize})` : "";
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       className: "absolute inset-x-0 bottom-0 z-20 flex items-center justify-between gap-2 px-2 py-1 bg-black/70 text-white text-[10px] opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100 pointer-coarse:opacity-100",
@@ -16679,12 +16686,12 @@ function OleActionFooter({
       onMouseDown: stopPointer,
       onClick: stopPointer,
       children: [
-        /* @__PURE__ */ jsxs("span", { className: "min-w-0 truncate", title: downloadName, children: [
+        /* @__PURE__ */ jsxRuntime.jsxs("span", { className: "min-w-0 truncate", title: downloadName, children: [
           downloadName,
           sizeSuffix
         ] }),
-        /* @__PURE__ */ jsxs("span", { className: "flex shrink-0 items-center gap-1", children: [
-          /* @__PURE__ */ jsx(
+        /* @__PURE__ */ jsxRuntime.jsxs("span", { className: "flex shrink-0 items-center gap-1", children: [
+          /* @__PURE__ */ jsxRuntime.jsx(
             "a",
             {
               href: data,
@@ -16694,11 +16701,11 @@ function OleActionFooter({
               children: t("pptx.ole.download")
             }
           ),
-          isBrowserOpenableDataUrl(data) && /* @__PURE__ */ jsx(
+          pptx.isBrowserOpenableDataUrl(data) && /* @__PURE__ */ jsxRuntime.jsx(
             "button",
             {
               type: "button",
-              onClick: () => openUrlInNewTab(data),
+              onClick: () => pptx.openUrlInNewTab(data),
               className: "rounded px-1.5 py-0.5 bg-white/15 hover:bg-white/25 focus-visible:outline focus-visible:outline-1 focus-visible:outline-white",
               title: `Open ${downloadName} in a new tab`,
               children: t("pptx.ole.open")
@@ -16713,13 +16720,13 @@ function OleRenderer({
   element: el,
   showActions = true
 }) {
-  const oleType = resolveOleType(el);
-  const ariaLabel = getOleAriaLabel(el);
+  const oleType = pptx.resolveOleType(el);
+  const ariaLabel = pptx.getOleAriaLabel(el);
   const info = buildEmbedInfo(el);
   const tooltip = buildTooltip(info);
   const previewSrc = el.previewImageData;
-  if (isSafeImageSrc(previewSrc)) {
-    return /* @__PURE__ */ jsxs(
+  if (pptx.isSafeImageSrc(previewSrc)) {
+    return /* @__PURE__ */ jsxRuntime.jsxs(
       "div",
       {
         className: "group relative w-full h-full",
@@ -16727,7 +16734,7 @@ function OleRenderer({
         "aria-label": ariaLabel,
         title: tooltip,
         children: [
-          /* @__PURE__ */ jsx(
+          /* @__PURE__ */ jsxRuntime.jsx(
             "img",
             {
               src: previewSrc,
@@ -16737,15 +16744,15 @@ function OleRenderer({
             }
           ),
           renderOleBadge(oleType),
-          /* @__PURE__ */ jsx(OleActionFooter, { info, showActions })
+          /* @__PURE__ */ jsxRuntime.jsx(OleActionFooter, { info, showActions })
         ]
       }
     );
   }
-  const color = getOleTypeColor(oleType);
-  const label = getOleTypeLabel(oleType);
+  const color = pptx.getOleTypeColor(oleType);
+  const label = pptx.getOleTypeLabel(oleType);
   const displayName = info.displayName;
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       className: "group relative w-full h-full flex flex-col items-center justify-center",
@@ -16759,9 +16766,9 @@ function OleRenderer({
       },
       children: [
         getOleIcon(oleType, color, 36),
-        /* @__PURE__ */ jsx("span", { className: "mt-2 text-[12px] font-medium max-w-[90%] truncate", style: { color }, children: displayName }),
-        /* @__PURE__ */ jsx("span", { className: "mt-0.5 text-[10px] text-white/50 max-w-[90%] truncate", children: info.readableSize ? `${label} \xB7 ${info.readableSize}` : label }),
-        /* @__PURE__ */ jsx(OleActionFooter, { info, showActions })
+        /* @__PURE__ */ jsxRuntime.jsx("span", { className: "mt-2 text-[12px] font-medium max-w-[90%] truncate", style: { color }, children: displayName }),
+        /* @__PURE__ */ jsxRuntime.jsx("span", { className: "mt-0.5 text-[10px] text-white/50 max-w-[90%] truncate", children: info.readableSize ? `${label} \xB7 ${info.readableSize}` : label }),
+        /* @__PURE__ */ jsxRuntime.jsx(OleActionFooter, { info, showActions })
       ]
     }
   );
@@ -16775,11 +16782,11 @@ function SmartArtInlineNodeEditor({
   onCommit,
   onCancel
 }) {
-  const { t } = useTranslation();
-  const ref = React19.useRef(null);
-  const [value, setValue] = React19.useState(initialText);
-  const settled = React19.useRef(false);
-  React19.useEffect(() => {
+  const { t } = chunkK5KZYY7I_js.useTranslation();
+  const ref = React19__default.default.useRef(null);
+  const [value, setValue] = React19__default.default.useState(initialText);
+  const settled = React19__default.default.useRef(false);
+  React19__default.default.useEffect(() => {
     const el = ref.current;
     if (el) {
       el.focus();
@@ -16800,7 +16807,7 @@ function SmartArtInlineNodeEditor({
     settled.current = true;
     onCancel();
   };
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "textarea",
     {
       ref,
@@ -16838,13 +16845,13 @@ function SmartArtNodeStyleBar({
   palette,
   onPickFill
 }) {
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       className: "flex gap-1.5 px-2 py-1.5 bg-white/90 shadow-sm rounded-full border border-border",
       onMouseDown: (e) => e.stopPropagation(),
       onClick: (e) => e.stopPropagation(),
-      children: smartArtNodeSwatches(palette).map((color) => /* @__PURE__ */ jsx(
+      children: pptx.smartArtNodeSwatches(palette).map((color) => /* @__PURE__ */ jsxRuntime.jsx(
         "button",
         {
           type: "button",
@@ -16860,7 +16867,7 @@ function SmartArtNodeStyleBar({
   );
 }
 var NODE_ID_ATTR = "data-smartart-node-id";
-var measureScreenNodeRect = (node, container) => computeInlineEditorRect(node.getBoundingClientRect(), container.getBoundingClientRect());
+var measureScreenNodeRect = (node, container) => pptx.computeInlineEditorRect(node.getBoundingClientRect(), container.getBoundingClientRect());
 function findNodeIdFromEvent(target) {
   let el = target instanceof Element ? target : null;
   while (el) {
@@ -16872,19 +16879,19 @@ function findNodeIdFromEvent(target) {
   return null;
 }
 function findNodeFromMouseEvent(e, host) {
-  return (host ? smartArtNodeAtPoint(host, e.clientX, e.clientY) : null) ?? findNodeIdFromEvent(e.target);
+  return (host ? pptx.smartArtNodeAtPoint(host, e.clientX, e.clientY) : null) ?? findNodeIdFromEvent(e.target);
 }
 function useSmartArtHoverState(containerRef, measureNodeRect = measureScreenNodeRect) {
-  const [hoveredNodeId, setHoveredNodeId] = React19.useState(null);
-  const [hoveredNodeRect, setHoveredNodeRect] = React19.useState(null);
-  const hideTimeoutRef = React19.useRef(null);
-  const cancelPendingHide = React19.useCallback(() => {
+  const [hoveredNodeId, setHoveredNodeId] = React19__default.default.useState(null);
+  const [hoveredNodeRect, setHoveredNodeRect] = React19__default.default.useState(null);
+  const hideTimeoutRef = React19__default.default.useRef(null);
+  const cancelPendingHide = React19__default.default.useCallback(() => {
     if (hideTimeoutRef.current !== null) {
       window.clearTimeout(hideTimeoutRef.current);
       hideTimeoutRef.current = null;
     }
   }, []);
-  const handleMouseMove = React19.useCallback(
+  const handleMouseMove = React19__default.default.useCallback(
     (e, ignoreRef) => {
       const nodeEl = findNodeFromMouseEvent(e, containerRef.current);
       const container = containerRef.current;
@@ -16907,12 +16914,12 @@ function useSmartArtHoverState(containerRef, measureNodeRect = measureScreenNode
     },
     [containerRef, cancelPendingHide, measureNodeRect]
   );
-  const clearHover = React19.useCallback(() => {
+  const clearHover = React19__default.default.useCallback(() => {
     cancelPendingHide();
     setHoveredNodeId(null);
     setHoveredNodeRect(null);
   }, [cancelPendingHide]);
-  React19.useEffect(() => cancelPendingHide, [cancelPendingHide]);
+  React19__default.default.useEffect(() => cancelPendingHide, [cancelPendingHide]);
   return { hoveredNodeId, hoveredNodeRect, handleMouseMove, clearHover };
 }
 var EDITOR_PADDING = 4;
@@ -16928,14 +16935,14 @@ function SmartArtEditableLayer({
   measureNodeRect = measureScreenNodeRect,
   children
 }) {
-  const containerRef = React19.useRef(null);
-  const styleBarRef = React19.useRef(null);
-  const [edit, setEdit] = React19.useState(null);
+  const containerRef = React19__default.default.useRef(null);
+  const styleBarRef = React19__default.default.useRef(null);
+  const [edit, setEdit] = React19__default.default.useState(null);
   const { hoveredNodeId, hoveredNodeRect, handleMouseMove, clearHover } = useSmartArtHoverState(
     containerRef,
     measureNodeRect
   );
-  const openEditor = React19.useCallback(
+  const openEditor = React19__default.default.useCallback(
     (nodeEl) => {
       const container = containerRef.current;
       if (!nodeEl || !container) {
@@ -16968,9 +16975,9 @@ function SmartArtEditableLayer({
   if (!canEdit) {
     return children;
   }
-  const initialText = edit ? findSmartArtNodeText(smartArtData, edit.nodeId) ?? "" : "";
+  const initialText = edit ? pptx.findSmartArtNodeText(smartArtData, edit.nodeId) ?? "" : "";
   const showStyleBar = !edit && hoveredNodeId !== null && hoveredNodeRect !== null && palette !== void 0 && onChangeNodeStyle !== void 0;
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       ref: containerRef,
@@ -16986,7 +16993,7 @@ function SmartArtEditableLayer({
         }
       },
       children: [
-        !edit && /* @__PURE__ */ jsx("style", { children: `[data-smartart-node-id]:hover { outline: 2px solid rgba(96,165,250,0.6); outline-offset: 1px; }` }),
+        !edit && /* @__PURE__ */ jsxRuntime.jsx("style", { children: `[data-smartart-node-id]:hover { outline: 2px solid rgba(96,165,250,0.6); outline-offset: 1px; }` }),
         children,
         showStyleBar && (() => {
           const container = containerRef.current;
@@ -16998,7 +17005,7 @@ function SmartArtEditableLayer({
             0,
             (container?.clientHeight ?? STYLE_BAR_HEIGHT) - STYLE_BAR_HEIGHT
           );
-          return /* @__PURE__ */ jsx(
+          return /* @__PURE__ */ jsxRuntime.jsx(
             "div",
             {
               ref: styleBarRef,
@@ -17011,7 +17018,7 @@ function SmartArtEditableLayer({
                 top: Math.min(maxTop, Math.max(0, hoveredNodeRect.top - 22)),
                 zIndex: 10
               },
-              children: /* @__PURE__ */ jsx(
+              children: /* @__PURE__ */ jsxRuntime.jsx(
                 SmartArtNodeStyleBar,
                 {
                   palette,
@@ -17021,7 +17028,7 @@ function SmartArtEditableLayer({
             }
           );
         })(),
-        edit && /* @__PURE__ */ jsx(
+        edit && /* @__PURE__ */ jsxRuntime.jsx(
           SmartArtInlineNodeEditor,
           {
             initialText,
@@ -17040,7 +17047,7 @@ function SmartArtEditableLayer({
   );
 }
 function resolvePalette(el) {
-  return el.type === "smartArt" ? resolvePalette$1(el.smartArtData) : SMARTART_DEFAULT_PALETTE;
+  return el.type === "smartArt" ? pptx.resolvePalette(el.smartArtData) : pptx.SMARTART_DEFAULT_PALETTE;
 }
 function resolveStyle(el) {
   if (el.type !== "smartArt" || !el.smartArtData) {
@@ -17049,7 +17056,7 @@ function resolveStyle(el) {
   return el.smartArtData.style ?? "flat";
 }
 function resolveSmartArtDataPalette(data) {
-  return resolvePalette$1(data);
+  return pptx.resolvePalette(data);
 }
 var LABEL_WIDTH_FRACTION = 0.82;
 function smartArtNodeGroupProps(nodeId, shadow, label) {
@@ -17064,7 +17071,7 @@ function smartArtNodeGroupProps(nodeId, shadow, label) {
   return props;
 }
 function SmartArtGradient({ gradient }) {
-  const stops = gradient.stops.map((stop, i) => /* @__PURE__ */ jsx(
+  const stops = gradient.stops.map((stop, i) => /* @__PURE__ */ jsxRuntime.jsx(
     "stop",
     {
       offset: stop.offset,
@@ -17073,7 +17080,7 @@ function SmartArtGradient({ gradient }) {
     },
     `${gradient.id}-s${i}`
   ));
-  return gradient.kind === "radial" ? /* @__PURE__ */ jsx("radialGradient", { id: gradient.id, cx: gradient.cx, cy: gradient.cy, r: gradient.r, children: stops }) : /* @__PURE__ */ jsx(
+  return gradient.kind === "radial" ? /* @__PURE__ */ jsxRuntime.jsx("radialGradient", { id: gradient.id, cx: gradient.cx, cy: gradient.cy, r: gradient.r, children: stops }) : /* @__PURE__ */ jsxRuntime.jsx(
     "linearGradient",
     {
       id: gradient.id,
@@ -17101,7 +17108,7 @@ function SmartArtNodeText({
   maxWidth
 }) {
   if (positionedLines) {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "text",
       {
         x,
@@ -17113,11 +17120,11 @@ function SmartArtNodeText({
         fontStyle,
         fontFamily,
         className,
-        children: positionedLines.map((line, i) => /* @__PURE__ */ jsx("tspan", { x, y: line.y, children: line.text }, i))
+        children: positionedLines.map((line, i) => /* @__PURE__ */ jsxRuntime.jsx("tspan", { x, y: line.y, children: line.text }, i))
       }
     );
   }
-  const source = text ?? "", lines = maxWidth !== void 0 ? centeredSvgTextLines(source, fontSize, { maxWidth: maxWidth * LABEL_WIDTH_FRACTION }).map(
+  const source = text ?? "", lines = maxWidth !== void 0 ? pptx.centeredSvgTextLines(source, fontSize, { maxWidth: maxWidth * LABEL_WIDTH_FRACTION }).map(
     (line) => line.text
   ) : source.split("\n").filter((l) => l.length > 0), lineHeight = fontSize * 1.2;
   let startY, dominantBaseline;
@@ -17132,7 +17139,7 @@ function SmartArtNodeText({
     startY = lines.length > 0 ? y - totalHeight / 2 + lineHeight / 2 : y;
     dominantBaseline = "central";
   }
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "text",
     {
       x,
@@ -17144,7 +17151,7 @@ function SmartArtNodeText({
       fontStyle,
       fontFamily,
       className,
-      children: lines.map((line, i) => /* @__PURE__ */ jsx("tspan", { x, y: startY + i * lineHeight, children: line }, i))
+      children: lines.map((line, i) => /* @__PURE__ */ jsxRuntime.jsx("tspan", { x, y: startY + i * lineHeight, children: line }, i))
     }
   );
 }
@@ -17156,8 +17163,8 @@ function chromeStyleToReactCss(style) {
   return react;
 }
 function wrapChrome(chrome, content, className, a11y) {
-  const wrapperStyle = chromeStyleToReactCss(buildChromeStyle(chrome));
-  return /* @__PURE__ */ jsx(
+  const wrapperStyle = chromeStyleToReactCss(pptx.buildChromeStyle(chrome));
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       className: `w-full h-full ${className}`,
@@ -17171,7 +17178,7 @@ function wrapChrome(chrome, content, className, a11y) {
 function shapeBody(shape) {
   switch (shape.kind) {
     case "image":
-      return /* @__PURE__ */ jsx(
+      return /* @__PURE__ */ jsxRuntime.jsx(
         "image",
         {
           x: shape.x,
@@ -17179,13 +17186,13 @@ function shapeBody(shape) {
           width: shape.width,
           height: shape.height,
           href: shape.imageUrl,
-          onLoad: (event) => refreshSmartArtPictureImage(event, shape.pictureSource),
+          onLoad: (event) => pptx.refreshSmartArtPictureImage(event, shape.pictureSource),
           preserveAspectRatio: "xMidYMid meet",
           transform: shape.transform
         }
       );
     case "ellipse":
-      return /* @__PURE__ */ jsx(
+      return /* @__PURE__ */ jsxRuntime.jsx(
         "ellipse",
         {
           cx: shape.cx,
@@ -17200,7 +17207,7 @@ function shapeBody(shape) {
         }
       );
     case "path":
-      return /* @__PURE__ */ jsx(
+      return /* @__PURE__ */ jsxRuntime.jsx(
         "path",
         {
           d: shape.pathData,
@@ -17212,7 +17219,7 @@ function shapeBody(shape) {
         }
       );
     default:
-      return /* @__PURE__ */ jsx(
+      return /* @__PURE__ */ jsxRuntime.jsx(
         "rect",
         {
           x: shape.x,
@@ -17238,11 +17245,11 @@ function DrawingShapeRenderer({
   nodes,
   nodeLabels
 }) {
-  const viewBox = computeDrawingViewBox(allShapes);
-  const rendered = projectDrawingShapes(elementId, shapes, viewBox, palette, style);
-  const nodeIds = nodes ? resolveRevealedDrawingShapeNodeIds(allShapes, shapes, nodes) : void 0;
-  const shadow = styleShadowFilter(style);
-  return /* @__PURE__ */ jsx(
+  const viewBox = pptx.computeDrawingViewBox(allShapes);
+  const rendered = pptx.projectDrawingShapes(elementId, shapes, viewBox, palette, style);
+  const nodeIds = nodes ? pptx.resolveRevealedDrawingShapeNodeIds(allShapes, shapes, nodes) : void 0;
+  const shadow = pptx.styleShadowFilter(style);
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "svg",
     {
       viewBox: `0 0 ${viewBox.width} ${viewBox.height}`,
@@ -17253,11 +17260,11 @@ function DrawingShapeRenderer({
         const nodeId = nodeIds?.[i];
         const nodeLabel = nodeId ? nodeLabels?.get(nodeId) : void 0;
         const groupProps = nodeId ? smartArtNodeGroupProps(nodeId, shadow, nodeLabel) : { style: { filter: shadow } };
-        return /* @__PURE__ */ jsxs("g", { ...groupProps, children: [
-          nodeLabel ? /* @__PURE__ */ jsx("title", { children: nodeLabel }) : null,
-          shape.gradient ? /* @__PURE__ */ jsx("defs", { children: /* @__PURE__ */ jsx(SmartArtGradient, { gradient: shape.gradient }) }) : null,
+        return /* @__PURE__ */ jsxRuntime.jsxs("g", { ...groupProps, children: [
+          nodeLabel ? /* @__PURE__ */ jsxRuntime.jsx("title", { children: nodeLabel }) : null,
+          shape.gradient ? /* @__PURE__ */ jsxRuntime.jsx("defs", { children: /* @__PURE__ */ jsxRuntime.jsx(SmartArtGradient, { gradient: shape.gradient }) }) : null,
           shapeBody(shape),
-          shape.textLines.length > 0 ? /* @__PURE__ */ jsx(
+          shape.textLines.length > 0 ? /* @__PURE__ */ jsxRuntime.jsx(
             SmartArtNodeText,
             {
               x: shape.textX,
@@ -17281,7 +17288,7 @@ var CONNECTOR_WIDTH = 1.5;
 var CONNECTOR_OPACITY = 0.5;
 var DEFAULT_LABEL_COLOR = "white";
 function ConnectorPath({ connector }) {
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "path",
     {
       d: connector.d,
@@ -17295,7 +17302,7 @@ function ConnectorPath({ connector }) {
 }
 function NodeShape({ node }) {
   if (node.kind === "circle") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "circle",
       {
         cx: node.cx,
@@ -17309,7 +17316,7 @@ function NodeShape({ node }) {
     );
   }
   if (node.kind === "polygon") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "polygon",
       {
         points: node.points,
@@ -17320,7 +17327,7 @@ function NodeShape({ node }) {
       }
     );
   }
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "rect",
     {
       x: node.x,
@@ -17351,7 +17358,7 @@ function SmartArtLayoutSvg({
   nodeIds,
   nodeLabels
 }) {
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "svg",
     {
       className: "w-full h-full pointer-events-none",
@@ -17360,19 +17367,19 @@ function SmartArtLayoutSvg({
       "data-testid": `smartart-${layout.family}`,
       "data-layout-family": layout.family,
       children: [
-        layout.connectors.map((connector) => /* @__PURE__ */ jsx(ConnectorPath, { connector }, connector.key)),
+        layout.connectors.map((connector) => /* @__PURE__ */ jsxRuntime.jsx(ConnectorPath, { connector }, connector.key)),
         layout.nodes.map((node, i) => {
           const nodeId = nodeIds[i];
           const label = nodeId ? nodeLabels?.get(nodeId) : void 0;
           const anchor = labelAnchor(node);
-          return /* @__PURE__ */ jsxs(
+          return /* @__PURE__ */ jsxRuntime.jsxs(
             "g",
             {
               ...smartArtNodeGroupProps(nodeId ?? node.key, layout.shadowFilter, label),
               children: [
-                label ? /* @__PURE__ */ jsx("title", { children: label }) : null,
-                /* @__PURE__ */ jsx(NodeShape, { node }),
-                node.text.length > 0 ? /* @__PURE__ */ jsx(
+                label ? /* @__PURE__ */ jsxRuntime.jsx("title", { children: label }) : null,
+                /* @__PURE__ */ jsxRuntime.jsx(NodeShape, { node }),
+                node.text.length > 0 ? /* @__PURE__ */ jsxRuntime.jsx(
                   SmartArtNodeText,
                   {
                     x: anchor.x,
@@ -17403,9 +17410,9 @@ function SmartArtRendererImpl({
   onUpdateElement,
   animationState
 }) {
-  const { t } = useTranslation();
+  const { t } = chunkK5KZYY7I_js.useTranslation();
   if (element.type !== "smartArt" || !element.smartArtData) {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "div",
       {
         className: `w-full h-full flex items-center justify-center text-[11px] text-white/80 pointer-events-none ${className}`,
@@ -17415,14 +17422,14 @@ function SmartArtRendererImpl({
   }
   const smartArtData = element.smartArtData;
   const { nodes, drawingShapes, chrome } = smartArtData;
-  const { nodes: revealedNodes } = resolveRevealedSmartArtNodes(
+  const { nodes: revealedNodes } = pptx.resolveRevealedSmartArtNodes(
     nodes,
     animationState,
     smartArtData.presLayoutVars
   );
-  const revealedShapes = drawingShapes && drawingShapes.length > 0 ? resolveRevealedDrawingShapes(drawingShapes, nodes, animationState) : drawingShapes;
+  const revealedShapes = drawingShapes && drawingShapes.length > 0 ? pptx.resolveRevealedDrawingShapes(drawingShapes, nodes, animationState) : drawingShapes;
   if (nodes.length === 0) {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "div",
       {
         className: `w-full h-full flex items-center justify-center text-[11px] text-white/80 pointer-events-none ${className}`,
@@ -17432,16 +17439,16 @@ function SmartArtRendererImpl({
   }
   const palette = resolvePalette(element);
   const style = resolveStyle(element);
-  const a11y = buildSmartArtA11y(smartArtData);
+  const a11y = pptx.buildSmartArtA11y(smartArtData);
   const nodeLabels = new Map(a11y.nodes.map((n) => [n.id, n.label]));
-  const editable = canEdit && Boolean(onUpdateElement) && canDrillDown(element);
+  const editable = canEdit && Boolean(onUpdateElement) && pptx.canDrillDown(element);
   const handleCommitNodeText = (nodeId, text) => {
-    if (!onUpdateElement || !shouldCommitSmartArtNodeText(smartArtData, nodeId, text)) {
+    if (!onUpdateElement || !pptx.shouldCommitSmartArtNodeText(smartArtData, nodeId, text)) {
       return;
     }
-    const updated = updateSmartArtNodeText(smartArtData, nodeId, text);
+    const updated = pptx$1.updateSmartArtNodeText(smartArtData, nodeId, text);
     const box = { width: element.width, height: element.height };
-    const reflowed = rebuildDrawingShapesIfCleared(
+    const reflowed = pptx.rebuildDrawingShapesIfCleared(
       updated,
       smartArtData.layout,
       resolveSmartArtDataPalette(updated),
@@ -17455,10 +17462,10 @@ function SmartArtRendererImpl({
     if (!onUpdateElement) {
       return;
     }
-    const next = setSmartArtNodeStyle(smartArtData, nodeId, { fillColor: fill });
+    const next = pptx$1.setSmartArtNodeStyle(smartArtData, nodeId, { fillColor: fill });
     if (next !== smartArtData) {
       const box = { width: element.width, height: element.height };
-      const reflowed = rebuildDrawingShapesIfCleared(
+      const reflowed = pptx.rebuildDrawingShapesIfCleared(
         next,
         smartArtData.layout,
         resolveSmartArtDataPalette(next),
@@ -17471,7 +17478,7 @@ function SmartArtRendererImpl({
   };
   let content;
   if (revealedShapes && revealedShapes.length > 0) {
-    content = /* @__PURE__ */ jsx(
+    content = /* @__PURE__ */ jsxRuntime.jsx(
       DrawingShapeRenderer,
       {
         elementId: element.id,
@@ -17484,7 +17491,7 @@ function SmartArtRendererImpl({
       }
     );
   } else {
-    const layout = computeSmartArtElementLayout(
+    const layout = pptx.computeSmartArtElementLayout(
       smartArtData,
       revealedNodes,
       { width: element.width, height: element.height },
@@ -17492,10 +17499,10 @@ function SmartArtRendererImpl({
       style,
       element.id
     );
-    const nodeIds = flattenNodes(revealedNodes).map((n) => n.id);
-    content = /* @__PURE__ */ jsx(SmartArtLayoutSvg, { layout, nodeIds, nodeLabels });
+    const nodeIds = pptx.flattenNodes(revealedNodes).map((n) => n.id);
+    content = /* @__PURE__ */ jsxRuntime.jsx(SmartArtLayoutSvg, { layout, nodeIds, nodeLabels });
   }
-  const body = editable ? /* @__PURE__ */ jsx(
+  const body = editable ? /* @__PURE__ */ jsxRuntime.jsx(
     SmartArtEditableLayer,
     {
       smartArtData,
@@ -17503,7 +17510,7 @@ function SmartArtRendererImpl({
       onCommitNodeText: handleCommitNodeText,
       palette,
       onChangeNodeStyle: handleChangeNodeStyle,
-      measureNodeRect: measureSvgViewportRect,
+      measureNodeRect: pptx.measureSvgViewportRect,
       children: content
     }
   ) : content;
@@ -17565,7 +17572,7 @@ function sameDiagramReveal(prev, next) {
   }
   return true;
 }
-var SmartArtRenderer = /* @__PURE__ */ React19.memo(SmartArtRendererImpl, arePropsEqual);
+var SmartArtRenderer = /* @__PURE__ */ React19__default.default.memo(SmartArtRendererImpl, arePropsEqual);
 function SmartArt3DView({
   element,
   className,
@@ -17574,12 +17581,12 @@ function SmartArt3DView({
   onUpdateElement,
   animationState
 }) {
-  const spec = useMemo(
-    () => resolveSmartArtThreeViewSpec(element, smartArt3D),
+  const spec = React19.useMemo(
+    () => pptx.resolveSmartArtThreeViewSpec(element, smartArt3D),
     [element, smartArt3D]
   );
   if (!spec) {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       SmartArtRenderer,
       {
         element,
@@ -17590,36 +17597,36 @@ function SmartArt3DView({
       }
     );
   }
-  const sceneNode = /* @__PURE__ */ jsx(ThreeView, { spec, interactive: Boolean(canEdit), textStyle: animationState?.textStyle, children: /* @__PURE__ */ jsx(SmartArtRenderer, { element, className }) });
+  const sceneNode = /* @__PURE__ */ jsxRuntime.jsx(ThreeView, { spec, interactive: Boolean(canEdit), textStyle: animationState?.textStyle, children: /* @__PURE__ */ jsxRuntime.jsx(SmartArtRenderer, { element, className }) });
   const editEnabled = canEdit && Boolean(onUpdateElement);
   const smartArtData = element.type === "smartArt" ? element.smartArtData : void 0;
   if (!editEnabled || !smartArtData) {
     return sceneNode;
   }
   const handleCommitNodeText = (nodeId, text) => {
-    const next = commitSmartArtNodeText(element, nodeId, text);
+    const next = pptx.commitSmartArtNodeText(element, nodeId, text);
     if (next) {
       onUpdateElement({ smartArtData: next });
     }
   };
   const handleChangeNodeStyle = (nodeId, fill) => {
-    const next = commitSmartArtNodeFill(element, nodeId, fill);
+    const next = pptx.commitSmartArtNodeFill(element, nodeId, fill);
     if (next) {
       onUpdateElement({ smartArtData: next });
     }
   };
-  return /* @__PURE__ */ jsxs("div", { className: "relative", style: { width: element.width, height: element.height }, children: [
+  return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "relative", style: { width: element.width, height: element.height }, children: [
     sceneNode,
-    /* @__PURE__ */ jsx("div", { className: "absolute inset-0", style: { zIndex: 1 }, children: /* @__PURE__ */ jsx(
+    /* @__PURE__ */ jsxRuntime.jsx("div", { className: "absolute inset-0", style: { zIndex: 1 }, children: /* @__PURE__ */ jsxRuntime.jsx(
       SmartArtEditableLayer,
       {
         smartArtData,
         canEdit: true,
         onCommitNodeText: handleCommitNodeText,
-        palette: resolvePalette$1(smartArtData),
+        palette: pptx.resolvePalette(smartArtData),
         onChangeNodeStyle: handleChangeNodeStyle,
-        measureNodeRect: measureSvgViewportRect,
-        children: /* @__PURE__ */ jsx("div", { className: "absolute inset-0 opacity-0", children: /* @__PURE__ */ jsx(SmartArtRenderer, { element, canEdit: false }) })
+        measureNodeRect: pptx.measureSvgViewportRect,
+        children: /* @__PURE__ */ jsxRuntime.jsx("div", { className: "absolute inset-0 opacity-0", children: /* @__PURE__ */ jsxRuntime.jsx(SmartArtRenderer, { element, canEdit: false }) })
       }
     ) })
   ] });
@@ -17631,8 +17638,8 @@ function SmartArtElement({
   onUpdateElement,
   animationState
 }) {
-  const { smartArt3D } = useContext(Rendering3DFlagsContext);
-  return /* @__PURE__ */ jsx(
+  const { smartArt3D } = React19.useContext(Rendering3DFlagsContext);
+  return /* @__PURE__ */ jsxRuntime.jsx(
     SmartArt3DView,
     {
       element,
@@ -17645,11 +17652,11 @@ function SmartArtElement({
   );
 }
 function groupIntoParagraphs(element, fieldContext) {
-  return groupIntoParagraphs$1(
+  return pptx.groupIntoParagraphs(
     element,
     fieldContext ? (seg) => {
       if (seg.fieldType) {
-        const substituted = substituteFieldText(
+        const substituted = chunkK5KZYY7I_js.substituteFieldText(
           seg.text,
           seg.fieldType,
           fieldContext,
@@ -17676,11 +17683,11 @@ function getAlignmentProps(align) {
   }
 }
 function getSegmentTspanProps(segment, element, fallbackColor, fitScale = 1) {
-  const paint = resolveWarpRunPaint(
+  const paint = pptx.resolveWarpRunPaint(
     segment,
     element.textStyle,
     fallbackColor,
-    DEFAULT_TEXT_FONT_SIZE
+    chunkK5KZYY7I_js.DEFAULT_TEXT_FONT_SIZE
   );
   return {
     fill: paint.fill,
@@ -17695,8 +17702,8 @@ function resolveSegmentFont(segment, element) {
   const s = segment.style || {};
   const family = s.fontFamily || element.textStyle?.fontFamily;
   return {
-    fontFamily: family ? getSubstituteFontFamily(family) : DEFAULT_FONT_FAMILY,
-    fontSizePx: s.fontSize ?? element.textStyle?.fontSize ?? DEFAULT_TEXT_FONT_SIZE,
+    fontFamily: family ? pptx$1.getSubstituteFontFamily(family) : chunkK5KZYY7I_js.DEFAULT_FONT_FAMILY,
+    fontSizePx: s.fontSize ?? element.textStyle?.fontSize ?? chunkK5KZYY7I_js.DEFAULT_TEXT_FONT_SIZE,
     bold: s.bold ?? element.textStyle?.bold,
     italic: s.italic ?? element.textStyle?.italic
   };
@@ -17707,15 +17714,15 @@ function EnvelopeGlyph({
   tspanProps
 }) {
   if (glyph.outlinePath) {
-    return /* @__PURE__ */ jsx("path", { d: glyph.outlinePath, fill: tspanProps.fill });
+    return /* @__PURE__ */ jsxRuntime.jsx("path", { d: glyph.outlinePath, fill: tspanProps.fill });
   }
   if (!glyph.slices || glyph.slices.length <= 1) {
-    return /* @__PURE__ */ jsx("text", { x: glyph.x, y: glyph.y, transform: glyph.transform, ...tspanProps, children: glyph.char });
+    return /* @__PURE__ */ jsxRuntime.jsx("text", { x: glyph.x, y: glyph.y, transform: glyph.transform, ...tspanProps, children: glyph.char });
   }
-  return /* @__PURE__ */ jsx("g", { "data-glyph-slices": glyph.slices.length, children: glyph.slices.map((slice, si) => {
+  return /* @__PURE__ */ jsxRuntime.jsx("g", { "data-glyph-slices": glyph.slices.length, children: glyph.slices.map((slice, si) => {
     const clipId = `${glyphKey}-s${si}`;
-    return /* @__PURE__ */ jsxs(React19.Fragment, { children: [
-      /* @__PURE__ */ jsx("clipPath", { id: clipId, clipPathUnits: "userSpaceOnUse", children: /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsxs(React19__default.default.Fragment, { children: [
+      /* @__PURE__ */ jsxRuntime.jsx("clipPath", { id: clipId, clipPathUnits: "userSpaceOnUse", children: /* @__PURE__ */ jsxRuntime.jsx(
         "rect",
         {
           x: slice.clipX0,
@@ -17724,7 +17731,7 @@ function EnvelopeGlyph({
           height: 2e5
         }
       ) }),
-      /* @__PURE__ */ jsx(
+      /* @__PURE__ */ jsxRuntime.jsx(
         "text",
         {
           x: glyph.x,
@@ -17745,7 +17752,7 @@ function EnvelopeLine({
   fallbackColor,
   lineIdPrefix
 }) {
-  return /* @__PURE__ */ jsx(Fragment, { children: glyphs.map((g, i) => /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(jsxRuntime.Fragment, { children: glyphs.map((g, i) => /* @__PURE__ */ jsxRuntime.jsx(
     EnvelopeGlyph,
     {
       glyphKey: `${lineIdPrefix}-g${i}`,
@@ -17762,33 +17769,33 @@ function WarpedText({
   fallbackColor,
   fieldContext
 }) {
-  useSyncExternalStore(
+  React19.useSyncExternalStore(
     glyphOutlineFontCache.subscribe,
     glyphOutlineFontCache.getSnapshot,
     glyphOutlineFontCache.getSnapshot
   );
-  if (!hasTextProperties(element)) {
+  if (!pptx$1.hasTextProperties(element)) {
     return null;
   }
   const textEl = element;
   const preset = textEl.textStyle?.textWarpPreset;
-  if (!preset || !shouldUseSvgWarp(preset)) {
+  if (!preset || !pptx.shouldUseSvgWarp(preset)) {
     return null;
   }
   const paragraphs = groupIntoParagraphs(textEl, fieldContext);
   if (paragraphs.length === 0) {
     return null;
   }
-  const pathIdPrefix = `warp-${svgIdToken(element.id)}`;
+  const pathIdPrefix = `warp-${pptx.svgIdToken(element.id)}`;
   const warpAdj = textEl.textStyle?.textWarpAdj;
   const warpAdj2 = textEl.textStyle?.textWarpAdj2;
   const align = textEl.textStyle?.align ?? "center";
   const { startOffset, textAnchor } = getAlignmentProps(align);
-  const baseFontSize = textEl.textStyle?.fontSize ?? DEFAULT_TEXT_FONT_SIZE;
-  const baseFontFamily = textEl.textStyle?.fontFamily ? getSubstituteFontFamily(textEl.textStyle.fontFamily) : DEFAULT_FONT_FAMILY;
-  const baseFill = normalizeHexColor(textEl.textStyle?.color, fallbackColor);
-  if (hasGlyphEnvelope(preset)) {
-    const perLine = buildGlyphEnvelopeBlock(
+  const baseFontSize = textEl.textStyle?.fontSize ?? chunkK5KZYY7I_js.DEFAULT_TEXT_FONT_SIZE;
+  const baseFontFamily = textEl.textStyle?.fontFamily ? pptx$1.getSubstituteFontFamily(textEl.textStyle.fontFamily) : chunkK5KZYY7I_js.DEFAULT_FONT_FAMILY;
+  const baseFill = chunkK5KZYY7I_js.normalizeHexColor(textEl.textStyle?.color, fallbackColor);
+  if (pptx.hasGlyphEnvelope(preset)) {
+    const perLine = pptx.buildGlyphEnvelopeBlock(
       preset,
       paragraphs.map(
         (para) => para.segments.map((seg, i) => ({
@@ -17805,7 +17812,7 @@ function WarpedText({
       getGlyphOutline,
       textEl.textStyle
     );
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       "svg",
       {
         width,
@@ -17816,7 +17823,7 @@ function WarpedText({
         "aria-hidden": "true",
         children: paragraphs.map((para, paraIdx) => {
           const glyphs = perLine[paraIdx] ?? [];
-          return /* @__PURE__ */ jsx(
+          return /* @__PURE__ */ jsxRuntime.jsx(
             EnvelopeLine,
             {
               paraSegments: para.segments,
@@ -17831,7 +17838,7 @@ function WarpedText({
       }
     );
   }
-  const layouts = warpParagraphLayouts(
+  const layouts = pptx.warpParagraphLayouts(
     preset,
     width,
     height,
@@ -17840,7 +17847,7 @@ function WarpedText({
     warpAdj2,
     textEl.textStyle
   );
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "svg",
     {
       width,
@@ -17855,7 +17862,7 @@ function WarpedText({
       },
       "aria-hidden": "true",
       children: [
-        /* @__PURE__ */ jsx("defs", { children: paragraphs.map((_para, i) => /* @__PURE__ */ jsx(
+        /* @__PURE__ */ jsxRuntime.jsx("defs", { children: paragraphs.map((_para, i) => /* @__PURE__ */ jsxRuntime.jsx(
           "path",
           {
             id: `${pathIdPrefix}-${i}`,
@@ -17864,21 +17871,21 @@ function WarpedText({
           },
           `${pathIdPrefix}-def-${i}`
         )) }),
-        paragraphs.map((para, paraIdx) => /* @__PURE__ */ jsx(
+        paragraphs.map((para, paraIdx) => /* @__PURE__ */ jsxRuntime.jsx(
           "text",
           {
             fontSize: baseFontSize,
             fontFamily: baseFontFamily,
             fill: baseFill,
-            fontWeight: resolveFontWeight(textEl.textStyle?.fontFamily, textEl.textStyle?.bold),
-            fontStyle: resolveFontItalic(textEl.textStyle?.fontFamily, textEl.textStyle?.italic) ? "italic" : "normal",
-            children: /* @__PURE__ */ jsx(
+            fontWeight: pptx.resolveFontWeight(textEl.textStyle?.fontFamily, textEl.textStyle?.bold),
+            fontStyle: pptx.resolveFontItalic(textEl.textStyle?.fontFamily, textEl.textStyle?.italic) ? "italic" : "normal",
+            children: /* @__PURE__ */ jsxRuntime.jsx(
               "textPath",
               {
                 href: `#${pathIdPrefix}-${paraIdx}`,
                 startOffset,
                 textAnchor,
-                children: para.segments.map((seg, segIdx) => /* @__PURE__ */ jsx(
+                children: para.segments.map((seg, segIdx) => /* @__PURE__ */ jsxRuntime.jsx(
                   "tspan",
                   {
                     ...getSegmentTspanProps(
@@ -17901,31 +17908,31 @@ function WarpedText({
   );
 }
 function renderEquationBox(el, interactive) {
-  if (!hasTextProperties(el) || !isEquationOnlyText(el.textSegments)) {
+  if (!pptx$1.hasTextProperties(el) || !pptx.isEquationOnlyText(el.textSegments)) {
     return null;
   }
   const equations = (el.textSegments ?? []).flatMap((segment, index) => {
-    const mathml = segment.equationXml ? convertOmmlToMathMl(segment.equationXml) : "";
+    const mathml = segment.equationXml ? pptx.convertOmmlToMathMl(segment.equationXml) : "";
     if (!mathml) {
       return [];
     }
-    const math = /* @__PURE__ */ jsx(
+    const math = /* @__PURE__ */ jsxRuntime.jsx(
       "span",
       {
         style: {
           display: "inline-block",
           verticalAlign: "middle",
-          fontFamily: EQUATION_FONT_FAMILY
+          fontFamily: pptx.EQUATION_FONT_FAMILY
         },
-        dangerouslySetInnerHTML: { __html: sanitizeMathMl(mathml) }
+        dangerouslySetInnerHTML: { __html: pptx.sanitizeMathMl(mathml) }
       }
     );
     if (!segment.equationNumber) {
-      return [/* @__PURE__ */ jsx(React19.Fragment, { children: math }, `${el.id}-eq-${index}`)];
+      return [/* @__PURE__ */ jsxRuntime.jsx(React19__default.default.Fragment, { children: math }, `${el.id}-eq-${index}`)];
     }
     const label = `(${segment.equationNumber})`;
     return [
-      /* @__PURE__ */ jsxs(
+      /* @__PURE__ */ jsxRuntime.jsxs(
         "span",
         {
           style: {
@@ -17935,9 +17942,9 @@ function renderEquationBox(el, interactive) {
             width: "100%"
           },
           children: [
-            /* @__PURE__ */ jsx("span", { style: { visibility: "hidden", whiteSpace: "nowrap" }, children: label }),
-            /* @__PURE__ */ jsx("span", { style: { flex: 1, textAlign: "center" }, children: math }),
-            /* @__PURE__ */ jsx("span", { style: { whiteSpace: "nowrap", fontFamily: EQUATION_FONT_FAMILY }, children: label })
+            /* @__PURE__ */ jsxRuntime.jsx("span", { style: { visibility: "hidden", whiteSpace: "nowrap" }, children: label }),
+            /* @__PURE__ */ jsxRuntime.jsx("span", { style: { flex: 1, textAlign: "center" }, children: math }),
+            /* @__PURE__ */ jsxRuntime.jsx("span", { style: { whiteSpace: "nowrap", fontFamily: pptx.EQUATION_FONT_FAMILY }, children: label })
           ]
         },
         `${el.id}-eq-${index}`
@@ -17947,17 +17954,17 @@ function renderEquationBox(el, interactive) {
   if (equations.length === 0) {
     return null;
   }
-  const style = buildEquationBlockStyle(
-    buildTextBlockStyle(el, {
-      fallbackColor: DEFAULT_TEXT_COLOR,
+  const style = pptx.buildEquationBlockStyle(
+    pptx.buildTextBlockStyle(el, {
+      fallbackColor: chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR,
       bodyLayout: true,
       pxLengths: true
     })
   );
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
-      className: cn("relative z-10 w-full h-full", interactive ? "" : "pointer-events-none"),
+      className: chunkK5KZYY7I_js.cn("relative z-10 w-full h-full", interactive ? "" : "pointer-events-none"),
       style,
       children: equations
     }
@@ -17978,14 +17985,14 @@ function renderTextElementBody(options) {
     placeholderPromptMode = "present",
     slideElements
   } = options;
-  const isLinkedTextBox$1 = isLinkedTextBox(el);
-  const linkedSegments = getOverflowSegments(el, slideElements);
-  const useSvgWarp = shouldUseSvgWarp(
-    hasTextProperties(el) ? el.textStyle?.textWarpPreset : void 0
+  const isLinkedTextBox = pptx.isLinkedTextBox(el);
+  const linkedSegments = pptx.getOverflowSegments(el, slideElements);
+  const useSvgWarp = pptx.shouldUseSvgWarp(
+    pptx$1.hasTextProperties(el) ? el.textStyle?.textWarpPreset : void 0
   );
-  const scene3dStyle = hasTextProperties(el) ? buildTextBody3DSceneStyle(el.textStyle, { width: el.width, height: el.height }) : void 0;
-  const rotationTransform = getTextBodyRotationTransform(el);
-  const compensation = getTextCompensationStyle(el);
+  const scene3dStyle = pptx$1.hasTextProperties(el) ? chunkK5KZYY7I_js.buildTextBody3DSceneStyle(el.textStyle, { width: el.width, height: el.height }) : void 0;
+  const rotationTransform = pptx.getTextBodyRotationTransform(el);
+  const compensation = pptx.getTextCompensationStyle(el);
   const composedTransform = [rotationTransform, compensation?.transform, scene3dStyle?.transform].filter(Boolean).join(" ") || void 0;
   const transformStyle = {
     transform: composedTransform,
@@ -18005,50 +18012,50 @@ function renderTextElementBody(options) {
     // those presets, since the homography path above never sets it.
     ...scene3dStyle?.perspectiveOrigin ? { perspectiveOrigin: scene3dStyle.perspectiveOrigin } : {},
     ...scene3dStyle?.transformStyle ? { transformStyle: scene3dStyle.transformStyle } : {},
-    ...isLinkedTextBox$1 ? { overflow: "hidden" } : {}
+    ...isLinkedTextBox ? { overflow: "hidden" } : {}
   };
-  const placeholderPrompt = placeholderPromptDescriptor(el, placeholderPromptMode);
+  const placeholderPrompt = pptx.placeholderPromptDescriptor(el, placeholderPromptMode);
   const shouldRenderText = isTxtEl || placeholderPrompt !== null;
   const equationBox = shouldRenderText ? renderEquationBox(el, Boolean(onHyperlinkClick)) : null;
-  return /* @__PURE__ */ jsxs(Fragment, { children: [
+  return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
     vecShape,
     equationBox,
-    shouldRenderText && !equationBox && (useSvgWarp ? /* @__PURE__ */ jsx(
+    shouldRenderText && !equationBox && (useSvgWarp ? /* @__PURE__ */ jsxRuntime.jsx(
       "div",
       {
-        className: cn(
+        className: chunkK5KZYY7I_js.cn(
           "relative z-10 w-full h-full",
           onHyperlinkClick ? "" : "pointer-events-none"
         ),
-        style: { ...getTextLayoutStyle(el), ...transformStyle },
-        children: /* @__PURE__ */ jsx(
+        style: { ...chunkK5KZYY7I_js.getTextLayoutStyle(el), ...transformStyle },
+        children: /* @__PURE__ */ jsxRuntime.jsx(
           WarpedText,
           {
             element: el,
             width: el.width,
             height: el.height,
-            fallbackColor: DEFAULT_TEXT_COLOR,
+            fallbackColor: chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR,
             findHighlights: findHl,
             fieldContext
           }
         )
       }
-    ) : /* @__PURE__ */ jsx(
+    ) : /* @__PURE__ */ jsxRuntime.jsx(
       "div",
       {
-        className: cn(
+        className: chunkK5KZYY7I_js.cn(
           "relative z-10 w-full h-full whitespace-pre-wrap break-words leading-[1.3]",
           onHyperlinkClick ? "" : "pointer-events-none"
         ),
         style: {
-          ...getTextLayoutStyle(el),
+          ...chunkK5KZYY7I_js.getTextLayoutStyle(el),
           ...txtS,
-          ...getTextWarpStyle(txtSE),
+          ...chunkK5KZYY7I_js.getTextWarpStyle(txtSE),
           ...transformStyle
         },
-        children: renderTextSegments(
+        children: chunkK5KZYY7I_js.renderTextSegments(
           el,
-          DEFAULT_TEXT_COLOR,
+          chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR,
           void 0,
           findHl,
           onHyperlinkClick,
@@ -18070,16 +18077,16 @@ function ZoomElementRenderer({
   onZoomClick,
   sourceSlideIndex
 }) {
-  const { t } = useTranslation();
-  const summaryView = buildSummaryZoomView(
+  const { t } = chunkK5KZYY7I_js.useTranslation();
+  const summaryView = pptx.buildSummaryZoomView(
     element,
-    (index) => zoomTargetInfo(slides?.[index], canvasSize),
+    (index) => pptx.zoomTargetInfo(slides?.[index], canvasSize),
     // The tile captions and aria-labels are built in shared; without this the
     // slide subtitle and the container's aria-label stay English.
     (key, params) => t(key, params ?? {})
   );
   if (summaryView) {
-    return /* @__PURE__ */ jsxs(
+    return /* @__PURE__ */ jsxRuntime.jsxs(
       "div",
       {
         className: "zoom-element-container zoom-summary-container",
@@ -18089,7 +18096,7 @@ function ZoomElementRenderer({
         role: "group",
         "aria-label": summaryView.ariaLabel,
         children: [
-          summaryView.tiles.map((tile) => /* @__PURE__ */ jsx(
+          summaryView.tiles.map((tile) => /* @__PURE__ */ jsxRuntime.jsx(
             "div",
             {
               className: "zoom-summary-tile",
@@ -18134,7 +18141,7 @@ function ZoomElementRenderer({
                   );
                 }
               },
-              children: tile.imageSrc ? /* @__PURE__ */ jsx(
+              children: tile.imageSrc ? /* @__PURE__ */ jsxRuntime.jsx(
                 "img",
                 {
                   src: tile.imageSrc,
@@ -18142,14 +18149,14 @@ function ZoomElementRenderer({
                   draggable: false,
                   style: { width: "100%", height: "100%", objectFit: "contain" }
                 }
-              ) : /* @__PURE__ */ jsxs(Fragment, { children: [
-                /* @__PURE__ */ jsx("div", { children: tile.label }),
-                /* @__PURE__ */ jsx("div", { children: tile.slideLabel })
+              ) : /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
+                /* @__PURE__ */ jsxRuntime.jsx("div", { children: tile.label }),
+                /* @__PURE__ */ jsxRuntime.jsx("div", { children: tile.slideLabel })
               ] })
             },
             tile.key
           )),
-          /* @__PURE__ */ jsx("div", { style: { position: "absolute", right: 4, bottom: 4, fontSize: 9 }, children: t("pptx.zoom.summaryZoom") })
+          /* @__PURE__ */ jsxRuntime.jsx("div", { style: { position: "absolute", right: 4, bottom: 4, fontSize: 9 }, children: t("pptx.zoom.summaryZoom") })
         ]
       }
     );
@@ -18160,7 +18167,7 @@ function ZoomElementRenderer({
       return;
     }
     e.stopPropagation();
-    const target = resolveZoomNavigationTarget(element);
+    const target = pptx.resolveZoomNavigationTarget(element);
     if (target) {
       onZoomClick(target, sourceSlideIndex ?? 0);
     }
@@ -18172,14 +18179,14 @@ function ZoomElementRenderer({
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
       e.stopPropagation();
-      const target = resolveZoomNavigationTarget(element);
+      const target = pptx.resolveZoomNavigationTarget(element);
       if (target) {
         onZoomClick(target, sourceSlideIndex ?? 0);
       }
     }
   };
-  const preview = zoomPreviewSource(element, zoomTargetInfo(targetSlide, canvasSize));
-  return /* @__PURE__ */ jsxs(
+  const preview = pptx.zoomPreviewSource(element, pptx.zoomTargetInfo(targetSlide, canvasSize));
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       className: "zoom-element-container",
@@ -18202,7 +18209,7 @@ function ZoomElementRenderer({
       tabIndex: isPresentationMode ? 0 : -1,
       "aria-label": `Zoom to slide ${element.targetSlideIndex + 1}${element.zoomType === "section" && element.targetSectionId ? ` (section: ${element.targetSectionId})` : ""}`,
       children: [
-        preview ? /* @__PURE__ */ jsx(
+        preview ? /* @__PURE__ */ jsxRuntime.jsx(
           "img",
           {
             src: preview,
@@ -18210,8 +18217,8 @@ function ZoomElementRenderer({
             draggable: false,
             style: { width: "100%", height: "100%", objectFit: "contain" }
           }
-        ) : /* @__PURE__ */ jsx(ZoomSlideThumbnail, { targetSlide, slideIndex: element.targetSlideIndex }),
-        isPresentationMode && /* @__PURE__ */ jsx(
+        ) : /* @__PURE__ */ jsxRuntime.jsx(ZoomSlideThumbnail, { targetSlide, slideIndex: element.targetSlideIndex }),
+        isPresentationMode && /* @__PURE__ */ jsxRuntime.jsx(
           "div",
           {
             className: "zoom-hover-overlay",
@@ -18224,7 +18231,7 @@ function ZoomElementRenderer({
             }
           }
         ),
-        /* @__PURE__ */ jsx(
+        /* @__PURE__ */ jsxRuntime.jsx(
           "div",
           {
             style: {
@@ -18252,7 +18259,7 @@ function ZoomSlideThumbnail({
 }) {
   const bgColor = targetSlide?.backgroundColor || "#f0f0f0";
   const slideLabel = targetSlide ? `Slide ${targetSlide.slideNumber}` : `Slide ${slideIndex + 1}`;
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       "data-testid": "zoom-thumbnail",
@@ -18267,7 +18274,7 @@ function ZoomSlideThumbnail({
         border: "1px solid rgba(0, 0, 0, 0.1)"
       },
       children: [
-        /* @__PURE__ */ jsx(
+        /* @__PURE__ */ jsxRuntime.jsx(
           "div",
           {
             style: {
@@ -18279,7 +18286,7 @@ function ZoomSlideThumbnail({
             children: slideLabel
           }
         ),
-        targetSlide?.sectionName && /* @__PURE__ */ jsx(
+        targetSlide?.sectionName && /* @__PURE__ */ jsxRuntime.jsx(
           "div",
           {
             style: {
@@ -18294,8 +18301,8 @@ function ZoomSlideThumbnail({
   );
 }
 function CameoPreview() {
-  const { t } = useTranslation();
-  return React19.createElement("pptx-ui-cameo-preview", {
+  const { t } = chunkK5KZYY7I_js.useTranslation();
+  return React19__default.default.createElement("pptx-ui-cameo-preview", {
     "camera-label": t("pptx.insert.cameo"),
     "unavailable-label": t("pptx.cameo.unavailable")
   });
@@ -18345,7 +18352,7 @@ function renderBody(options) {
   } = options;
   const animationState = presentationElementStates?.get(el.id);
   if (el.type === "model3d") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       Model3DRenderer,
       {
         element: el,
@@ -18356,7 +18363,7 @@ function renderBody(options) {
     );
   }
   if (el.type === "zoom") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       ZoomElementRenderer,
       {
         element: el,
@@ -18369,16 +18376,16 @@ function renderBody(options) {
     );
   }
   if (isImg) {
-    return /* @__PURE__ */ jsxs("div", { className: "absolute inset-0 pointer-events-none", style: getImageSurfaceStyle(el), children: [
+    return /* @__PURE__ */ jsxRuntime.jsxs("div", { className: "absolute inset-0 pointer-events-none", style: chunkK5KZYY7I_js.getImageSurfaceStyle(el), children: [
       renderImg(el, imgStyle, imgFilter, imgAlt, imgOpacity),
-      !isStaticSurface && (el.type === "image" || el.type === "picture") && el.liveFeed ? /* @__PURE__ */ jsx(CameoPreview, {}) : null,
-      vecShape ? /* @__PURE__ */ jsx("div", { className: "pointer-events-none absolute inset-0", children: vecShape }) : null
+      !isStaticSurface && (el.type === "image" || el.type === "picture") && el.liveFeed ? /* @__PURE__ */ jsxRuntime.jsx(CameoPreview, {}) : null,
+      vecShape ? /* @__PURE__ */ jsxRuntime.jsx("div", { className: "pointer-events-none absolute inset-0", children: vecShape }) : null
     ] });
   }
   if (isEditing) {
-    return /* @__PURE__ */ jsxs(Fragment, { children: [
+    return /* @__PURE__ */ jsxRuntime.jsxs(jsxRuntime.Fragment, { children: [
       vecShape,
-      /* @__PURE__ */ jsx(
+      /* @__PURE__ */ jsxRuntime.jsx(
         InlineTextEditor,
         {
           initialText: editText,
@@ -18387,7 +18394,7 @@ function renderBody(options) {
           textDirection: txtSE?.textDirection,
           textStyle: txtS,
           textStyleRaw: txtSE,
-          layoutStyle: getTextLayoutStyle(el),
+          layoutStyle: chunkK5KZYY7I_js.getTextLayoutStyle(el),
           element: el,
           onCommit,
           onCancel,
@@ -18398,7 +18405,7 @@ function renderBody(options) {
     ] });
   }
   if (el.type === "table") {
-    return renderTableElement(el, txtS, {
+    return chunkK5KZYY7I_js.renderTableElement(el, txtS, {
       editable: isSel,
       selectedCell: isSel ? tableSt : null,
       onSelectCell: onCellSel,
@@ -18409,7 +18416,7 @@ function renderBody(options) {
     });
   }
   if (el.type === "chart") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       ChartElementView,
       {
         element: el,
@@ -18420,7 +18427,7 @@ function renderBody(options) {
     );
   }
   if (el.type === "smartArt") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       SmartArtElement,
       {
         element: el,
@@ -18431,7 +18438,7 @@ function renderBody(options) {
     );
   }
   if (el.type === "media") {
-    return renderMediaElement(el, media, {
+    return chunkK5KZYY7I_js.renderMediaElement(el, media, {
       // Present mode autoplays every media element on the active slide,
       // not only ones persisted with their own `autoPlay` flag (matching
       // the other four bindings' unconditional `presenting`-gated
@@ -18443,7 +18450,7 @@ function renderBody(options) {
       isPresentationMode: isPresentationPassive,
       // A still of a slide never carries a transport, whatever the canvas
       // does. The rule is shared so the five bindings cannot drift on it.
-      showTransport: mediaTransportVisible({
+      showTransport: pptx.mediaTransportVisible({
         presenting: isPresentationPassive === true,
         preview: isStaticSurface === true
       }),
@@ -18452,13 +18459,13 @@ function renderBody(options) {
       preview: isStaticSurface === true,
       onPlayStateChange: handleMediaPlayStateChange,
       // PowerPoint's Normal view: a control bar while selected or hovered.
-      ...mediaControlBarEnabled({
+      ...pptx.mediaControlBarEnabled({
         presenting: isPresentationPassive === true,
         preview: isStaticSurface === true
       }) ? { controlBar: { selected: isSel === true } } : {}
     });
   }
-  if (doInk && isInkElement(el)) {
+  if (doInk && pptx$1.isInkElement(el)) {
     return renderInk(el, {
       replay: isPresentationPassive,
       pressureSensitive: true
@@ -18470,11 +18477,11 @@ function renderBody(options) {
     });
   }
   if (el.type === "ole") {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       OleRenderer,
       {
         element: el,
-        showActions: oleActionsVisible({
+        showActions: pptx.oleActionsVisible({
           presenting: isPresentationPassive === true,
           preview: isStaticSurface === true
         })
@@ -18483,32 +18490,32 @@ function renderBody(options) {
   }
   if (doGrp && el.type === "group" && el.children) {
     if (renderGroupChild) {
-      return /* @__PURE__ */ jsx("div", { className: "relative w-full h-full pointer-events-none", children: el.children.map(renderGroupChild) });
+      return /* @__PURE__ */ jsxRuntime.jsx("div", { className: "relative w-full h-full pointer-events-none", children: el.children.map(renderGroupChild) });
     }
-    return renderGroup(el.children, getGroupChildParentFill(el));
+    return renderGroup(el.children, pptx.getGroupChildParentFill(el));
   }
-  if (shouldRenderFallbackLabel(el, isTxtEl)) {
-    return /* @__PURE__ */ jsx("div", { className: "w-full h-full flex items-center justify-center text-[11px] text-white/80 pointer-events-none", children: getElementLabel(el) });
+  if (chunkK5KZYY7I_js.shouldRenderFallbackLabel(el, isTxtEl)) {
+    return /* @__PURE__ */ jsxRuntime.jsx("div", { className: "w-full h-full flex items-center justify-center text-[11px] text-white/80 pointer-events-none", children: chunkK5KZYY7I_js.getElementLabel(el) });
   }
   return renderTextElementBody(options);
 }
 function defaultTextColorForFill(fillColor) {
   const hex = String(fillColor ?? "").replace(/^#/u, "");
   if (!/^[0-9a-f]{6}$/iu.test(hex)) {
-    return DEFAULT_TEXT_COLOR;
+    return chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR;
   }
   const channels = [0, 2, 4].map((offset) => Number.parseInt(hex.slice(offset, offset + 2), 16) / 255).map((channel) => channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4);
   const luminance = channels[0] * 0.2126 + channels[1] * 0.7152 + channels[2] * 0.0722;
-  return luminance > 0.179 ? DEFAULT_TEXT_COLOR : "#ffffff";
+  return luminance > 0.179 ? chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR : "#ffffff";
 }
 function getStaticElementVisualState(element, parentGroupFill) {
-  const style = hasShapeProperties(element) ? element.shapeStyle : void 0;
-  const hasFill = style?.fillColor !== void 0 && style.fillColor !== "transparent" || Boolean(buildCssGradientFromShapeStyle(style) || style?.fillGradient) || style?.fillMode === "pattern" && Boolean(style.fillPatternPreset);
-  const fill = normalizeHexColor(style?.fillColor, DEFAULT_FILL_COLOR);
-  const strokeWidth = paintedStrokeWidth(style);
-  const stroke = normalizeHexColor(style?.strokeColor, DEFAULT_STROKE_COLOR);
-  const baseVisualStyle = getShapeVisualStyle(element, hasFill, fill, strokeWidth, stroke);
-  const inheritedFill = resolveGroupChildFill(element, parentGroupFill);
+  const style = pptx$1.hasShapeProperties(element) ? element.shapeStyle : void 0;
+  const hasFill = style?.fillColor !== void 0 && style.fillColor !== "transparent" || Boolean(chunkK5KZYY7I_js.buildCssGradientFromShapeStyle(style) || style?.fillGradient) || style?.fillMode === "pattern" && Boolean(style.fillPatternPreset);
+  const fill = chunkK5KZYY7I_js.normalizeHexColor(style?.fillColor, chunkK5KZYY7I_js.DEFAULT_FILL_COLOR);
+  const strokeWidth = pptx.paintedStrokeWidth(style);
+  const stroke = chunkK5KZYY7I_js.normalizeHexColor(style?.strokeColor, chunkK5KZYY7I_js.DEFAULT_STROKE_COLOR);
+  const baseVisualStyle = chunkK5KZYY7I_js.getShapeVisualStyle(element, hasFill, fill, strokeWidth, stroke);
+  const inheritedFill = pptx.resolveGroupChildFill(element, parentGroupFill);
   const visualStyle = inheritedFill ? {
     ...baseVisualStyle,
     backgroundColor: inheritedFill.backgroundColor,
@@ -18517,14 +18524,14 @@ function getStaticElementVisualState(element, parentGroupFill) {
     backgroundSize: inheritedFill.backgroundSize,
     backgroundPosition: inheritedFill.backgroundPosition
   } : baseVisualStyle;
-  const textStyle = getTextStyleForElement(
+  const textStyle = chunkK5KZYY7I_js.getTextStyleForElement(
     element,
-    element.type === "shape" && hasFill ? defaultTextColorForFill(fill) : DEFAULT_TEXT_COLOR
+    element.type === "shape" && hasFill ? defaultTextColorForFill(fill) : chunkK5KZYY7I_js.DEFAULT_TEXT_COLOR
   );
   const isImage = element.type === "picture" || element.type === "image";
-  const letsTextOverflow = hasTextProperties(element) && Boolean(element.text?.trim());
-  const shapeType = hasShapeProperties(element) ? element.shapeType : void 0;
-  const isCallout = isWedgeCalloutPresetShape(shapeType) || String(shapeType ?? "").toLowerCase().includes("callout");
+  const letsTextOverflow = pptx$1.hasTextProperties(element) && Boolean(element.text?.trim());
+  const shapeType = pptx$1.hasShapeProperties(element) ? element.shapeType : void 0;
+  const isCallout = pptx.isWedgeCalloutPresetShape(shapeType) || String(shapeType ?? "").toLowerCase().includes("callout");
   return {
     hasFill,
     fill,
@@ -18540,11 +18547,11 @@ function getStaticElementVisualState(element, parentGroupFill) {
 function getStaticElementInteractionState(element, hasActionHandler, exposeElementId) {
   const action = element.actionClick;
   const isActionable = Boolean(action && hasActionHandler);
-  const contractRole = exposeElementId ? getAriaRole$1(element, { actionable: isElementActionable(element) }) : isActionable ? "button" : void 0;
+  const contractRole = exposeElementId ? pptx.getAriaRole(element, { actionable: pptx.isElementActionable(element) }) : isActionable ? "button" : void 0;
   return { action, isActionable, contractRole };
 }
 function getStaticElementWrapperClassName(element, visual, positioned, isActionable) {
-  const overflowClass = visual.isImage || visual.strokeWidth > 0 || element.type === "group" || isConnectorOrLineElement(element) || visual.isCallout || visual.letsTextOverflow ? "" : "overflow-hidden";
+  const overflowClass = visual.isImage || visual.strokeWidth > 0 || element.type === "group" || chunkK5KZYY7I_js.isConnectorOrLineElement(element) || visual.isCallout || visual.letsTextOverflow ? "" : "overflow-hidden";
   const pointerClass = isActionable ? "pointer-events-auto cursor-pointer" : "pointer-events-none";
   return `${positioned ? "absolute" : "relative"} ${overflowClass} ${pointerClass}`;
 }
@@ -18569,8 +18576,8 @@ function StaticElementRendererImpl({
   exposeElementId = false,
   suppressReflection = false
 }) {
-  probeElementRenderFault(element);
-  if (!isElementRendered(element)) {
+  pptx.probeElementRenderFault(element);
+  if (!pptx.isElementRendered(element)) {
     return null;
   }
   const {
@@ -18589,7 +18596,7 @@ function StaticElementRendererImpl({
     Boolean(onActionClick),
     exposeElementId
   );
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       "data-static-element-type": element.type,
@@ -18603,8 +18610,8 @@ function StaticElementRendererImpl({
         isActionable
       ),
       role: contractRole,
-      "aria-label": exposeElementId ? getAriaLabel(element) : void 0,
-      "aria-roledescription": exposeElementId ? getAriaRoleDescription(element) : void 0,
+      "aria-label": exposeElementId ? pptx.getAriaLabel(element) : void 0,
+      "aria-roledescription": exposeElementId ? pptx.getAriaRoleDescription(element) : void 0,
       tabIndex: isActionable ? 0 : void 0,
       title: isActionable ? action?.tooltip || action?.url || void 0 : void 0,
       onClick: isActionable ? (event) => {
@@ -18628,7 +18635,7 @@ function StaticElementRendererImpl({
         top: positioned ? element.y : void 0,
         width: positioned ? Math.max(element.width, 1) : "100%",
         height: positioned ? Math.max(element.height, 1) : "100%",
-        transform: positioned ? getElementTransform(element) : void 0,
+        transform: positioned ? chunkK5KZYY7I_js.getElementTransform(element) : void 0,
         transformOrigin: "center",
         zIndex,
         ...visualStyle,
@@ -18645,8 +18652,8 @@ function StaticElementRendererImpl({
         animation
       },
       children: [
-        getShapeEffectLayerPlacement(element).beforeBody && /* @__PURE__ */ jsx(ShapeEffectOverlay, { element, suppressReflection }),
-        element.type === "group" ? /* @__PURE__ */ jsx("div", { className: "relative w-full h-full", children: (element.children ?? []).map((child, index) => /* @__PURE__ */ jsx(
+        pptx.getShapeEffectLayerPlacement(element).beforeBody && /* @__PURE__ */ jsxRuntime.jsx(ShapeEffectOverlay, { element, suppressReflection }),
+        element.type === "group" ? /* @__PURE__ */ jsxRuntime.jsx("div", { className: "relative w-full h-full", children: (element.children ?? []).map((child, index) => /* @__PURE__ */ jsxRuntime.jsx(
           StaticElementRenderer,
           {
             element: child,
@@ -18657,7 +18664,7 @@ function StaticElementRendererImpl({
             zIndex: index,
             fieldContext,
             tableStyleContext,
-            parentGroupFill: getGroupChildParentFill(element, parentGroupFill),
+            parentGroupFill: pptx.getGroupChildParentFill(element, parentGroupFill),
             onActionClick,
             actionRequiresModifier,
             exposeElementId
@@ -18669,20 +18676,20 @@ function StaticElementRendererImpl({
           isEditing: false,
           editText: "",
           spellCheck: false,
-          txtSE: hasTextProperties(element) ? element.textStyle : void 0,
+          txtSE: pptx$1.hasTextProperties(element) ? element.textStyle : void 0,
           txtS: textStyle,
-          vecShape: renderVectorShape(
+          vecShape: chunkK5KZYY7I_js.renderVectorShape(
             element,
             isImage ? false : hasFill,
             fill,
             strokeWidth,
             stroke
           ),
-          imgStyle: imageAnimation ? { ...getImageRenderStyle(element), animation: imageAnimation } : getImageRenderStyle(element),
-          imgFilter: getImageEffectsFilter(element),
-          imgOpacity: getImageEffectsOpacity(element),
+          imgStyle: imageAnimation ? { ...chunkK5KZYY7I_js.getImageRenderStyle(element), animation: imageAnimation } : chunkK5KZYY7I_js.getImageRenderStyle(element),
+          imgFilter: chunkK5KZYY7I_js.getImageEffectsFilter(element),
+          imgOpacity: chunkK5KZYY7I_js.getImageEffectsOpacity(element),
           imgAlt: "",
-          isTxtEl: isEditableTextElement(element),
+          isTxtEl: chunkK5KZYY7I_js.isEditableTextElement(element),
           media: mediaDataUrls,
           tableSt: null,
           isSel: false,
@@ -18706,26 +18713,26 @@ function StaticElementRendererImpl({
           canEditSmartArt: false,
           canEditChart: false
         }),
-        getShapeEffectLayerPlacement(element).afterBody && /* @__PURE__ */ jsx(ShapeEffectOverlay, { element, suppressReflection })
+        pptx.getShapeEffectLayerPlacement(element).afterBody && /* @__PURE__ */ jsxRuntime.jsx(ShapeEffectOverlay, { element, suppressReflection })
       ]
     }
   );
 }
 var StaticElementRenderer = /* @__PURE__ */ withDisplayName(
-  /* @__PURE__ */ React19.memo(
+  /* @__PURE__ */ React19__default.default.memo(
     // oxlint-disable-next-line prefer-arrow-callback -- keep the wrapper named in React stacks
     function StaticElementRendererBoundary(props) {
       const element = useLinkedContentView(props.element);
       const activeSlide = useLinkedContentView(props.activeSlide);
       const allSlides = useLinkedContentView(props.allSlides);
       const tableStyleContext = useLinkedContentView(props.tableStyleContext);
-      return /* @__PURE__ */ jsx(
+      return /* @__PURE__ */ jsxRuntime.jsx(
         ElementErrorBoundary,
         {
           element: props.element,
           slideId: props.activeSlide?.id,
           onElementRenderError: props.onElementRenderError,
-          children: /* @__PURE__ */ jsx(
+          children: /* @__PURE__ */ jsxRuntime.jsx(
             StaticElementRendererImpl,
             {
               ...props,
@@ -18751,22 +18758,22 @@ function SlideLayer({
   const slide = useLinkedContentView(modelSlide);
   const safeWidth = Math.max(canvasSize.width, 1);
   const safeHeight = Math.max(canvasSize.height, 1);
-  const elements = [...visibleTemplateElements(slide, templateElements), ...slide.elements];
-  return /* @__PURE__ */ jsxs(
+  const elements = [...pptx.visibleTemplateElements(slide, templateElements), ...slide.elements];
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       className: "relative overflow-hidden",
       style: {
         width: safeWidth,
         height: safeHeight,
-        backgroundColor: slide.backgroundColor ? normalizeHexColor(slide.backgroundColor, "#ffffff") : "#ffffff",
+        backgroundColor: slide.backgroundColor ? chunkK5KZYY7I_js.normalizeHexColor(slide.backgroundColor, "#ffffff") : "#ffffff",
         backgroundImage: slide.backgroundImage ? `url(${slide.backgroundImage})` : slide.backgroundGradient ? slide.backgroundGradient : void 0,
         backgroundSize: slide.backgroundImage ? "cover" : void 0,
         backgroundPosition: slide.backgroundImage ? "center" : void 0
       },
       children: [
-        /* @__PURE__ */ jsx(SlideBackgroundImageLayer, { slide }),
-        elements.map((element, index) => /* @__PURE__ */ jsx(
+        /* @__PURE__ */ jsxRuntime.jsx(SlideBackgroundImageLayer, { slide }),
+        elements.map((element, index) => /* @__PURE__ */ jsxRuntime.jsx(
           StaticElementRenderer,
           {
             element,
@@ -18791,14 +18798,14 @@ function FragmentedTransitionLayer({
   layerName,
   onElementRenderError
 }) {
-  return /* @__PURE__ */ jsx(
+  return /* @__PURE__ */ jsxRuntime.jsx(
     "div",
     {
       "data-pptx-transition-layer": layerName,
       "data-pptx-transition-fragments": layer.keyframesName,
       className: "pptx-react-transition-layer absolute inset-0",
       style: { zIndex },
-      children: layer.fragments.map((fragment) => /* @__PURE__ */ jsx(
+      children: layer.fragments.map((fragment) => /* @__PURE__ */ jsxRuntime.jsx(
         "div",
         {
           "data-pptx-transition-fragment": fragment.id,
@@ -18814,7 +18821,7 @@ function FragmentedTransitionLayer({
             willChange: "transform, opacity",
             ...fragment.vars
           },
-          children: /* @__PURE__ */ jsx(
+          children: /* @__PURE__ */ jsxRuntime.jsx(
             "div",
             {
               style: {
@@ -18823,9 +18830,9 @@ function FragmentedTransitionLayer({
                 flexShrink: 0,
                 transform: `scale(${scale})`,
                 transformOrigin: "center",
-                ...deviceStrokeStageStyle(scale)
+                ...pptx.deviceStrokeStageStyle(scale)
               },
-              children: /* @__PURE__ */ jsx(
+              children: /* @__PURE__ */ jsxRuntime.jsx(
                 SlideLayer,
                 {
                   slide,
@@ -18843,7 +18850,7 @@ function FragmentedTransitionLayer({
   );
 }
 function overlayEntries(plan, incomingSlide) {
-  const slots = morphOverlayElementSlots(plan);
+  const slots = pptx.morphOverlayElementSlots(plan);
   return plan.overlayLayers.filter((layer) => layer.side === "outgoing" || incomingSlide !== void 0).flatMap((layer) => layer.elements.map((element) => ({ element, side: layer.side }))).map((entry, index) => ({ ...entry, zIndex: slots.elements.get(entry.element.id) ?? index }));
 }
 function MorphTransitionOverlay({
@@ -18855,8 +18862,8 @@ function MorphTransitionOverlay({
   containerRef,
   onElementRenderError
 }) {
-  const groupSlots = morphOverlayElementSlots(morphPlan).groups;
-  return /* @__PURE__ */ jsxs(
+  const groupSlots = pptx.morphOverlayElementSlots(morphPlan).groups;
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       ref: containerRef,
@@ -18865,12 +18872,12 @@ function MorphTransitionOverlay({
       className: "pptx-react-transition-overlay absolute inset-0 pointer-events-none overflow-hidden",
       style: { zIndex: 40 },
       children: [
-        /* @__PURE__ */ jsx("style", { children: [
+        /* @__PURE__ */ jsxRuntime.jsx("style", { children: [
           morphPlan.keyframesCss,
-          buildMorphOutlineRules(morphPlan, "data-pptx-morph-outgoing"),
-          buildMorphOutlineRules(morphPlan, "data-pptx-morph-lifted")
+          pptx.buildMorphOutlineRules(morphPlan, "data-pptx-morph-outgoing"),
+          pptx.buildMorphOutlineRules(morphPlan, "data-pptx-morph-lifted")
         ].filter(Boolean).join("\n") }),
-        /* @__PURE__ */ jsx("div", { className: "absolute inset-0 flex items-center justify-center", children: /* @__PURE__ */ jsxs(
+        /* @__PURE__ */ jsxRuntime.jsx("div", { className: "absolute inset-0 flex items-center justify-center", children: /* @__PURE__ */ jsxRuntime.jsxs(
           "div",
           {
             style: {
@@ -18887,17 +18894,17 @@ function MorphTransitionOverlay({
               flexShrink: 0,
               transform: `scale(${scale})`,
               transformOrigin: "center",
-              ...deviceStrokeStageStyle(scale),
+              ...pptx.deviceStrokeStageStyle(scale),
               position: "relative"
             },
             children: [
               overlayEntries(morphPlan, incomingSlide).map(
-                ({ element, side, zIndex }) => side === "outgoing" ? /* @__PURE__ */ jsx(
+                ({ element, side, zIndex }) => side === "outgoing" ? /* @__PURE__ */ jsxRuntime.jsx(
                   "div",
                   {
                     "data-pptx-morph-outgoing": element.id,
                     style: { position: "absolute", inset: 0 },
-                    children: /* @__PURE__ */ jsx(
+                    children: /* @__PURE__ */ jsxRuntime.jsx(
                       StaticElementRenderer,
                       {
                         element,
@@ -18911,12 +18918,12 @@ function MorphTransitionOverlay({
                     )
                   },
                   element.id
-                ) : incomingSlide && /* @__PURE__ */ jsx(
+                ) : incomingSlide && /* @__PURE__ */ jsxRuntime.jsx(
                   "div",
                   {
                     "data-pptx-morph-lifted": element.id,
                     style: { position: "absolute", inset: 0 },
-                    children: /* @__PURE__ */ jsx(
+                    children: /* @__PURE__ */ jsxRuntime.jsx(
                       StaticElementRenderer,
                       {
                         element,
@@ -18931,21 +18938,21 @@ function MorphTransitionOverlay({
                   element.id
                 )
               ),
-              incomingSlide && morphPlan.crossfadeGroups.map((group, index) => /* @__PURE__ */ jsxs(
+              incomingSlide && morphPlan.crossfadeGroups.map((group, index) => /* @__PURE__ */ jsxRuntime.jsxs(
                 "div",
                 {
                   "data-pptx-morph-crossfade": group.incoming.id,
                   style: {
-                    ...MORPH_CROSSFADE_GROUP_STYLE,
+                    ...pptx.MORPH_CROSSFADE_GROUP_STYLE,
                     zIndex: groupSlots[index] ?? morphPlan.outgoingElements.length + morphPlan.overlayIncomingElements.length + index
                   },
                   children: [
-                    /* @__PURE__ */ jsx(
+                    /* @__PURE__ */ jsxRuntime.jsx(
                       "div",
                       {
                         "data-pptx-morph-outgoing": group.outgoing.id,
-                        style: { ...MORPH_CROSSFADE_HALF_STYLE, animation: group.outgoingAnimation },
-                        children: /* @__PURE__ */ jsx(
+                        style: { ...pptx.MORPH_CROSSFADE_HALF_STYLE, animation: group.outgoingAnimation },
+                        children: /* @__PURE__ */ jsxRuntime.jsx(
                           StaticElementRenderer,
                           {
                             element: group.outgoing,
@@ -18959,12 +18966,12 @@ function MorphTransitionOverlay({
                         )
                       }
                     ),
-                    /* @__PURE__ */ jsx(
+                    /* @__PURE__ */ jsxRuntime.jsx(
                       "div",
                       {
                         "data-pptx-morph-lifted": group.incoming.id,
-                        style: { ...MORPH_CROSSFADE_HALF_STYLE, animation: group.incomingAnimation },
-                        children: /* @__PURE__ */ jsx(
+                        style: { ...pptx.MORPH_CROSSFADE_HALF_STYLE, animation: group.incomingAnimation },
+                        children: /* @__PURE__ */ jsxRuntime.jsx(
                           StaticElementRenderer,
                           {
                             element: group.incoming,
@@ -18989,10 +18996,10 @@ function MorphTransitionOverlay({
   );
 }
 function PresentationTransitionOverlay(props) {
-  const inherited = React19.useContext(ElementRenderErrorReportingContext);
+  const inherited = React19__default.default.useContext(ElementRenderErrorReportingContext);
   const reporter = props.onElementRenderError ?? inherited?.onElementRenderError;
-  const errorReporting = useMemo(() => ({ onElementRenderError: reporter }), [reporter]);
-  return /* @__PURE__ */ jsx(ElementRenderErrorReportingContext.Provider, { value: errorReporting, children: /* @__PURE__ */ jsx(PresentationTransitionOverlayContent, { ...props }) });
+  const errorReporting = React19.useMemo(() => ({ onElementRenderError: reporter }), [reporter]);
+  return /* @__PURE__ */ jsxRuntime.jsx(ElementRenderErrorReportingContext.Provider, { value: errorReporting, children: /* @__PURE__ */ jsxRuntime.jsx(PresentationTransitionOverlayContent, { ...props }) });
 }
 function PresentationTransitionOverlayContent({
   outgoingSlide,
@@ -19006,10 +19013,10 @@ function PresentationTransitionOverlayContent({
   incomingTemplateElements = templateElements,
   onComplete
 }) {
-  const containerRef = useRef(null);
-  const [containerSize, setContainerSize] = useState(null);
+  const containerRef = React19.useRef(null);
+  const [containerSize, setContainerSize] = React19.useState(null);
   const resolvedStageScale = typeof stageScale === "number" && Number.isFinite(stageScale) && stageScale > 0 ? stageScale : null;
-  useEffect(() => {
+  React19.useEffect(() => {
     if (resolvedStageScale !== null) {
       return;
     }
@@ -19020,14 +19027,14 @@ function PresentationTransitionOverlayContent({
     const rect = el.getBoundingClientRect();
     setContainerSize({ width: rect.width, height: rect.height });
   }, [resolvedStageScale]);
-  useEffect(() => {
+  React19.useEffect(() => {
     const timer = window.setTimeout(onComplete, durationMs + 50);
     return () => {
       window.clearTimeout(timer);
     };
   }, [durationMs, onComplete]);
-  const animations = useMemo(
-    () => getSlideTransitionAnimations(
+  const animations = React19.useMemo(
+    () => pptx.getSlideTransitionAnimations(
       transition.type,
       durationMs,
       transition.direction,
@@ -19044,8 +19051,8 @@ function PresentationTransitionOverlayContent({
       durationMs
     ]
   );
-  const fragmented = useMemo(
-    () => getFragmentedTransitionDescriptor(
+  const fragmented = React19.useMemo(
+    () => pptx.getFragmentedTransitionDescriptor(
       transition.type,
       durationMs,
       transition.direction,
@@ -19054,7 +19061,7 @@ function PresentationTransitionOverlayContent({
     ),
     [transition.type, transition.direction, transition.spokes, transition.pattern, durationMs]
   );
-  const scale = useMemo(() => {
+  const scale = React19.useMemo(() => {
     if (resolvedStageScale !== null) {
       return resolvedStageScale;
     }
@@ -19067,7 +19074,7 @@ function PresentationTransitionOverlayContent({
   }, [resolvedStageScale, containerSize, canvasSize]);
   const outgoingZIndex = animations.outgoingOnTop ? 40 : 20;
   if (morphPlan) {
-    return /* @__PURE__ */ jsx(
+    return /* @__PURE__ */ jsxRuntime.jsx(
       MorphTransitionOverlay,
       {
         containerRef,
@@ -19079,7 +19086,7 @@ function PresentationTransitionOverlayContent({
       }
     );
   }
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ jsxRuntime.jsxs(
     "div",
     {
       ref: containerRef,
@@ -19087,8 +19094,8 @@ function PresentationTransitionOverlayContent({
       className: "pptx-react-transition-overlay absolute inset-0 pointer-events-none overflow-hidden",
       style: { zIndex: outgoingZIndex },
       children: [
-        /* @__PURE__ */ jsx("style", { children: SLIDE_TRANSITION_KEYFRAMES }),
-        !morphPlan && incomingSlide && fragmented?.incoming ? /* @__PURE__ */ jsx(
+        /* @__PURE__ */ jsxRuntime.jsx("style", { children: pptx.SLIDE_TRANSITION_KEYFRAMES }),
+        !morphPlan && incomingSlide && fragmented?.incoming ? /* @__PURE__ */ jsxRuntime.jsx(
           FragmentedTransitionLayer,
           {
             layer: fragmented.incoming,
@@ -19099,7 +19106,7 @@ function PresentationTransitionOverlayContent({
             zIndex: animations.outgoingOnTop ? 0 : 10,
             layerName: "incoming"
           }
-        ) : !morphPlan && animations.incoming !== "none" && incomingSlide ? /* @__PURE__ */ jsx(
+        ) : !morphPlan && animations.incoming !== "none" && incomingSlide ? /* @__PURE__ */ jsxRuntime.jsx(
           "div",
           {
             "data-pptx-transition-layer": "incoming",
@@ -19108,7 +19115,7 @@ function PresentationTransitionOverlayContent({
               animation: animations.incoming,
               zIndex: animations.outgoingOnTop ? 0 : 10
             },
-            children: /* @__PURE__ */ jsx(
+            children: /* @__PURE__ */ jsxRuntime.jsx(
               "div",
               {
                 style: {
@@ -19117,9 +19124,9 @@ function PresentationTransitionOverlayContent({
                   flexShrink: 0,
                   transform: `scale(${scale})`,
                   transformOrigin: "center",
-                  ...deviceStrokeStageStyle(scale)
+                  ...pptx.deviceStrokeStageStyle(scale)
                 },
-                children: /* @__PURE__ */ jsx(
+                children: /* @__PURE__ */ jsxRuntime.jsx(
                   SlideLayer,
                   {
                     slide: incomingSlide,
@@ -19131,7 +19138,7 @@ function PresentationTransitionOverlayContent({
             )
           }
         ) : null,
-        fragmented?.outgoing ? /* @__PURE__ */ jsx(
+        fragmented?.outgoing ? /* @__PURE__ */ jsxRuntime.jsx(
           FragmentedTransitionLayer,
           {
             layer: fragmented.outgoing,
@@ -19142,7 +19149,7 @@ function PresentationTransitionOverlayContent({
             zIndex: animations.outgoingOnTop ? 10 : 0,
             layerName: "outgoing"
           }
-        ) : /* @__PURE__ */ jsx(
+        ) : /* @__PURE__ */ jsxRuntime.jsx(
           "div",
           {
             "data-pptx-transition-layer": "outgoing",
@@ -19151,7 +19158,7 @@ function PresentationTransitionOverlayContent({
               animation: animations.outgoing !== "none" ? animations.outgoing : void 0,
               zIndex: animations.outgoingOnTop ? 10 : 0
             },
-            children: /* @__PURE__ */ jsx(
+            children: /* @__PURE__ */ jsxRuntime.jsx(
               "div",
               {
                 style: {
@@ -19163,9 +19170,9 @@ function PresentationTransitionOverlayContent({
                   flexShrink: 0,
                   transform: `scale(${scale})`,
                   transformOrigin: "center",
-                  ...deviceStrokeStageStyle(scale)
+                  ...pptx.deviceStrokeStageStyle(scale)
                 },
-                children: /* @__PURE__ */ jsx(
+                children: /* @__PURE__ */ jsxRuntime.jsx(
                   SlideLayer,
                   {
                     slide: outgoingSlide,
@@ -19184,8 +19191,8 @@ function PresentationTransitionOverlayContent({
 var SWIPE_THRESHOLD = 50;
 function useSwipeNavigation(input) {
   const { enabled, onNext, onPrev } = input;
-  const startRef = useRef(null);
-  const onTouchStart = useCallback(
+  const startRef = React19.useRef(null);
+  const onTouchStart = React19.useCallback(
     (e) => {
       if (!enabled || e.changedTouches.length !== 1) {
         startRef.current = null;
@@ -19196,7 +19203,7 @@ function useSwipeNavigation(input) {
     },
     [enabled]
   );
-  const onTouchEnd = useCallback(
+  const onTouchEnd = React19.useCallback(
     (e) => {
       const start = startRef.current;
       startRef.current = null;
@@ -19229,16 +19236,16 @@ var BOTTOM_MIN = 60;
 var BOTTOM_MAX = 400;
 var BOTTOM_DEFAULT = 120;
 function useResizablePanels() {
-  const [leftWidth, setLeftWidth] = useState(LEFT_DEFAULT);
-  const [rightWidth, setRightWidth] = useState(RIGHT_DEFAULT);
-  const [bottomHeight, setBottomHeight] = useState(BOTTOM_DEFAULT);
-  const onResizeLeft = useCallback((delta) => {
+  const [leftWidth, setLeftWidth] = React19.useState(LEFT_DEFAULT);
+  const [rightWidth, setRightWidth] = React19.useState(RIGHT_DEFAULT);
+  const [bottomHeight, setBottomHeight] = React19.useState(BOTTOM_DEFAULT);
+  const onResizeLeft = React19.useCallback((delta) => {
     setLeftWidth((w) => Math.min(LEFT_MAX, Math.max(LEFT_MIN, w + delta)));
   }, []);
-  const onResizeRight = useCallback((delta) => {
+  const onResizeRight = React19.useCallback((delta) => {
     setRightWidth((w) => Math.min(RIGHT_MAX, Math.max(RIGHT_MIN, w - delta)));
   }, []);
-  const onResizeBottom = useCallback((delta) => {
+  const onResizeBottom = React19.useCallback((delta) => {
     setBottomHeight((h) => Math.min(BOTTOM_MAX, Math.max(BOTTOM_MIN, h - delta)));
   }, []);
   return {
@@ -19251,4 +19258,177 @@ function useResizablePanels() {
   };
 }
 
-export { ChartFormatContext, ChartPartSelectionProvider, CollaborationCursorOverlay, CollaborationProvider, ElementRenderErrorReportingContext, ElementRenderErrorScope, ElementRenderer, FragmentedTransitionLayer, InlineCollaborationContext, LinkedContentContext, LinkedContentScope, MIN_TOUCH_TARGET, MorphTransitionOverlay, PresentationTransitionOverlay, RemoteSelectionOverlay, RemoteUserCursors, Rendering3DFlagsContext, ResizeHandles, SIGNATURE_BADGE_TONE, SIGNATURE_BANNER_TONE, SIGNATURE_ICONS, SIGNATURE_ICON_TONE, SlideBackgroundImageLayer, SlideLayer, StaticElementRenderer, ViewerOptionsContext, ViewerOptionsStoreContext, computeToolbarVisibility, createReviewCommentsHost, imgSrc, isAudienceTab, parseAudienceNonce, renderStrokeView, renderToCanvas, resolveSmartArtDataPalette, scopeLayoutOptionsToActiveSlide, useAnimationPlayback, useAnnotationHandlers, useAudienceMode, useAutosave, useBroadcastFollower, useCanvasInteractions, useChartFormatContext, useChartPartSelection, useClearSelectionOnSlideChange, useClipboardHandlers, useCollaboration, useCollaborationDocumentSync, useCollaborationRefusalToast, useCollaborativeHistory, useCollaborativeState, useComments, useCompatibilityToastsState, useContentLifecycle, useController, useDerivedElementState, useDerivedSlideState, useDialogCustomShows, useEditorHistory, useEditorOperations, useElementManipulation, useElementOperations, useExportHandlers, useExportSaveAs, useExternalContentConsent, useFindReplace, useFollowMode, useFontInjection, useGroupAlignLayerHandlers, useIOHandlers, useInsertElements, useIsMobile, useIsomorphicLayoutEffect, useKeyboardInsets, useKeyboardShortcutWiring, useKeyboardShortcuts, useLayoutSwitching, useLinkedContentUrl, useLinkedContentView, useLoadContent, useMergeShapesHandler, useModalDismissDrag, usePointerHandlers, usePresenceTracking, usePresentationAnnotations, usePresentationKeyboard, usePresentationMode, usePresentationSetup, usePresenterWindow, usePrintHandlers, usePropertyHandlers, useReadOnlyRecommendationState, useRecoveryDetection, useReducedMotion, useRehearsalTimings, useRemoteValueToast, useReportOnChange, useResizablePanels, useSectionOperations, useSerialize, useSheetDismissDrag, useSignatureNotice, useSignatureStatusView, useSlideManagement, useSlideNavigation, useSwipeNavigation, useTableOperations, useThemeHandlers, useThemeSwitching, useToolbarVisibility, useTouchGestures, useViewPreferencesSync, useViewerBuildingBlocks, useViewerCoreState, useViewerDialogs, useViewerIntegration, useViewerOptions, useViewerOptionsContext, useViewerState, useViewerUIState, useVirtualizedSlides, useYjsDocumentSync, useYjsProvider, useZoomNavigation, useZoomViewport, withDisplayName };
+Object.defineProperty(exports, "MOBILE_BREAKPOINT", {
+  enumerable: true,
+  get: function () { return pptx.MOBILE_BREAKPOINT; }
+});
+Object.defineProperty(exports, "SLIDE_TRANSITION_KEYFRAMES", {
+  enumerable: true,
+  get: function () { return pptx.SLIDE_TRANSITION_KEYFRAMES; }
+});
+Object.defineProperty(exports, "TABLET_BREAKPOINT", {
+  enumerable: true,
+  get: function () { return pptx.TABLET_BREAKPOINT; }
+});
+Object.defineProperty(exports, "clearAudienceContent", {
+  enumerable: true,
+  get: function () { return pptx.clearAudienceContent; }
+});
+Object.defineProperty(exports, "computeVirtualRange", {
+  enumerable: true,
+  get: function () { return pptx.computeVirtualRange; }
+});
+Object.defineProperty(exports, "detectHyperlinkTargetType", {
+  enumerable: true,
+  get: function () { return pptx.detectHyperlinkTargetType; }
+});
+Object.defineProperty(exports, "downloadBlob", {
+  enumerable: true,
+  get: function () { return pptx.downloadBlob; }
+});
+Object.defineProperty(exports, "getSlideTransitionAnimations", {
+  enumerable: true,
+  get: function () { return pptx.getSlideTransitionAnimations; }
+});
+Object.defineProperty(exports, "loadAudienceContent", {
+  enumerable: true,
+  get: function () { return pptx.loadAudienceContent; }
+});
+Object.defineProperty(exports, "parseHyperlinkEmailUrl", {
+  enumerable: true,
+  get: function () { return pptx.parseHyperlinkEmailUrl; }
+});
+Object.defineProperty(exports, "parseHyperlinkSlideNumber", {
+  enumerable: true,
+  get: function () { return pptx.parseHyperlinkSlideNumber; }
+});
+Object.defineProperty(exports, "storeAudienceContent", {
+  enumerable: true,
+  get: function () { return pptx.storeAudienceContent; }
+});
+exports.ChartFormatContext = ChartFormatContext;
+exports.ChartPartSelectionProvider = ChartPartSelectionProvider;
+exports.CollaborationCursorOverlay = CollaborationCursorOverlay;
+exports.CollaborationProvider = CollaborationProvider;
+exports.ElementRenderErrorReportingContext = ElementRenderErrorReportingContext;
+exports.ElementRenderErrorScope = ElementRenderErrorScope;
+exports.ElementRenderer = ElementRenderer;
+exports.FragmentedTransitionLayer = FragmentedTransitionLayer;
+exports.InlineCollaborationContext = InlineCollaborationContext;
+exports.LinkedContentContext = LinkedContentContext;
+exports.LinkedContentScope = LinkedContentScope;
+exports.MIN_TOUCH_TARGET = MIN_TOUCH_TARGET;
+exports.MorphTransitionOverlay = MorphTransitionOverlay;
+exports.PresentationTransitionOverlay = PresentationTransitionOverlay;
+exports.RemoteSelectionOverlay = RemoteSelectionOverlay;
+exports.RemoteUserCursors = RemoteUserCursors;
+exports.Rendering3DFlagsContext = Rendering3DFlagsContext;
+exports.ResizeHandles = ResizeHandles;
+exports.SIGNATURE_BADGE_TONE = SIGNATURE_BADGE_TONE;
+exports.SIGNATURE_BANNER_TONE = SIGNATURE_BANNER_TONE;
+exports.SIGNATURE_ICONS = SIGNATURE_ICONS;
+exports.SIGNATURE_ICON_TONE = SIGNATURE_ICON_TONE;
+exports.SlideBackgroundImageLayer = SlideBackgroundImageLayer;
+exports.SlideLayer = SlideLayer;
+exports.StaticElementRenderer = StaticElementRenderer;
+exports.ViewerOptionsContext = ViewerOptionsContext;
+exports.ViewerOptionsStoreContext = ViewerOptionsStoreContext;
+exports.computeToolbarVisibility = computeToolbarVisibility;
+exports.createReviewCommentsHost = createReviewCommentsHost;
+exports.imgSrc = imgSrc;
+exports.isAudienceTab = isAudienceTab;
+exports.parseAudienceNonce = parseAudienceNonce;
+exports.renderStrokeView = renderStrokeView;
+exports.renderToCanvas = renderToCanvas;
+exports.resolveSmartArtDataPalette = resolveSmartArtDataPalette;
+exports.scopeLayoutOptionsToActiveSlide = scopeLayoutOptionsToActiveSlide;
+exports.useAnimationPlayback = useAnimationPlayback;
+exports.useAnnotationHandlers = useAnnotationHandlers;
+exports.useAudienceMode = useAudienceMode;
+exports.useAutosave = useAutosave;
+exports.useBroadcastFollower = useBroadcastFollower;
+exports.useCanvasInteractions = useCanvasInteractions;
+exports.useChartFormatContext = useChartFormatContext;
+exports.useChartPartSelection = useChartPartSelection;
+exports.useClearSelectionOnSlideChange = useClearSelectionOnSlideChange;
+exports.useClipboardHandlers = useClipboardHandlers;
+exports.useCollaboration = useCollaboration;
+exports.useCollaborationDocumentSync = useCollaborationDocumentSync;
+exports.useCollaborationRefusalToast = useCollaborationRefusalToast;
+exports.useCollaborativeHistory = useCollaborativeHistory;
+exports.useCollaborativeState = useCollaborativeState;
+exports.useComments = useComments;
+exports.useCompatibilityToastsState = useCompatibilityToastsState;
+exports.useContentLifecycle = useContentLifecycle;
+exports.useController = useController;
+exports.useDerivedElementState = useDerivedElementState;
+exports.useDerivedSlideState = useDerivedSlideState;
+exports.useDialogCustomShows = useDialogCustomShows;
+exports.useEditorHistory = useEditorHistory;
+exports.useEditorOperations = useEditorOperations;
+exports.useElementManipulation = useElementManipulation;
+exports.useElementOperations = useElementOperations;
+exports.useExportHandlers = useExportHandlers;
+exports.useExportSaveAs = useExportSaveAs;
+exports.useExternalContentConsent = useExternalContentConsent;
+exports.useFindReplace = useFindReplace;
+exports.useFollowMode = useFollowMode;
+exports.useFontInjection = useFontInjection;
+exports.useGroupAlignLayerHandlers = useGroupAlignLayerHandlers;
+exports.useIOHandlers = useIOHandlers;
+exports.useInsertElements = useInsertElements;
+exports.useIsMobile = useIsMobile;
+exports.useIsomorphicLayoutEffect = useIsomorphicLayoutEffect;
+exports.useKeyboardInsets = useKeyboardInsets;
+exports.useKeyboardShortcutWiring = useKeyboardShortcutWiring;
+exports.useKeyboardShortcuts = useKeyboardShortcuts;
+exports.useLayoutSwitching = useLayoutSwitching;
+exports.useLinkedContentUrl = useLinkedContentUrl;
+exports.useLinkedContentView = useLinkedContentView;
+exports.useLoadContent = useLoadContent;
+exports.useMergeShapesHandler = useMergeShapesHandler;
+exports.useModalDismissDrag = useModalDismissDrag;
+exports.usePointerHandlers = usePointerHandlers;
+exports.usePresenceTracking = usePresenceTracking;
+exports.usePresentationAnnotations = usePresentationAnnotations;
+exports.usePresentationKeyboard = usePresentationKeyboard;
+exports.usePresentationMode = usePresentationMode;
+exports.usePresentationSetup = usePresentationSetup;
+exports.usePresenterWindow = usePresenterWindow;
+exports.usePrintHandlers = usePrintHandlers;
+exports.usePropertyHandlers = usePropertyHandlers;
+exports.useReadOnlyRecommendationState = useReadOnlyRecommendationState;
+exports.useRecoveryDetection = useRecoveryDetection;
+exports.useReducedMotion = useReducedMotion;
+exports.useRehearsalTimings = useRehearsalTimings;
+exports.useRemoteValueToast = useRemoteValueToast;
+exports.useReportOnChange = useReportOnChange;
+exports.useResizablePanels = useResizablePanels;
+exports.useSectionOperations = useSectionOperations;
+exports.useSerialize = useSerialize;
+exports.useSheetDismissDrag = useSheetDismissDrag;
+exports.useSignatureNotice = useSignatureNotice;
+exports.useSignatureStatusView = useSignatureStatusView;
+exports.useSlideManagement = useSlideManagement;
+exports.useSlideNavigation = useSlideNavigation;
+exports.useSwipeNavigation = useSwipeNavigation;
+exports.useTableOperations = useTableOperations;
+exports.useThemeHandlers = useThemeHandlers;
+exports.useThemeSwitching = useThemeSwitching;
+exports.useToolbarVisibility = useToolbarVisibility;
+exports.useTouchGestures = useTouchGestures;
+exports.useViewPreferencesSync = useViewPreferencesSync;
+exports.useViewerBuildingBlocks = useViewerBuildingBlocks;
+exports.useViewerCoreState = useViewerCoreState;
+exports.useViewerDialogs = useViewerDialogs;
+exports.useViewerIntegration = useViewerIntegration;
+exports.useViewerOptions = useViewerOptions;
+exports.useViewerOptionsContext = useViewerOptionsContext;
+exports.useViewerState = useViewerState;
+exports.useViewerUIState = useViewerUIState;
+exports.useVirtualizedSlides = useVirtualizedSlides;
+exports.useYjsDocumentSync = useYjsDocumentSync;
+exports.useYjsProvider = useYjsProvider;
+exports.useZoomNavigation = useZoomNavigation;
+exports.useZoomViewport = useZoomViewport;
+exports.withDisplayName = withDisplayName;
