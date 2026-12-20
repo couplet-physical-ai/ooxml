@@ -64,6 +64,7 @@ export {
 	type RibbonAddInTab,
 } from '../ribbon/add-in-tabs';
 export type { SpreadsheetToolbarProps } from './building-blocks';
+export type { XlsxCommandState } from './element-api';
 export type {
 	SpreadsheetBlockActionId,
 	SpreadsheetBlockActionState,

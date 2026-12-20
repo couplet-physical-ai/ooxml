@@ -1,15 +1,21 @@
 // Collaborators' selections in the grid: the core lays them out (`layoutRemoteSelections`), this
 // places one coloured outline with a name tag per peer in every quadrant plane, after each paint.
+// The tag sits over the cell above the selection, so it shows while the peer moves and fades once
+// their selection has stayed put for a moment (`data-settled`); the outline stays.
 import { layoutRemoteSelections, type RemoteSelectionBox } from 'ooxml-core/xlsx';
 import { QUADRANTS } from 'ooxml-core/xlsx/ui';
 import { h, place } from './dom';
 import type { GridView } from './grid-view';
 
 const TAG_HEIGHT = 16;
+/** How long a peer's name tag stays after their selection last moved. */
+export const REMOTE_TAG_MS = 2500;
 
 class RemoteLayer {
 	readonly element: HTMLDivElement;
 	readonly #nodes: HTMLDivElement[] = [];
+	/** Per node: where its peer's selection was last drawn, and the timer that settles its tag. */
+	readonly #seen = new WeakMap<HTMLDivElement, { key: string; timer?: ReturnType<typeof setTimeout> }>();
 
 	constructor(private readonly doc: Document) {
 		this.element = h(doc, 'div', 'xg-remote-layer');
@@ -33,11 +39,29 @@ class RemoteLayer {
 			const tag = node.firstElementChild as HTMLElement;
 			tag.textContent = box.label;
 			tag.style.backgroundColor = box.color;
+			this.#settle(node, `${box.clientId}:${box.x},${box.y},${box.w},${box.h}`);
 		});
 		for (let i = boxes.length; i < this.#nodes.length; i++) {
 			const node = this.#nodes[i];
 			if (node) node.hidden = true;
 		}
+	}
+
+	/** Shows the tag again whenever the outline moves (plane pixels: scrolling does not move it). */
+	#settle(node: HTMLDivElement, key: string): void {
+		const seen = this.#seen.get(node);
+		if (seen?.key === key) return;
+		if (seen?.timer) clearTimeout(seen.timer);
+		delete node.dataset.settled;
+		const timer = setTimeout(() => {
+			node.dataset.settled = '';
+		}, REMOTE_TAG_MS);
+		this.#seen.set(node, { key, timer });
+	}
+
+	dispose(): void {
+		for (const node of this.#nodes) clearTimeout(this.#seen.get(node)?.timer);
+		this.element.remove();
 	}
 }
 
@@ -67,6 +91,6 @@ export function installRemoteSelections(view: GridView): () => void {
 	return () => {
 		stop?.();
 		view.hooks.delete(hook);
-		for (const layer of layers) layer.element.remove();
+		for (const layer of layers) layer.dispose();
 	};
 }

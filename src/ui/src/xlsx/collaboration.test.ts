@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 // Two real <xlsx-editor> elements sharing one room over the collab area's in-memory hub: edits
 // travel, undo is per window, selections become outlines in the other grid, and stopping cleans up.
-import { afterEach, beforeAll, describe, expect, it } from 'vitest';
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
 import * as Y from 'yjs';
 import {
 	createCollabSession,
@@ -16,6 +16,7 @@ import { sanitizeXlsxPresence, type XlsxPresence } from 'ooxml-core/xlsx/collab'
 import { loadEditorStrings } from 'ooxml-core/xlsx/ui';
 import type { EditorCore } from './editor-core';
 import { defineXlsxEditor, type XlsxEditorElement } from './index';
+import { REMOTE_TAG_MS } from './grid/remote-layer';
 import type { OfficeUiShareDialog } from '../dialog/share-dialog';
 
 const wait = (ms = 20) => new Promise<void>((resolve) => setTimeout(resolve, ms));
@@ -213,6 +214,24 @@ describe('<xlsx-editor> collaboration', () => {
 		};
 		expect(people.hidden).toBe(false);
 		expect(people.participants.map((p) => p.name).sort()).toEqual(['Ada', 'Bob']);
+	});
+
+	it('fades a collaborator name tag once their selection settles, and shows it when it moves', async () => {
+		vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'], shouldAdvanceTime: true });
+		try {
+			const { a, b } = await pair();
+			a.element.select('C3');
+			await wait(120);
+			const outline = () => b.element.shadowRoot!.querySelector<HTMLElement>('.xg-remote:not([hidden])');
+			expect(outline()?.hasAttribute('data-settled')).toBe(false);
+			vi.advanceTimersByTime(REMOTE_TAG_MS + 10);
+			expect(outline()?.hasAttribute('data-settled')).toBe(true);
+			a.element.select('E5');
+			await wait(120);
+			expect(outline()?.hasAttribute('data-settled')).toBe(false);
+		} finally {
+			vi.useRealTimers();
+		}
 	});
 
 	it('stops cleanly: edits stay local and remote outlines disappear', async () => {

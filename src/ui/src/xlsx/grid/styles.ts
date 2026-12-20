@@ -53,6 +53,8 @@ export const GRID_CSS = `
 .xg-remote-tag{position:absolute;left:-2px;bottom:100%;max-width:160px;padding:0 4px;height:16px;line-height:16px;
 	font:600 11px/16px var(--xve-font, var(--office-font, system-ui,sans-serif));color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:2px 2px 2px 0}
 .xg-remote[data-tag="inside"] .xg-remote-tag{bottom:auto;top:0;left:0;border-radius:0 0 2px 0}
+.xg-remote-tag{transition:opacity .2s ease}
+.xg-remote[data-settled] .xg-remote-tag{opacity:0}
 .xg-hbox{background:var(--xve-header-bg, var(--office-surface, #f3f3f3));z-index:4;color-scheme:var(--office-color-scheme, light)}
 .xg-hdr-plane{position:absolute;left:0;top:0;will-change:transform}
 .xg-hd{position:absolute;box-sizing:border-box;display:flex;align-items:center;justify-content:center;

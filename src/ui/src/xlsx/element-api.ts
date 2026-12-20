@@ -2,7 +2,7 @@ import type { CloudOpenedFile, DocumentStorage } from 'ooxml-core/embedding';
 /**
  * The public methods of `<xlsx-editor>` (load, newWorkbook, save, saveBytes, download, markClean,
  * select, getSelection, setActiveSheet, collaboration, share, undo, redo, canUndo, canRedo, zoom,
- * mode, focusGrid). The properties and lifecycle are
+ * mode, focusGrid, runCommand, commandState, addSheet). The properties and lifecycle are
  * in component.ts; the state is the EditorCore.
  */
 import { FileRecovery } from '../files/file-recovery';
@@ -28,7 +28,19 @@ import { spreadsheetToolbarProps, type SpreadsheetToolbarProps } from './buildin
 import type { SurfaceHostActions } from './surface-actions';
 import type { GoogleFontsOption } from 'ooxml-core/text';
 import type { HostFontsOption } from '../fonts/host-fonts';
-import { hasDetachedVbaEdits, type XlsxLoadLimits } from 'ooxml-core/xlsx';
+import { hasDetachedVbaEdits, nextSheetName, type XlsxLoadLimits } from 'ooxml-core/xlsx';
+import { sheetBaseName } from 'ooxml-core/xlsx/ui';
+import { commitPending } from './host-workflows';
+
+/** A command's state for a host's own toolbar (`commandState`). */
+export interface XlsxCommandState {
+	/** The command exists in this editor and the host has not hidden it. */
+	available: boolean;
+	/** It can run now: loaded, editable when it edits, and allowed by sheet protection. */
+	enabled: boolean;
+	/** Its toggle state (Merge & Center on a merged cell, Freeze Panes while frozen). */
+	checked: boolean;
+}
 
 /** Server rendering has no HTMLElement; the class still has to be definable there. */
 export const HTMLElementBase = (
@@ -337,5 +349,44 @@ export class XlsxEditorApi extends HTMLElementBase {
 		const grid = this.core.ctx.grid();
 		if (grid) grid.focus();
 		else this.shadowRoot?.querySelector<HTMLElement>('[part~="grid"]')?.focus();
+	}
+
+	/**
+	 * Runs an editor command by its id (`home.merge-center`, `cells.insert-rows`,
+	 * `view.freeze-panes`, `sheet.rename`, ...), as the ribbon does, for hosts that draw their own
+	 * toolbar: the cell edit in progress is committed first, and a command that is unknown, hidden
+	 * or disabled now does nothing. Resolves true when the command ran.
+	 */
+	async runCommand(id: string, arg?: unknown): Promise<boolean> {
+		if (this.core.loading || !this.commandState(id).available || !commitPending(this.core)) return false;
+		return this.core.commands.run(id, arg);
+	}
+
+	/** Whether a command exists, can run now and is checked, read at the moment of the call. */
+	commandState(id: string): XlsxCommandState {
+		const command = this.core.commands.get(id);
+		if (!command || this.core.isHidden(id)) return { available: false, enabled: false, checked: false };
+		let checked = false;
+		try {
+			checked = command.checked?.(this.core.ctx) === true;
+		} catch {
+			checked = false;
+		}
+		return { available: true, enabled: !this.core.loading && this.core.commands.isEnabled(id), checked };
+	}
+
+	/**
+	 * Adds a sheet after the shown one and shows it, as the sheet tabs' + button does (Insert Sheet,
+	 * `sheet.insert`, puts it before). One undo step. Returns its index, or -1 when the workbook
+	 * cannot take a sheet now (read-only, loading, structure protected).
+	 */
+	addSheet(): number {
+		const ctx = this.core.ctx;
+		const session = ctx.session();
+		if (!session || ctx.readOnly() || this.core.loading || session.workbook.structureLocked) return -1;
+		if (!commitPending(this.core)) return -1;
+		const index = session.addSheet(nextSheetName(session.workbook, sheetBaseName(ctx.t)), ctx.activeSheet() + 1);
+		ctx.setActiveSheet(index);
+		return index;
 	}
 }

@@ -18,6 +18,8 @@ export function createToaster(doc: Document, closeLabel: () => string): Toaster 
 		show(message, kind = 'info', timeoutMs = kind === 'error' ? 10_000 : 6000) {
 			const toast = doc.createElement('div');
 			toast.className = 'xve-toast';
+			// A host restyles toasts from outside the shadow root with `::part(toast)`.
+			toast.setAttribute('part', `toast toast-${kind}`);
 			toast.dataset.kind = kind;
 			toast.setAttribute('role', kind === 'error' ? 'alert' : 'status');
 			const text = doc.createElement('span');
