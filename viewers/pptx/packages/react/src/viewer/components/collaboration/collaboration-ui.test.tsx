@@ -344,6 +344,19 @@ describe('remoteUserCursors - extended', () => {
 		expect(html).toContain(`translate(${mockUser1.cursorX}px, ${mockUser1.cursorY}px)`);
 	});
 
+	it('draws no arrow for a peer whose pointer has not been over the slide', () => {
+		const html = render(
+			<RemoteUserCursors
+				remoteUsers={[{ ...mockUser1, cursorX: 0, cursorY: 0 }, mockUser2]}
+				activeSlideIndex={0}
+				canvasWidth={960}
+				canvasHeight={540}
+			/>,
+		);
+		expect(html).not.toContain('Alice');
+		expect(html).toContain('Bob');
+	});
+
 	it('renders SVG with correct viewBox dimensions', () => {
 		const html = render(
 			<RemoteUserCursors

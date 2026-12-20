@@ -37,8 +37,12 @@ export function RemoteUserCursors({
 	canvasWidth,
 	canvasHeight,
 }: RemoteUserCursorsProps): React.ReactElement | null {
-	// Only show cursors for users on the same slide
-	const visibleUsers = remoteUsers.filter((u) => u.activeSlideIndex === activeSlideIndex);
+	// Only show cursors for users on the same slide. A peer whose pointer has not been over the
+	// slide yet (just joined, or on a touch screen) publishes the origin: draw no arrow for it
+	// rather than a phantom one in the top-left corner.
+	const visibleUsers = remoteUsers.filter(
+		(u) => u.activeSlideIndex === activeSlideIndex && (u.cursorX !== 0 || u.cursorY !== 0),
+	);
 
 	if (visibleUsers.length === 0) {
 		return null;
