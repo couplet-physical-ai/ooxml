@@ -1,0 +1,1 @@
+{"version":3,"file":"resolve-image-urls.d.ts","sourceRoot":"","sources":["../../../src/pptx/loader/resolve-image-urls.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,WAAW,EAAE,SAAS,EAAE,MAAM,iBAAiB,CAAC;AAK9D,6EAA6E;AAC7E,wBAAsB,gBAAgB,CACrC,OAAO,EAAE,WAAW,EACpB,MAAM,EAAE,SAAS,EAAE,GACjB,OAAO,CAAC,SAAS,EAAE,CAAC,CAwBtB"}

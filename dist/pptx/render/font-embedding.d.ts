@@ -1,0 +1,118 @@
+/**
+ * font-embedding.ts: the one decision behind the File > Fonts "Embed fonts in
+ * the file" toggle, shared by all five bindings.
+ *
+ * Every binding already stored an `embedFontsEnabled` boolean and rendered a
+ * switch for it. None of them read it back: the flag reached no save call, so
+ * the switch moved and the saved file was byte-identical either way. This
+ * module makes the switch mean something, and - just as importantly - makes it
+ * admit when it cannot.
+ *
+ * What the viewer CAN do:
+ *   - Keep the fonts a deck already carries. `PptxHandler.save()` re-embeds
+ *     `p:embeddedFontLst` and every `ppt/fonts/*.fntdata` part losslessly by
+ *     default, reusing the original obfuscation key and rId.
+ *   - Strip them, by passing `embeddedFontList: null`, which removes the list,
+ *     the `/font` relationships and the binary parts.
+ *
+ * What it CANNOT do: add a font that is not already embedded. That needs the
+ * font's binary, and a browser will not hand one over for an installed system
+ * face (`local()` in `FontFace` gives a usable font object, not readable
+ * bytes), nor is there any glyph subsetting here to honour
+ * `saveSubsetFonts`. So on a deck with nothing embedded the toggle is reported
+ * as non-interactive with a reason, rather than being left to imply an
+ * embedding that will never happen.
+ *
+ * @module render/font-embedding
+ */
+/** i18n key explaining an inert toggle. */
+export declare const FONT_EMBEDDING_UNAVAILABLE_KEY = "pptx.fonts.embedUnavailable";
+/**
+ * How an embedded typeface's licence (OS/2 `fsType`) limits it. A restricted
+ * face is not used for display; a preview & print face is displayed but never
+ * embedded into a new file. Both keep their font data in this file on save.
+ */
+export interface FontEmbeddingRestriction {
+    licence: 'restricted' | 'preview-print';
+    /** i18n key of the short badge text. */
+    labelKey: string;
+    /** i18n key of the explanation. */
+    reasonKey: string;
+}
+/**
+ * The licence restriction of each embedded typeface, keyed by the typeface
+ * name exactly as the embedded fonts carry it. A typeface takes its most
+ * restrictive face; unrestricted typefaces are absent.
+ *
+ * @example
+ * ```ts
+ * describeEmbeddedFontRestrictions([{ name: 'Brand', fsType: 0x0002 }]).Brand?.licence; // 'restricted'
+ * ```
+ */
+export declare function describeEmbeddedFontRestrictions(fonts: readonly {
+    name: string;
+    fsType?: number | undefined;
+}[] | undefined): Record<string, FontEmbeddingRestriction>;
+/** What the "Embed fonts in the file" toggle should look like and do. */
+export interface FontEmbeddingDescriptor {
+    /** Distinct typeface names the loaded deck currently embeds. */
+    embeddedFamilies: string[];
+    /**
+     * Whether the toggle accepts input. False when the deck embeds nothing,
+     * because turning it on could not produce an embedded font.
+     */
+    interactive: boolean;
+    /**
+     * The position the toggle must START in so that it describes the file that
+     * would be written right now. A deck that arrived with embedded fonts keeps
+     * them on save, so the switch has to read "on" from the outset; the previous
+     * hardcoded `false` said the opposite of what save actually did.
+     */
+    initialEnabled: boolean;
+    /** Present only when `interactive` is false. */
+    disabledReasonKey?: string;
+}
+/**
+ * Describe the toggle for a deck that embeds `embeddedFamilies`.
+ *
+ * @param embeddedFamilies - Typeface names from `p:embeddedFontLst`, i.e. the
+ *   `family` of each entry in `PptxData.embeddedFonts`. Blank entries and
+ *   case-insensitive duplicates (the same face arrives once per weight) are
+ *   folded, because the toggle is about faces, not font-data parts.
+ *
+ * @example
+ * ```ts
+ * describeFontEmbedding([]).interactive; // false
+ * describeFontEmbedding(['Aptos']).initialEnabled; // true
+ * ```
+ */
+export declare function describeFontEmbedding(embeddedFamilies: readonly string[] | undefined): FontEmbeddingDescriptor;
+/**
+ * The `PptxHandlerSaveOptions` slice implied by the toggle's position.
+ *
+ * Spread into the options object a binding hands `PptxHandler.save()`:
+ *
+ * ```ts
+ * handler.save(slides, { ...saveOptions, ...embeddedFontSaveOptions(embedFonts) });
+ * ```
+ *
+ * `true` never names the font list, deliberately: core's default already
+ * re-embeds whatever the deck arrived with, and naming `embeddedFonts`
+ * explicitly would hand it a stale array captured before the last load.
+ *
+ * Both positions DO write `p:presentation/@embedTrueTypeFonts`. The attribute
+ * is PowerPoint's own record of the toggle (it is what File > Options > Save
+ * reads back), so a deck saved with the switch off must say `"0"` even though
+ * the binary parts are what actually changed; leaving it at the loaded value
+ * made PowerPoint report fonts as embedded in a file that no longer carried
+ * any, and vice versa.
+ *
+ * @param embedFonts - The toggle's position.
+ * @returns `{ embeddedFontList: null, embedTrueTypeFonts: false }` to strip,
+ *   `{ embedTrueTypeFonts: true }` to keep.
+ */
+export declare function embeddedFontSaveOptions(embedFonts: boolean): {
+    embeddedFontList?: null;
+    embedTrueTypeFonts: boolean;
+};
+//# sourceMappingURL=font-embedding.d.ts.map

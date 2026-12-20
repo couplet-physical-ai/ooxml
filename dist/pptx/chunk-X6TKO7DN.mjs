@@ -1,0 +1,1 @@
+export { canDrillDown, canInteractWithElement, elementLockTogglePatch, filterInteractableIds, getElementLocks, isElementInteractionLocked, isElementLocked, resolveElementInteractivity } from 'ooxml-core/pptx/editor/render/element-locks';

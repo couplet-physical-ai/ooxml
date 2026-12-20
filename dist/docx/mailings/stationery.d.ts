@@ -1,0 +1,15 @@
+import { loadMailMergeStationery, type EnvelopeOptions } from 'ooxml-core/docx/mail-merge';
+import { type DocumentModel } from 'ooxml-core/docx';
+import type { EditorCore } from '../editor-core.js';
+import type { EditorLocale } from '../localization.js';
+import { type MailingsCommand } from '../mailings-ribbon.js';
+import { type MailingsDialog } from './dialog.js';
+type StationeryEngine = Awaited<ReturnType<typeof loadMailMergeStationery>>;
+export declare function withStationery(core: EditorCore, key: MailingsCommand, use: (engine: StationeryEngine) => void): Promise<void>;
+export declare function emptyBody(core: EditorCore): boolean;
+export declare function envelopeDialog(dialog: MailingsDialog, locale: EditorLocale, envelopeSizes: StationeryEngine['envelopeSizes'], apply: (options: EnvelopeOptions) => void): void;
+export declare function applyDocument(core: EditorCore, model: DocumentModel, selectDelivery?: boolean): void;
+export declare function startLabels(core: EditorCore, { blocks, page, sections }: DocumentModel): void;
+export declare function openLabels(core: EditorCore, model: DocumentModel, current: () => boolean): Promise<void>;
+export declare function labelUpdateIssue(dialog: MailingsDialog): void;
+export {};

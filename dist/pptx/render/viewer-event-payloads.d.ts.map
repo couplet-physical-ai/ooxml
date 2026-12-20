@@ -1,0 +1,1 @@
+{"version":3,"file":"viewer-event-payloads.d.ts","sourceRoot":"","sources":["../../../src/pptx/render/viewer-event-payloads.ts"],"names":[],"mappings":"AAAA;;;;;;;;;GASG;AAEH,sEAAsE;AACtE,MAAM,MAAM,oBAAoB,GAAG,MAAM,GAAG,QAAQ,GAAG,OAAO,GAAG,OAAO,CAAC;AAEzE;;;;GAIG;AACH,wBAAgB,kBAAkB,CACjC,MAAM,EAAE,MAAM,GAAG;IAAE,QAAQ,CAAC,KAAK,EAAE,MAAM,CAAA;CAAE,GACzC,oBAAoB,CAGtB"}

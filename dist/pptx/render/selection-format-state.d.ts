@@ -1,0 +1,43 @@
+/**
+ * Pressed state and toggle decision for the ribbon's Bold / Italic /
+ * Underline / Strikethrough buttons.
+ *
+ * Every binding used to decide the next value as `!element.textStyle.bold`:
+ * the body-level style, which knows nothing about the runs. A word that is
+ * bold at run level inside a non-bold body read as "off", so clicking Bold
+ * re-applied bold and the word could never be un-bolded from the ribbon.
+ *
+ * The state is derived from the runs the user selected (all content runs when
+ * nothing is selected; the body style when there are no runs at all), as a
+ * tri-state so a mixed selection is honest: PowerPoint turns a mixed or off
+ * selection ON, and only an all-on selection OFF.
+ */
+import type { PptxElement, TextSegment, TextStyle } from 'ooxml-core/pptx';
+import { isContentSegment, TEXT_DECORATION_FLAGS, type TextDecorationFlag } from 'ooxml-core/pptx/editor/render/text-content-style';
+export { isContentSegment, TEXT_DECORATION_FLAGS };
+export type { TextDecorationFlag };
+import type { InlineTextSelection } from './inline-selection-utils.js';
+/** The pressed state of one toggle over the selected runs. */
+export type TextStyleFlagState = 'on' | 'off' | 'mixed';
+/** Per-toggle tri-state, one entry per {@link TextDecorationFlag}. */
+export type SelectionTextStyleFlags = Record<TextDecorationFlag, TextStyleFlagState>;
+/**
+ * The content runs a toggle acts on: those inside the selection's segment
+ * range, or every content run when there is no selection.
+ */
+export declare function contentSegmentsInSelection(segments: readonly TextSegment[] | undefined, selection: InlineTextSelection | null): TextSegment[];
+/**
+ * The tri-state of each decoration over the selected runs. A run without an
+ * explicit value inherits the body's, exactly as the renderer paints it. With
+ * no content runs at all the body style decides.
+ */
+export declare function getSelectionTextStyleFlags(segments: readonly TextSegment[] | undefined, selection: InlineTextSelection | null, elementTextStyle: Partial<TextStyle> | undefined): SelectionTextStyleFlags;
+/** What a click should write: only an all-on selection turns off. */
+export declare function nextToggleValue(state: TextStyleFlagState): boolean;
+/**
+ * {@link getSelectionTextStyleFlags} for an element: its runs (or `segments`,
+ * a fresher copy from a live inline edit) against its body style. All off for
+ * an element without text properties.
+ */
+export declare function textStyleFlagsOf(element: PptxElement | null | undefined, selection?: InlineTextSelection | null, segments?: readonly TextSegment[]): SelectionTextStyleFlags;
+//# sourceMappingURL=selection-format-state.d.ts.map

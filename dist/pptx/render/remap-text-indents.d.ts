@@ -1,0 +1,19 @@
+/**
+ * Carry `PptxTextProperties.paragraphIndents` through an inline-edit commit.
+ *
+ * The renderer indexes that array by paragraph position, so after a paragraph
+ * is split, inserted or deleted every later entry would apply to the wrong
+ * paragraph. The same content-based pairing `remapTextToSegments` uses for
+ * paragraph metadata decides which original entry each edited paragraph keeps.
+ */
+import type { TextSegment } from 'ooxml-core/pptx';
+import type { ParagraphIndent } from './bullet-list.js';
+export type { ParagraphIndent } from './bullet-list.js';
+/**
+ * One indent entry per edited paragraph: a matched paragraph keeps the entry
+ * of the original it was edited from; an inserted or split-off paragraph
+ * inherits the entry of the paragraph it continues (its donor). Returns
+ * `originalIndents` unchanged when there is nothing to remap.
+ */
+export declare function remapParagraphIndents(newText: string, originalSegments: readonly TextSegment[] | undefined, originalIndents: readonly ParagraphIndent[] | undefined): ParagraphIndent[] | undefined;
+//# sourceMappingURL=remap-text-indents.d.ts.map

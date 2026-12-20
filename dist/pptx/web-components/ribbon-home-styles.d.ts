@@ -1,0 +1,3 @@
+export declare const RIBBON_HOME_TAGS: readonly ['pptx-ui-ribbon-home-clipboard', 'pptx-ui-ribbon-home-font', 'pptx-ui-ribbon-home-paragraph', 'pptx-ui-ribbon-home-editing', 'pptx-ui-ribbon-home-add-ins', 'pptx-ui-ribbon-home-slides', 'pptx-ui-ribbon-home-drawing', 'pptx-ui-ribbon-home-arrange-align', 'pptx-ui-ribbon-home-arrange-flip', 'pptx-ui-ribbon-home-arrange-order', 'pptx-ui-ribbon-home-arrange-edit', 'pptx-ui-ribbon-home-font-picker', 'pptx-ui-ribbon-home-arrange-painter', 'pptx-ui-ribbon-home-arrange-shape', 'pptx-ui-ribbon-home-picture-size', 'pptx-ui-ribbon-home-chart-selection'];
+export declare function attachRibbonHomeStyles(doc: Document): void;
+//# sourceMappingURL=ribbon-home-styles.d.ts.map

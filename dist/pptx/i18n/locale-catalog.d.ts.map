@@ -1,0 +1,1 @@
+{"version":3,"file":"locale-catalog.d.ts","sourceRoot":"","sources":["../../../src/pptx/i18n/locale-catalog.ts"],"names":[],"mappings":"AAAA,wGAAwG;AACxG,MAAM,WAAW,kBAAkB;IAClC,2FAA2F;IAC3F,IAAI,EAAE,MAAM,CAAC;IACb,kGAAkG;IAClG,KAAK,EAAE,MAAM,CAAC;IACd,oEAAoE;IACpE,WAAW,EAAE,MAAM,CAAC;CACpB;AAED;;;;;GAKG;AACH,eAAO,MAAM,cAAc,EAAE,SAAS,kBAAkB,EAQvD,CAAC"}

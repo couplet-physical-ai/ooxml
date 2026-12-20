@@ -1,0 +1,2 @@
+export { DEFAULT_INSERTED_ROW_HEIGHT, insertTableRow, deleteTableRow, insertTableColumn, deleteTableColumn, } from 'ooxml-core/pptx/editor/render/table-layout';
+//# sourceMappingURL=table-layout.d.ts.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"status-bar-icons.d.ts","sourceRoot":"","sources":["../../../src/pptx/web-components/status-bar-icons.ts"],"names":[],"mappings":"AAAA,iFAAiF;AACjF,eAAO,MAAM,qBAAqB;aACjC,KAAK,EAAE,0CAA0C;aACjD,MAAM,EAAE,6BAA6B;aACrC,MAAM,EAAE,kEAAkE;aAC1E,SAAS,EAAE,mEAAmE;aAC9E,OAAO,EAAE,UAAU;aACnB,MAAM,EAAE,kBAAkB;CACjB,CAAC;AAEX,MAAM,MAAM,aAAa,GAAG,MAAM,OAAO,qBAAqB,CAAC"}

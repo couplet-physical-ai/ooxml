@@ -1,0 +1,21 @@
+/**
+ * Canvas -> JPEG byte extraction shared by every binding's PDF export. This is
+ * the one DOM-touching step of the slides/notes PDF pipeline that was duplicated
+ * per binding: it reads `canvas.toDataURL('image/jpeg', q)`, base64-decodes the
+ * payload, and returns a {@link PdfImageData} ready for `pdf-slides` /
+ * `pdf-notes-builder` byte assembly.
+ */
+import type { PdfImageData } from './pdf-notes-layout.js';
+/**
+ * Convert an HTMLCanvasElement to JPEG bytes suitable for PDF embedding.
+ *
+ * Call this immediately after rendering each slide, then discard the canvas to
+ * free the large pixel buffer (~33 MB at 2x 1920x1080). The resulting JPEG is
+ * typically 200-500 KB.
+ *
+ * @param canvas  - The rendered slide canvas.
+ * @param quality - JPEG quality (0 to 1). Defaults to 0.92.
+ * @returns Pre-converted image data ({ bytes, w, h }) for PDF embedding.
+ */
+export declare function canvasToJpegData(canvas: HTMLCanvasElement, quality?: number): PdfImageData;
+//# sourceMappingURL=canvas-jpeg.d.ts.map

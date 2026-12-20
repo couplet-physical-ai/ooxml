@@ -1,0 +1,6348 @@
+{
+	"schemaVersion": "2.1.0",
+	"readme": "README.md",
+	"modules": [
+		{
+			"kind": "javascript-module",
+			"path": "chrome/account.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiAccount",
+					"tagName": "office-ui-account",
+					"customElement": true,
+					"description": "`<office-ui-account>`: User Information with avatar, display name and avatar colour. Set or read `profile`; edits emit `office-profile-change`. `slot=\"sign-in\"` hosts a product sign-in flow; the default slot holds product sections (theme, product information).",
+					"attributes": [],
+					"members": [
+						{
+							"kind": "field",
+							"name": "hostLabels"
+						},
+						{
+							"kind": "field",
+							"name": "hostProfile"
+						},
+						{
+							"kind": "field",
+							"name": "profile"
+						}
+					],
+					"events": [
+						{
+							"name": "office-account-sign-out"
+						},
+						{
+							"name": "office-profile-change"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-account",
+					"declaration": {
+						"name": "OfficeUiAccount"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/activity-feed.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiActivityFeed",
+					"tagName": "office-ui-activity-feed",
+					"customElement": true,
+					"description": "The Teams Activity feed: filter pills (All, Unread, Mentions, Replies, Reactions), a list of what happened to you, newest first, and Mark all as read. Properties: `items` (from `TeamsState.activity`), `filter`, `selectedId`. Events (bubbling, composed): `office-activity-open` `{ id }`, `office-activity-read` `{ id, read }` (the per-row toggle), `office-activity-read-all` `{}` and `office-activity-filter` `{ filter }`. Message text is rendered as text only.",
+					"attributes": [
+						{
+							"name": "filter"
+						},
+						{
+							"name": "keyboard-shortcuts"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "selected-id"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "filter",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "items"
+						},
+						{
+							"kind": "field",
+							"name": "keyboardShortcuts",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "keyboard-shortcuts"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "selectedId",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "selected-id"
+						}
+					],
+					"events": [
+						{
+							"name": "office-activity-filter"
+						},
+						{
+							"name": "office-activity-open"
+						},
+						{
+							"name": "office-activity-read"
+						},
+						{
+							"name": "office-activity-read-all"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-activity-feed",
+					"declaration": {
+						"name": "OfficeUiActivityFeed"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "dialog/add-ins-dialog.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiAddInsDialog",
+					"tagName": "office-ui-add-ins-dialog",
+					"customElement": true,
+					"description": "On-demand Office Add-ins browser with local manifest review and a host-configured storefront.",
+					"attributes": [],
+					"members": [],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-add-ins-dialog",
+					"declaration": {
+						"name": "OfficeUiAddInsDialog"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/app-rail.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiAppRail",
+					"tagName": "office-ui-app-rail",
+					"customElement": true,
+					"description": "The narrow app bar on the far left (Chat, Teams, Calls, Files); below 56em a bottom navigation bar showing the primary items plus More, which opens a sheet with the `secondary` ones (their unread badges are carried to More). Properties: `items`, `selected`, `hideLabels` (default false). Hidden labels retain accessible names and tooltips. Emits `office-rail-select` `{ id }`.",
+					"attributes": [
+						{
+							"name": "hide-labels"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "selected"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "hideLabels",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "hide-labels"
+						},
+						{
+							"kind": "field",
+							"name": "items"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "moreOpen"
+						},
+						{
+							"kind": "field",
+							"name": "selected",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-rail-select"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-app-rail",
+					"declaration": {
+						"name": "OfficeUiAppRail"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/avatar.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiAvatar",
+					"tagName": "office-ui-avatar",
+					"customElement": true,
+					"description": "Round avatar with initials and an optional presence badge, like the Teams persona. Attributes: `name`, `color` (default derived from `seed`/`name`), `size` (`sm` | `md` | `lg` | `xl`), `presence` (`available` | `busy` | `dnd` | `brb` | `away` | `offline`, absent = no badge).",
+					"attributes": [
+						{
+							"name": "color"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "name"
+						},
+						{
+							"name": "presence"
+						},
+						{
+							"name": "seed"
+						},
+						{
+							"name": "size"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "color",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "name",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "presence",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "seed",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "size",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-avatar",
+					"declaration": {
+						"name": "OfficeUiAvatar"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/backstage.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiBackstage",
+					"tagName": "office-ui-backstage",
+					"customElement": true,
+					"description": "`<office-ui-backstage>`: set `items`, put one light-DOM child per page with `data-backstage-page=\"<id>\"`, then `show(id)`. Choosing an item emits `office-backstage-select` and, unless prevented, shows its page; items without a page (Save, Close) only emit. Back and Escape emit a cancelable `office-backstage-close` and close. Attributes: `open`, `selected`, `label` (default \"File\"), `back-label`. Nav buttons carry `data-backstage-item`.",
+					"attributes": [
+						{
+							"name": "back-label"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "open"
+						},
+						{
+							"name": "selected"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "backLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "back-label"
+						},
+						{
+							"kind": "field",
+							"name": "items"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "selected",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-backstage-close"
+						},
+						{
+							"name": "office-backstage-select"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-backstage",
+					"declaration": {
+						"name": "OfficeUiBackstage"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/button.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiButton",
+					"tagName": "office-ui-button",
+					"customElement": true,
+					"description": "Command button. Attributes: `label`, `icon`, `command`, `disabled`, `pressed` (aria-pressed), `expanded` (aria-expanded), `icon-only`, `variant=\"stacked\"`, `size=\"large|small\"` (ribbon large and small commands), `tall` (with `icon-only`: a tool tile), `active`, `badge`, `caret` (a trailing menu chevron), `title`, `keyshortcuts` (forwarded as aria-keyshortcuts). Activation (pointer, Enter, Space) emits one bubbling, composed `office-command` `{ command }`; Enter and Space never reach the host's own key handlers. Nothing happens when disabled. Static `requestEvent`, `idAttribute` and `detailKey`, and the `iconName()` and `showsCaret()` methods, let a product subclass keep its published contract and glyph set.",
+					"attributes": [
+						{
+							"name": "active"
+						},
+						{
+							"name": "aria-description"
+						},
+						{
+							"name": "badge"
+						},
+						{
+							"name": "caret"
+						},
+						{
+							"name": "command"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "expanded"
+						},
+						{
+							"name": "icon"
+						},
+						{
+							"name": "icon-image"
+						},
+						{
+							"name": "icon-only"
+						},
+						{
+							"name": "keyshortcuts"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "pressed"
+						},
+						{
+							"name": "size"
+						},
+						{
+							"name": "tall"
+						},
+						{
+							"name": "title"
+						},
+						{
+							"name": "variant"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "pressed"
+						}
+					],
+					"events": [
+						{
+							"name": "office-command"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-button",
+					"declaration": {
+						"name": "OfficeUiButton"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/calendar-agenda.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiCalendarAgenda",
+					"tagName": "office-ui-calendar-agenda",
+					"customElement": true,
+					"description": "The Calendar app's side list: meetings in the next two weeks grouped by day, each with its time and a Join button once it is near or live. Properties: `meetings`, `zone`, `now` (the clock, for tests). Emits `office-agenda-open` `{ meetingId, start, recurrenceId? }`, `office-agenda-join` `{ meetingId }` and `office-agenda-new` `{}`.",
+					"attributes": [
+						{
+							"name": "locale"
+						},
+						{
+							"name": "now"
+						},
+						{
+							"name": "zone"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "meetings"
+						},
+						{
+							"kind": "field",
+							"name": "now",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "zone",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-agenda-join"
+						},
+						{
+							"name": "office-agenda-new"
+						},
+						{
+							"name": "office-agenda-open"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-calendar-agenda",
+					"declaration": {
+						"name": "OfficeUiCalendarAgenda"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/calendar-view.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiCalendarView",
+					"tagName": "office-ui-calendar-view",
+					"customElement": true,
+					"description": "A Teams-style calendar: a time grid for the work week, the full week or one day in the viewer's zone, with Today, previous and next, and the view switch. Overlapping meetings share a column. Properties: `meetings` (core `MeetingView[]`), `zone` (default: this device's), `now` (the clock, for tests), `mode`. Events: `office-calendar-open` `{ meetingId, start, recurrenceId? }`, `office-calendar-new` `{ start }` (a click on an empty slot, or the New meeting button), and `office-calendar-mode` `{ mode }`.",
+					"attributes": [
+						{
+							"name": "locale"
+						},
+						{
+							"name": "mode"
+						},
+						{
+							"name": "now"
+						},
+						{
+							"name": "zone"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "anchor"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "meetings"
+						},
+						{
+							"kind": "field",
+							"name": "mode",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "now",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "tick"
+						},
+						{
+							"kind": "field",
+							"name": "zone",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-calendar-mode"
+						},
+						{
+							"name": "office-calendar-new"
+						},
+						{
+							"name": "office-calendar-open"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-calendar-view",
+					"declaration": {
+						"name": "OfficeUiCalendarView"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/call-controls.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiCallControls",
+					"tagName": "office-ui-call-controls",
+					"customElement": true,
+					"description": "The meeting bar: elapsed time on the left, the controls in the middle (Chat, People, Raise hand, Camera, Mic, Share, Leave). Properties: `title`, `startedAt` (epoch ms), `mic`, `camera`, `screen`, `hand`, `panel` (`'chat' | 'people' | ''`), `shareUnavailable`. Emits `office-call-action` `{ action }`.",
+					"attributes": [
+						{
+							"name": "camera"
+						},
+						{
+							"name": "hand"
+						},
+						{
+							"name": "heading"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "mic"
+						},
+						{
+							"name": "panel"
+						},
+						{
+							"name": "screen"
+						},
+						{
+							"name": "share-unavailable"
+						},
+						{
+							"name": "started-at"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "camera",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "hand",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "heading",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "mic",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "now"
+						},
+						{
+							"kind": "field",
+							"name": "panel",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "screen",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "shareUnavailable",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "share-unavailable"
+						},
+						{
+							"kind": "field",
+							"name": "startedAt",
+							"type": {
+								"text": "number"
+							},
+							"attribute": "started-at"
+						}
+					],
+					"events": [
+						{
+							"name": "office-call-action"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-call-controls",
+					"declaration": {
+						"name": "OfficeUiCallControls"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/call-grid.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiCallGrid",
+					"tagName": "office-ui-call-grid",
+					"customElement": true,
+					"description": "The meeting stage. Property `participants` (`CallTile[]`). Someone sharing their screen is spotlighted with everyone else in a side strip. Your own tile is muted (no echo) and mirrored unless it shows a screen; tiles without video show the avatar. The grid only attaches the streams it is handed; capture and connections belong to the host.",
+					"attributes": [
+						{
+							"name": "locale"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "participants"
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-call-grid",
+					"declaration": {
+						"name": "OfficeUiCallGrid"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/channel-list.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiChannelList",
+					"tagName": "office-ui-channel-list",
+					"customElement": true,
+					"description": "The team and its channels, like the Teams navigation tree. Properties: `heading` (the team name), `channels`, `selectedId`. Emits `office-channel-select` `{ id }` and `office-channel-create` `{}` (the host asks for a name). Unread channels are bold with a count.",
+					"attributes": [
+						{
+							"name": "heading"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "selected-id"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "channels"
+						},
+						{
+							"kind": "field",
+							"name": "collapsed"
+						},
+						{
+							"kind": "field",
+							"name": "heading",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "selectedId",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "selected-id"
+						}
+					],
+					"events": [
+						{
+							"name": "office-channel-create"
+						},
+						{
+							"name": "office-channel-select"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-channel-list",
+					"declaration": {
+						"name": "OfficeUiChannelList"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chart/data-sheet.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiChartDataSheet",
+					"tagName": "office-ui-chart-data-sheet",
+					"customElement": true,
+					"description": "`<office-ui-chart-data-sheet>`: the categories x series table of a chart's \"Edit Data\" view, shared by every product. Series names run across the header row, category labels down the first column, values in between; the toolbar adds a category or a series and each header has a remove button while more than one is left. Arrow keys, Enter, Tab, F2 and Escape behave as in the spreadsheet PowerPoint opens; pasting a tab-separated block (from Excel, Word or this sheet) fills cells from the focused one, adding the series and categories it needs. Values are read and shown in `locale`'s number convention (the browser's when unset, as Office follows the system's); a value that is not a number is refused and the cell restored. The host sets `data` (`{ categories, series: [{ name, values }] }`), `labels` (translated), `highlight` and `disabled`, and maps `office-chart-data-change` `{ edits, data }` onto its own chart model; the sheet shows the edited data at once and takes whatever `data` the host sets next.",
+					"attributes": [
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "locale"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "data"
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "highlight"
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-chart-data-change"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-chart-data-sheet",
+					"declaration": {
+						"name": "OfficeUiChartDataSheet"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chart/format-pane.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiChartFormatPane",
+					"tagName": "office-ui-chart-format-pane",
+					"customElement": true,
+					"description": "`<office-ui-chart-format-pane>`: the chart Format task pane every product shares (Format Chart Area, Format Data Series, Format Axis, ...): the element picker, Chart Options and Text Options, the icon tabs and their collapsible sections. Give it a `source` (what the chart reads as, see `ChartFormatSource`) or a `chartSpace` (read through `chartSpaceFormatSource`) and a `target` key; it applies nothing itself. Each committed field fires `office-chart-format-edit` with the field, its value and the typed `ChartEditIntent` (`applyChartEditIntent` runs it over a `ChartSpace`; other products map it onto their own edits), then repaints from the source the host sets back. The picker fires `office-chart-format-target`, Close and Escape `office-chart-format-close`. A source with a `slots.fill` name leaves that section to the host's light-DOM child with the same `slot`. Captions (`chartFormat.*` keys) come from the pane's own dictionary for `locale`; `translateLabel(key, params, fallback)` overrides the ones a product words differently. `disabled` makes every control read-only. It lays out in flow; a product docks it.",
+					"attributes": [
+						{
+							"name": "disabled"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "chartSpace"
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale"
+						},
+						{
+							"kind": "field",
+							"name": "pictures"
+						},
+						{
+							"kind": "field",
+							"name": "source"
+						},
+						{
+							"kind": "field",
+							"name": "target"
+						},
+						{
+							"kind": "field",
+							"name": "theme"
+						},
+						{
+							"kind": "field",
+							"name": "translateLabel"
+						}
+					],
+					"events": [
+						{
+							"name": "office-chart-format-close"
+						},
+						{
+							"name": "office-chart-format-edit"
+						},
+						{
+							"name": "office-chart-format-target"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-chart-format-pane",
+					"declaration": {
+						"name": "OfficeUiChartFormatPane"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "dialog/chart-picker.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiChartPicker",
+					"tagName": "office-ui-chart-picker",
+					"customElement": true,
+					"description": "`<office-ui-chart-picker>`: the body of every product's Insert Chart and Change Chart Type dialog. It owns the chart type gallery, grouping, title, an optional data editor and a live preview; the product owns the dialog around it, the OK and Cancel buttons and the chart model. The host sets `types`, `groupings`, `groupedTypes` (the type ids that offer a grouping), `labels` (translated) and `drawPreview`, which returns SVG for the current choices and is also called once per type tile with `value.type` set to that tile. Read and write the choices with `value`; leave `value.data` undefined when the numbers come from elsewhere (a spreadsheet selection) and set it to a string to show the data editor. `change-only` hides the title and data fields, as Change Chart Type keeps the chart's own. Emits `office-chart-change` with the value as `detail` on every edit.",
+					"attributes": [
+						{
+							"name": "change-only"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "changeOnly",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "change-only"
+						},
+						{
+							"kind": "field",
+							"name": "drawPreview"
+						},
+						{
+							"kind": "field",
+							"name": "groupedTypes"
+						},
+						{
+							"kind": "field",
+							"name": "groupings"
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "types"
+						},
+						{
+							"kind": "field",
+							"name": "value"
+						}
+					],
+					"events": [
+						{
+							"name": "office-chart-change"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-chart-picker",
+					"declaration": {
+						"name": "OfficeUiChartPicker"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/chat-composer.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiChatComposer",
+					"tagName": "office-ui-chat-composer",
+					"customElement": true,
+					"description": "The compose box: a growing text area, attach and emoji buttons, reply or edit banner and a typing line. Enter sends, Shift+Enter adds a line. Properties: `typing` (names), `replyingTo` (a label or null), `editing` (true while editing), `disabled`, `placeholder`, and `value`. Events: `office-chat-draft` `{ text, files, missingFiles }` after a user change, `office-chat-send` `{ text, files, mentions }`, `office-chat-typing` `{}` (throttled) and `office-chat-cancel` `{}` (the banner's close button or Escape). File bytes are never read here: the host stores them wherever its server says and posts a link. Typing `@` opens a people picker over `mentionTargets` (people, then @channel and @team): it filters as you type, Up / Down move, Enter or Tab insert `@Name`, Escape closes it. The people picked go out as `mentions` with the text.",
+					"attributes": [
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "editing"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "placeholder"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "editing",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "emojiOpen"
+						},
+						{
+							"kind": "field",
+							"name": "files"
+						},
+						{
+							"kind": "field",
+							"name": "focusShortcut"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "mentionTargets"
+						},
+						{
+							"kind": "field",
+							"name": "missingFiles"
+						},
+						{
+							"kind": "field",
+							"name": "picker"
+						},
+						{
+							"kind": "field",
+							"name": "pickerIndex"
+						},
+						{
+							"kind": "field",
+							"name": "placeholder",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "replyingTo"
+						},
+						{
+							"kind": "field",
+							"name": "typing"
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-chat-cancel"
+						},
+						{
+							"name": "office-chat-draft"
+						},
+						{
+							"name": "office-chat-send"
+						},
+						{
+							"name": "office-chat-typing"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-chat-composer",
+					"declaration": {
+						"name": "OfficeUiChatComposer"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/chat-list.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiChatList",
+					"tagName": "office-ui-chat-list",
+					"customElement": true,
+					"description": "The conversation: messages as Teams-style bubbles with day separators, quoted replies, reaction pills, Office file cards and a hover toolbar. Properties: `messages`, `selfId`, `pinnedIds` (messages shown with a pin and an Unpin action instead of Pin). @mentions are highlighted; those that address `selfId` (or everyone) are emphasised and mark the message. Events (bubbling, composed): `office-chat-react` `{ messageId, emoji }` (toggle), `office-chat-reply` / `office-chat-edit` / `office-chat-delete` / `office-chat-pin` / `office-chat-unpin` `{ messageId }` and `office-chat-open-file` `{ attachment }`, `office-chat-open-tab` `{ tabId }`, and `office-chat-meeting` `{ meetingId, action: 'join' | 'open' }` from a meeting card (`meetings`). Message text is always rendered as text.",
+					"attributes": [
+						{
+							"name": "highlight-id"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "moderator"
+						},
+						{
+							"name": "self-id"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "highlightId",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "highlight-id"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "meetings"
+						},
+						{
+							"kind": "field",
+							"name": "messages"
+						},
+						{
+							"kind": "field",
+							"name": "moderator",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "pinnedIds"
+						},
+						{
+							"kind": "field",
+							"name": "replyCounts"
+						},
+						{
+							"kind": "field",
+							"name": "selfId",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "self-id"
+						}
+					],
+					"events": [
+						{
+							"name": "office-chat-delete"
+						},
+						{
+							"name": "office-chat-edit"
+						},
+						{
+							"name": "office-chat-meeting"
+						},
+						{
+							"name": "office-chat-open-file"
+						},
+						{
+							"name": "office-chat-open-tab"
+						},
+						{
+							"name": "office-chat-react"
+						},
+						{
+							"name": "office-chat-reply"
+						},
+						{
+							"name": "office-chat-thread"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-chat-list",
+					"declaration": {
+						"name": "OfficeUiChatList"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/chat-sidebar.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiChatSidebar",
+					"tagName": "office-ui-chat-sidebar",
+					"customElement": true,
+					"description": "The Chat app's list: 1:1 and group chats, most recent first, with presence on the avatar, the last message and an unread badge. Properties: `chats` (core `ChatView[]`), `selectedId`. Emits `office-chat-select` `{ id }` and `office-chat-new` `{}` (the host asks who to chat with).",
+					"attributes": [
+						{
+							"name": "locale"
+						},
+						{
+							"name": "selected-id"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "chats"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "selectedId",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "selected-id"
+						}
+					],
+					"events": [
+						{
+							"name": "office-chat-new"
+						},
+						{
+							"name": "office-chat-select"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-chat-sidebar",
+					"declaration": {
+						"name": "OfficeUiChatSidebar"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/checkbox.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiCheckbox",
+					"tagName": "office-ui-checkbox",
+					"customElement": true,
+					"description": "`<office-ui-checkbox checked disabled value aria-label>`.",
+					"attributes": [
+						{
+							"name": "checked"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "checked",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-checkbox",
+					"declaration": {
+						"name": "OfficeUiCheckbox"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "files/cloud-files.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiCloudFiles",
+					"tagName": "office-ui-cloud-files",
+					"customElement": true,
+					"description": "`<office-ui-cloud-files>`: browse and open files from one or more `CloudFileProvider`s (OneDrive, or a host's own). Properties: `providers`, `accept` (default all four Office kinds; a file of another kind is listed but `aria-disabled`, folders are always enterable), `labels` (partial, English defaults), `searchDelay` (ms, default 300) and `locale` (dates). Opening a file emits the bubbling, composed `office-cloud-file-open` event with `{ providerId, file }`; a failure shows inline and emits nothing. In-flight listings are aborted when the user navigates away.",
+					"attributes": [
+						{
+							"name": "locale"
+						},
+						{
+							"name": "search-delay"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "accept"
+						},
+						{
+							"kind": "field",
+							"name": "active"
+						},
+						{
+							"kind": "field",
+							"name": "entries"
+						},
+						{
+							"kind": "field",
+							"name": "error"
+						},
+						{
+							"kind": "field",
+							"name": "focusIndex"
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "loading"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "next"
+						},
+						{
+							"kind": "field",
+							"name": "opening"
+						},
+						{
+							"kind": "field",
+							"name": "path"
+						},
+						{
+							"kind": "field",
+							"name": "progress"
+						},
+						{
+							"kind": "field",
+							"name": "providers"
+						},
+						{
+							"kind": "field",
+							"name": "query"
+						},
+						{
+							"kind": "field",
+							"name": "searchDelay",
+							"type": {
+								"text": "number"
+							},
+							"attribute": "search-delay"
+						},
+						{
+							"kind": "field",
+							"name": "view"
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-cloud-files",
+					"declaration": {
+						"name": "OfficeUiCloudFiles"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/color-custom.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiColorCustom",
+					"tagName": "office-ui-color-custom",
+					"customElement": true,
+					"description": "`<office-ui-color-custom>`: the Custom tab of Office's Colors dialog. A hue (across) and saturation (up) square, a luminance slider, Hex, Red/Green/Blue and Hue/Sat/Lum fields (0-255, as Office shows them) that follow each other, and New over Current swatches. `value` is the colour (`#rrggbb`); `current` the colour being replaced. Every change emits `office-color-change` `{ color }`. The square and the slider take the arrow keys (Shift moves in larger steps), Home and End. The element is only the body: a product puts it in its dialog.",
+					"attributes": [
+						{
+							"name": "current"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "bad"
+						},
+						{
+							"kind": "field",
+							"name": "current",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "hsl"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "typed"
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-color-change"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-color-custom",
+					"declaration": {
+						"name": "OfficeUiColorCustom"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/color-grid.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiColorGrid",
+					"tagName": "office-ui-color-grid",
+					"customElement": true,
+					"description": "`<office-ui-color-grid>`: Office's colour picker body. From the top: an optional `automatic-label` command (Automatic) and `none-label` command (No Fill, No Line), \"Theme Colors\" (ten columns, a base colour over its five lighter and darker variants, built from `themeColors`), \"Standard Colors\" (preceded by the `extraColors` row when a product has one, such as Visio's variant colours), \"Recent Colors\" when `recentColors` has any, and an optional `more-label` command (More Colors...). `value` (`#rrggbb`, `'none'` or `'automatic'`) marks the current choice. `themeNames` renames the ten columns and `variantLabel` names their variants (for a translated product). A product that computes its own swatches sets `palette` instead (one column per colour it can resolve, each with up to five variants; a missing one leaves its cell empty), and one that stores theme references marks the current swatch with `selectedTheme`. An empty `palette` leaves out Theme Colors and an empty `standardColors` leaves out Standard Colors, so a product can show Recent Colors on their own. `recentLabel` names the Recent Colors swatches (their hex by default). Choosing emits `office-color-pick` `{ color, source, label, theme?, index? }` (a theme swatch reports its column and variant, so a product can save a theme reference instead of the colour); the More Colors command emits `office-color-more`. Arrow keys move through the swatches and commands, Home and End jump to the ends; ArrowUp on the first row and ArrowDown on the last are left for a host menu. The element is only the grid: a product puts it in its own menu, popup or pane.",
+					"attributes": [
+						{
+							"name": "automatic-label"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "more-label"
+						},
+						{
+							"name": "none-label"
+						},
+						{
+							"name": "recent-heading"
+						},
+						{
+							"name": "standard-heading"
+						},
+						{
+							"name": "theme-heading"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "automaticLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "automatic-label"
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "extraColors"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "moreLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "more-label"
+						},
+						{
+							"kind": "field",
+							"name": "noneLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "none-label"
+						},
+						{
+							"kind": "field",
+							"name": "palette"
+						},
+						{
+							"kind": "field",
+							"name": "recentColors"
+						},
+						{
+							"kind": "field",
+							"name": "recentHeading",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "recent-heading"
+						},
+						{
+							"kind": "field",
+							"name": "recentLabel"
+						},
+						{
+							"kind": "field",
+							"name": "selectedTheme"
+						},
+						{
+							"kind": "field",
+							"name": "standardColors"
+						},
+						{
+							"kind": "field",
+							"name": "standardHeading",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "standard-heading"
+						},
+						{
+							"kind": "field",
+							"name": "themeColors"
+						},
+						{
+							"kind": "field",
+							"name": "themeHeading",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "theme-heading"
+						},
+						{
+							"kind": "field",
+							"name": "themeNames"
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "variantLabel"
+						}
+					],
+					"events": [
+						{
+							"name": "office-color-more"
+						},
+						{
+							"name": "office-color-pick"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-color-grid",
+					"declaration": {
+						"name": "OfficeUiColorGrid"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "menu/command-search.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiCommandSearch",
+					"tagName": "office-ui-command-search",
+					"customElement": true,
+					"description": "Office's \"Tell me what you want to do\" box. Set `commands` (`OfficeSearchCommand[]`); typing lists up to `limit` (default 8) matches by label or keywords in a top-layer listbox. ArrowUp/Down move, Enter or click run an enabled match (`office-command` `{ command }`), Escape closes then clears. Disabled matches stay visible with their reason. Attributes: `placeholder`, `label` (accessible name), `limit`. Setting `commands` never emits.",
+					"attributes": [
+						{
+							"name": "label"
+						},
+						{
+							"name": "limit"
+						},
+						{
+							"name": "placeholder"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "active"
+						},
+						{
+							"kind": "field",
+							"name": "commands"
+						},
+						{
+							"kind": "field",
+							"name": "found"
+						},
+						{
+							"kind": "field",
+							"name": "isOpen"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "limit",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "placeholder",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-command"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-command-search",
+					"declaration": {
+						"name": "OfficeUiCommandSearch"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "comments/comments-pane.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiCommentsPane",
+					"tagName": "office-ui-comments-pane",
+					"customElement": true,
+					"description": "`<office-ui-comments-pane>`: Office's comments pane, one UX for Word, Excel and PowerPoint. Threads show each comment's avatar initials, author, time and text, with Reply, Resolve/Reopen, Edit (own comments, by `currentAuthor`) and Delete, under a new-comment box. The pane never changes its threads: every action is an event and the product sets `threads` again. Arrow keys, Home and End move between threads; Enter or Space (or a click) selects one (`thread-select`) so the product can go to its anchor. Escape is left to the host. Properties: `threads`, `activeThreadId`, `readOnly` (controls shown but disabled), `listOnly` (no composer, replies or actions: a navigation list), `closable`, `addDisabled`, `currentAuthor`, `canResolve` and `canDelete` (host hooks; a control they refuse is left out), `labels` (partial, English defaults), `classNames` (product hook classes), `locale` (time formatting). Events (bubbling, composed): `comment-add` `{ text }`, `comment-reply` `{ threadId, text }`, `comment-edit` `{ threadId, commentId, text }`, `comment-delete` `{ threadId, commentId }`, `thread-resolve`, `thread-reopen` and `thread-select` `{ threadId }`, `comments-close`.",
+					"attributes": [
+						{
+							"name": "active-thread-id"
+						},
+						{
+							"name": "add-disabled"
+						},
+						{
+							"name": "closable"
+						},
+						{
+							"name": "current-author"
+						},
+						{
+							"name": "list-only"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "read-only"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "activeThreadId",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "active-thread-id"
+						},
+						{
+							"kind": "field",
+							"name": "addDisabled",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "add-disabled"
+						},
+						{
+							"kind": "field",
+							"name": "canDelete"
+						},
+						{
+							"kind": "field",
+							"name": "canResolve"
+						},
+						{
+							"kind": "field",
+							"name": "classNames"
+						},
+						{
+							"kind": "field",
+							"name": "closable",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "currentAuthor",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "current-author"
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "listOnly",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "list-only"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "readOnly",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "read-only"
+						},
+						{
+							"kind": "field",
+							"name": "threads"
+						}
+					],
+					"events": [
+						{
+							"name": "comment-add"
+						},
+						{
+							"name": "comment-delete"
+						},
+						{
+							"name": "comment-edit"
+						},
+						{
+							"name": "comment-reply"
+						},
+						{
+							"name": "comments-close"
+						},
+						{
+							"name": "thread-reopen"
+						},
+						{
+							"name": "thread-resolve"
+						},
+						{
+							"name": "thread-select"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-comments-pane",
+					"declaration": {
+						"name": "OfficeUiCommentsPane"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "files/connected-services.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiConnectedServices",
+					"tagName": "office-ui-connected-services",
+					"customElement": true,
+					"description": "`<office-ui-connected-services>`: the Account page's list of linked storage, the same in every product and the Office app. One row per `CloudFileProvider` with its account (name and email) and Connect or Disconnect, which call the provider's own `signIn` and `signOut`: the host's sign-in, never one of the element's. A provider without `signOut` shows that its session is managed by the host. It follows `subscribe`, so signing in from File > Open updates it too. Properties: `providers`, `labels` (see `DEFAULT_CONNECTED_SERVICES_LABELS`), `heading-level`. Event: `office-connected-service-change` `{ providerId, connected }` after a change made here. Without providers it renders nothing.",
+					"attributes": [
+						{
+							"name": "heading-level"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "busy"
+						},
+						{
+							"kind": "field",
+							"name": "failed"
+						},
+						{
+							"kind": "field",
+							"name": "headingLevel",
+							"type": {
+								"text": "number"
+							},
+							"attribute": "heading-level"
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "providers"
+						}
+					],
+					"events": [
+						{
+							"name": "office-connected-service-change"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-connected-services",
+					"declaration": {
+						"name": "OfficeUiConnectedServices"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "menu/context-menu.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiContextMenu",
+					"tagName": "office-ui-context-menu",
+					"customElement": true,
+					"description": "Office's right-click menu, in two modes sharing keyboard, type-ahead and dismissal: - **Children** (self-managed): `office-ui-menu-item` and `office-ui-menu-separator` children. `openAt(x, y)` shows it in the popover top layer, kept inside the viewport; `close()` hides it. Choosing an item closes the menu and its `office-command` bubbles to the host. - **Controlled** (moved from pptx-viewer `pptx-ui-context-menu`): set `state` (`{ x, y, label, items: [{ id, label, separatorBefore?, heading?, danger?, disabled?, checked?, icon? }], markers?, zIndex?, autoFocus? }`). The host is the fixed box at the pointer, clamped into the window. It emits `office-menu-request` `{ id }` when a row is chosen and `office-menu-close` `{ reason: 'escape' | 'outside' | 'tab' }` when dismissed, and never closes itself: the host removes it or clears its items. While open it takes focus on the first enabled row and returns focus to the opener when it goes away, unless something else took it. Arrow keys, Home, End and type-ahead (repeating a letter cycles) move between enabled rows. Static `requestEvent`, `closeEvent` and `markerPattern` let a product keep its published names.",
+					"attributes": [
+						{
+							"name": "data-open"
+						},
+						{
+							"name": "label"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "data-open"
+						},
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-menu-close"
+						},
+						{
+							"name": "office-menu-request"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-context-menu",
+					"declaration": {
+						"name": "OfficeUiContextMenu"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "dialog/dialog.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiDialog",
+					"tagName": "office-ui-dialog",
+					"customElement": true,
+					"description": "Modal dialog shell. `open` and `heading` attributes, `dismissible` (default true; set `dismissible=\"false\"` to ignore Escape and backdrop). Default slot is the body, `slot=\"footer\"` holds actions. `role=\"dialog\"`, `aria-modal`, labelled by the heading. Escape, the close button and the backdrop emit a cancelable `office-dialog-close` and close unless prevented. Focus moves in on open and returns to the previously focused element before `office-dialog-closed` fires. While open, Tab and Shift+Tab stay inside and Escape works wherever focus has ended up; a nested dialog takes both over.",
+					"attributes": [
+						{
+							"name": "close-label"
+						},
+						{
+							"name": "dismissible"
+						},
+						{
+							"name": "heading"
+						},
+						{
+							"name": "open"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "closeLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "close-label"
+						},
+						{
+							"kind": "field",
+							"name": "dismissible",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "heading",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-dialog-close"
+						},
+						{
+							"name": "office-dialog-closed"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-dialog",
+					"declaration": {
+						"name": "OfficeUiDialog"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "dialog/dialog-footer.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiDialogFooter",
+					"tagName": "office-ui-dialog-footer",
+					"customElement": true,
+					"description": "`<office-ui-dialog-footer>`: a dialog's action row (Cancel, OK, Apply...). Not a dialog shell. Set `state`; each button emits `office-dialog-footer-request` `{ id }`. Buttons are keyed by action id and patched in place, so focus survives state changes. `focusAction(id)`. Text arrives already translated; the event name is a static field a product subclass may override.",
+					"attributes": [],
+					"members": [
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-dialog-footer-request"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-dialog-footer",
+					"declaration": {
+						"name": "OfficeUiDialogFooter"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/find-bar.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiFindBar",
+					"tagName": "office-ui-find-bar",
+					"customElement": true,
+					"description": "`<office-ui-find-bar>`: Office's on-demand Find bar under the ribbon. Shown while `open`; `show()` opens it and selects the query. Enter steps to the next result, Shift+Enter to the previous; Escape clears a query, or closes the bar when it is already empty. Attributes: `open`, `label`, `input-label`, `placeholder`, `maxlength`, `disabled`, `navigation-disabled`, `previous-label`, `next-label`, `close-label`. Properties: `value`, `status`, `statusTitle`. Events: `office-find-input` `{ query }`, `office-find-step` `{ direction }`, `office-find-close`. Opt-in `replace-mode` adds a multiline `replacement`, `scope`/`scopeOptions`, `matchCase`, `match-case-disabled`, `replace-disabled`, `replace-all-disabled`, `replacement-maxlength` and inert `error` text. `office-find-options` reports replacement/scope/matchCase; `office-find-replace` requests current/all. The host owns matching and edit transactions.",
+					"attributes": [
+						{
+							"name": "close-label"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "input-label"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "match-case"
+						},
+						{
+							"name": "match-case-disabled"
+						},
+						{
+							"name": "maxlength"
+						},
+						{
+							"name": "navigation-disabled"
+						},
+						{
+							"name": "next-label"
+						},
+						{
+							"name": "open"
+						},
+						{
+							"name": "placeholder"
+						},
+						{
+							"name": "previous-label"
+						},
+						{
+							"name": "replace-all-disabled"
+						},
+						{
+							"name": "replace-disabled"
+						},
+						{
+							"name": "replace-mode"
+						},
+						{
+							"name": "replacement-maxlength"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "closeLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "close-label"
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "error"
+						},
+						{
+							"kind": "field",
+							"name": "inputLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "input-label"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "matchCase",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "match-case"
+						},
+						{
+							"kind": "field",
+							"name": "matchCaseDisabled",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "match-case-disabled"
+						},
+						{
+							"kind": "field",
+							"name": "maxlength",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "navigationDisabled",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "navigation-disabled"
+						},
+						{
+							"kind": "field",
+							"name": "nextLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "next-label"
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "placeholder",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "previousLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "previous-label"
+						},
+						{
+							"kind": "field",
+							"name": "replaceAllDisabled",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "replace-all-disabled"
+						},
+						{
+							"kind": "field",
+							"name": "replaceDisabled",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "replace-disabled"
+						},
+						{
+							"kind": "field",
+							"name": "replacement"
+						},
+						{
+							"kind": "field",
+							"name": "replacementMaxlength",
+							"type": {
+								"text": "number"
+							},
+							"attribute": "replacement-maxlength"
+						},
+						{
+							"kind": "field",
+							"name": "replaceMode",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "replace-mode"
+						},
+						{
+							"kind": "field",
+							"name": "scope"
+						},
+						{
+							"kind": "field",
+							"name": "scopeOptions"
+						},
+						{
+							"kind": "field",
+							"name": "status"
+						},
+						{
+							"kind": "field",
+							"name": "statusTitle"
+						},
+						{
+							"kind": "field",
+							"name": "value"
+						}
+					],
+					"events": [
+						{
+							"name": "office-find-close"
+						},
+						{
+							"name": "office-find-input"
+						},
+						{
+							"name": "office-find-options"
+						},
+						{
+							"name": "office-find-replace"
+						},
+						{
+							"name": "office-find-step"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-find-bar",
+					"declaration": {
+						"name": "OfficeUiFindBar"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/format-section.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiFormatSection",
+					"tagName": "office-ui-format-section",
+					"customElement": true,
+					"description": "`<office-ui-format-section label open mixed>`: one collapsible section of a Format pane (Fill, Outline, Size and position, ...). A native disclosure (`<details>`/`<summary>`) in the shadow root, so Enter and Space toggle it and assistive technology announces it as expanded or collapsed; the slotted body stays mounted while closed. `open` is owned by the host: a click on the heading flips it and emits `office-section-toggle` with `{ open }` (cancelable; a cancelled event leaves the section as it was). `mixed` shows a small badge (`mixed-label`, default \"Mixed\") for a multi-selection whose values differ. `focus()` focuses the heading. Parts: `heading`, `label`, `badge` and `body`.",
+					"attributes": [
+						{
+							"name": "label"
+						},
+						{
+							"name": "mixed"
+						},
+						{
+							"name": "mixed-label"
+						},
+						{
+							"name": "open"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "mixed",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "mixedLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "mixed-label"
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-section-toggle"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-format-section",
+					"declaration": {
+						"name": "OfficeUiFormatSection"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/gallery.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiGallery",
+					"tagName": "office-ui-gallery",
+					"customElement": true,
+					"description": "`<office-ui-gallery>`: Office's ribbon gallery (Shape Styles, Themes, Table Styles). Set `state` (`OfficeGalleryState`, translated). `mode=\"inline\"` shows a strip of tiles beside a More button; otherwise the trigger is a labelled dropdown (`chevron-only` keeps just the chevron, `icon` names its glyph). The popup opens below the trigger, keeps inside the window and closes on Escape, an outside press or a pick. `mode=\"panel\"` shows labelled sections directly for modal pickers, with arrow/Home/End selection and no dropdown trigger; `compact` shows its tiles without visible labels, sharing the panel's width around previews at their size, and lets arrow keys only move focus, for a pane whose pick applies at once. ArrowDown on the trigger opens it and focuses the first tile. Dropdown arrows/Home/End move focus across sections without applying a choice. A pick emits `office-gallery-pick` `{ gallery, itemId }`. Tiles render in the light DOM beside the host's children (Lit renders the template into the host itself) so products can query them (`data-gallery-item`); the rules join the host's root once. Static `pickEvent`, `triggerAttribute`, `popupAttribute`, `itemAttribute` and `compactAttribute` keep a product's published names; override `triggerIcon()` to draw a product glyph.",
+					"attributes": [
+						{
+							"name": "chevron-only"
+						},
+						{
+							"name": "compact"
+						},
+						{
+							"name": "icon"
+						},
+						{
+							"name": "mode"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "disabled"
+						},
+						{
+							"kind": "field",
+							"name": "open"
+						},
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-gallery-pick"
+						},
+						{
+							"name": "office-gallery-preview"
+						},
+						{
+							"name": "office-gallery-preview-end"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-gallery",
+					"declaration": {
+						"name": "OfficeUiGallery"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "icon.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiIcon",
+					"tagName": "office-ui-icon",
+					"customElement": true,
+					"description": "`<office-ui-icon name=\"check\" label=\"Done\">`: decorative unless `label` is set.",
+					"attributes": [
+						{
+							"name": "label"
+						},
+						{
+							"name": "name"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "name",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-icon",
+					"declaration": {
+						"name": "OfficeUiIcon"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "menu/menu-button.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiMenuButton",
+					"tagName": "office-ui-menu-button",
+					"customElement": true,
+					"description": "Dropdown command with a menu of `office-ui-menu-item` children (Office's Find, Layers, Align). With a `command` attribute it is a split button: the main part emits that command and the caret opens the menu. Attributes: `label`, `icon`, `command`, `variant=\"stacked\"`, `icon-only`, `disabled`, `main-disabled` (split command only), `title`, `keyshortcuts`. The menu uses the top layer (`popover`) so ribbon overflow never clips it. Keyboard: Enter, Space or ArrowDown open; arrows, Home and End move; Escape and Tab close; focus returns to the trigger. Choosing an item closes the menu; its `office-command` bubbles to the host. A child marked `data-menu-item` (a colour grid, say) takes part in that focus order through its own `focus()`. Just before the menu shows it emits `office-menu-open`, so a host can build the items of a menu nobody has opened yet.",
+					"attributes": [
+						{
+							"name": "command"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "icon"
+						},
+						{
+							"name": "icon-only"
+						},
+						{
+							"name": "keyshortcuts"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "main-disabled"
+						},
+						{
+							"name": "submenu"
+						},
+						{
+							"name": "title"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "command",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "icon",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "iconOnly",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "icon-only"
+						},
+						{
+							"kind": "field",
+							"name": "keyshortcuts",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "mainDisabled",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "main-disabled"
+						},
+						{
+							"kind": "field",
+							"name": "open"
+						},
+						{
+							"kind": "field",
+							"name": "submenu",
+							"type": {
+								"text": "boolean"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-command"
+						},
+						{
+							"name": "office-menu-open"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-menu-button",
+					"declaration": {
+						"name": "OfficeUiMenuButton"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "menu/menu-item.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiMenuItem",
+					"tagName": "office-ui-menu-item",
+					"customElement": true,
+					"description": "One menu entry: `command`, `label`, `icon`, `disabled`, `checked` (renders a `menuitemcheckbox`), `description`, `title`. Activation emits `office-command` `{ command }`.",
+					"attributes": [
+						{
+							"name": "checked"
+						},
+						{
+							"name": "command"
+						},
+						{
+							"name": "description"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "icon"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "title"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "checked",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "command",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "description",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "icon",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-command"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-menu-item",
+					"declaration": {
+						"name": "OfficeUiMenuItem"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "menu/menu-separator.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiMenuSeparator",
+					"tagName": "office-ui-menu-separator",
+					"customElement": true,
+					"description": "A `role=\"separator\"` rule between groups of menu items.",
+					"attributes": [],
+					"members": [],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-menu-separator",
+					"declaration": {
+						"name": "OfficeUiMenuSeparator"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "notices/message-bar.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiMessageBar",
+					"tagName": "office-ui-message-bar",
+					"customElement": true,
+					"description": "`<office-ui-message-bar>`: the Office Message Bar under the ribbon, as Word, Excel and PowerPoint show it for blocked content (\"SECURITY WARNING ... [Enable Content] x\"). Controlled: the host decides what the action does and when the bar goes away. Each activation emits `office-message-bar-request` with an {@link OfficeMessageBarIntent}. Text arrives translated; the event name and test id prefix are static fields a product subclass may override. Children (a Details button, say) show after the message.",
+					"attributes": [],
+					"members": [
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-message-bar-request"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-message-bar",
+					"declaration": {
+						"name": "OfficeUiMessageBar"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "dialog/message-dialog.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiMessageDialog",
+					"tagName": "office-ui-message-dialog",
+					"customElement": true,
+					"description": "`<office-ui-message-dialog>`: the in-app replacement for `alert`, `confirm` and `prompt`. Use the promise API (`confirmDialog`, `promptDialog`, `alertDialog`) instead of creating it by hand. It is modal and always open while connected: `role=\"alertdialog\"`, `aria-modal`, labelled by the heading and described by the message. Focus moves in (to the input of a prompt, the confirm button, or Cancel for the `danger` tone), is trapped with Tab and returns to the invoker when the element is removed. Escape and the backdrop cancel, Enter confirms (a focused button keeps its own meaning). It emits `office-message-dialog-result` once; removing it while open reports a cancel. All text arrives translated from the caller.",
+					"attributes": [
+						{
+							"name": "cancel-label"
+						},
+						{
+							"name": "confirm-label"
+						},
+						{
+							"name": "heading"
+						},
+						{
+							"name": "input-label"
+						},
+						{
+							"name": "kind"
+						},
+						{
+							"name": "message"
+						},
+						{
+							"name": "placeholder"
+						},
+						{
+							"name": "tone"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "cancelLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "cancel-label"
+						},
+						{
+							"kind": "field",
+							"name": "confirmLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "confirm-label"
+						},
+						{
+							"kind": "field",
+							"name": "heading",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "inputLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "input-label"
+						},
+						{
+							"kind": "field",
+							"name": "kind",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "message",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "passwordPrompt",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "placeholder",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "tone",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-message-dialog-result"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-message-dialog",
+					"declaration": {
+						"name": "OfficeUiMessageDialog"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "files/open-places.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiOpenPlaces",
+					"tagName": "office-ui-open-places",
+					"customElement": true,
+					"description": "`<office-ui-open-places>`: the places of File > Open, the same in every product. A tab per place: \"This device\" shows the element's light-DOM children (the product's Browse button and recent list, unchanged), and each `CloudFileProvider` shows `<office-ui-cloud-files>` for it. Without providers it shows only its children, with no tabs. Properties: `providers`, `accept`, `labels` (`thisDevice`, `places` and every cloud browser label), `locale`, `selected` (a place id: `device` or a provider id). Choosing a tab emits `office-open-place-change` `{ place }`; opening a file bubbles the browser's `office-cloud-file-open` `{ providerId, file }` unchanged.",
+					"attributes": [
+						{
+							"name": "locale"
+						},
+						{
+							"name": "selected"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "accept"
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "providers"
+						},
+						{
+							"kind": "field",
+							"name": "selected",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-open-place-change"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-open-places",
+					"declaration": {
+						"name": "OfficeUiOpenPlaces"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "dialog/options-dialog.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiOptionsDialog",
+					"tagName": "office-ui-options-dialog",
+					"customElement": true,
+					"description": "`<office-ui-options-dialog>`: set `categories` and `values`, then `show()` (or the `open` attribute). Edits stay in a draft until OK, which emits `office-options-change` and closes; Cancel, Escape and the close button discard them and emit `office-options-cancel`. \"Reset all options\" (shown when `defaults` is set) puts the defaults in the draft. `heading` defaults to \"Options\"; `labels` translates the buttons. `live` is PowerPoint's behaviour: every edit applies at once (there is no draft), OK, Escape and the close button keep the edits and Cancel emits `office-options-cancel` for the host to restore its snapshot. \"Reset all options\" then only emits `office-options-reset`; the host resets and sets `values` again. Live or not, every edit emits `office-option-input` (key and value) and selecting a category emits `office-options-category`. `custom-body` hands the whole body to the host: the frame, heading and close button stay, and whatever the host puts in `slot=\"body\"` replaces the category rail, the pane and the footer. The close button and Escape then behave as they do without it (OK when `live`, else Cancel).",
+					"attributes": [
+						{
+							"name": "custom-body"
+						},
+						{
+							"name": "heading"
+						},
+						{
+							"name": "live"
+						},
+						{
+							"name": "open"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "active"
+						},
+						{
+							"kind": "field",
+							"name": "categories"
+						},
+						{
+							"kind": "field",
+							"name": "category"
+						},
+						{
+							"kind": "field",
+							"name": "customBody",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "custom-body"
+						},
+						{
+							"kind": "field",
+							"name": "defaults"
+						},
+						{
+							"kind": "field",
+							"name": "heading",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "live",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "values"
+						}
+					],
+					"events": [
+						{
+							"name": "office-option-input"
+						},
+						{
+							"name": "office-options-cancel"
+						},
+						{
+							"name": "office-options-category"
+						},
+						{
+							"name": "office-options-change"
+						},
+						{
+							"name": "office-options-reset"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-options-dialog",
+					"declaration": {
+						"name": "OfficeUiOptionsDialog"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "notices/paste-options.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiPasteOptions",
+					"tagName": "office-ui-paste-options",
+					"customElement": true,
+					"description": "`<office-ui-paste-options>`: the Paste Options strip Word, Excel and PowerPoint offer after a paste, anchored one `--office-space-1` step past the pasted object's bottom-right corner (the host is the fixed box). A choice emits `office-paste-options-request` `{ format }` then `office-paste-options-dismiss`; the first pointerdown or keydown outside (Escape inside too) dismisses, armed one task after connecting so the paste gesture does not. Text arrives translated; event names and the test id prefix are static fields a product subclass may override.",
+					"attributes": [],
+					"members": [
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-paste-options-dismiss"
+						},
+						{
+							"name": "office-paste-options-request"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-paste-options",
+					"declaration": {
+						"name": "OfficeUiPasteOptions"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/people-picker.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiPeoplePicker",
+					"tagName": "office-ui-people-picker",
+					"customElement": true,
+					"description": "Pick people from the workspace roster: a search box and a list of checkable people with their presence. Properties: `contacts` (core `ContactView[]`), `selected` (user ids), `exclude` (user ids not offered, for example people already in the chat), `label`. Emits `office-people-change` `{ selected }` on every toggle.",
+					"attributes": [
+						{
+							"name": "label"
+						},
+						{
+							"name": "locale"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "contacts"
+						},
+						{
+							"kind": "field",
+							"name": "exclude"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "query"
+						},
+						{
+							"kind": "field",
+							"name": "selected"
+						}
+					],
+					"events": [
+						{
+							"name": "office-people-change"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-people-picker",
+					"declaration": {
+						"name": "OfficeUiPeoplePicker"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "teams/prejoin.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiPrejoin",
+					"tagName": "office-ui-prejoin",
+					"customElement": true,
+					"description": "The pre-join screen: a camera preview and the audio/video switches, then \"Join now\". Properties: `heading`, `name` (you), `preview` (a `MediaStream` or null), `audio`, `video`, `busy` (joining). Events: `office-prejoin-change` `{ audio?, video? }`, `office-prejoin-join` and `office-prejoin-cancel`.",
+					"attributes": [
+						{
+							"name": "audio"
+						},
+						{
+							"name": "busy"
+						},
+						{
+							"name": "heading"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "name"
+						},
+						{
+							"name": "video"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "audio",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "busy",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "heading",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "name",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "preview"
+						},
+						{
+							"kind": "field",
+							"name": "video",
+							"type": {
+								"text": "boolean"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-prejoin-cancel"
+						},
+						{
+							"name": "office-prejoin-change"
+						},
+						{
+							"name": "office-prejoin-join"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-prejoin",
+					"declaration": {
+						"name": "OfficeUiPrejoin"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "presence/presence.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiPresence",
+					"tagName": "office-ui-presence",
+					"customElement": true,
+					"description": "Presence avatar stack. `participants` property (array of `PresenceParticipant`), `max` attribute (visible avatars, default 4; the rest collapse into a \"+N\" chip). `role=\"list\"` with one button per person (accessible name = name, status and \"(you)\"); activating one emits `office-presence-select` `{ id }` so the host can follow that user. Rendering carries no identity beyond what the host passes in.",
+					"attributes": [
+						{
+							"name": "label"
+						},
+						{
+							"name": "max"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "max",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "participants"
+						}
+					],
+					"events": [
+						{
+							"name": "office-presence-select"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-presence",
+					"declaration": {
+						"name": "OfficeUiPresence"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/print-preview.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiPrintPreview",
+					"tagName": "office-ui-print-preview",
+					"customElement": true,
+					"description": "`<office-ui-print-preview>`: the Print page's paper preview with page navigation. Set `pages` to rendered nodes (for example the SVG of each page); the element shows a deep clone of the current one with `tabindex` and inline `style` removed, so the preview is inert and never parses markup. `index` selects the page; the arrows emit `office-print-preview-page`. Attributes: `label` (default \"Print preview\"), `empty-label`.",
+					"attributes": [
+						{
+							"name": "empty-label"
+						},
+						{
+							"name": "label"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "emptyLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "empty-label"
+						},
+						{
+							"kind": "field",
+							"name": "index"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "pages"
+						}
+					],
+					"events": [
+						{
+							"name": "office-print-preview-page"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-print-preview",
+					"declaration": {
+						"name": "OfficeUiPrintPreview"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "dialog/progress-dialog.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiProgressDialog",
+					"tagName": "office-ui-progress-dialog",
+					"customElement": true,
+					"description": "`<office-ui-progress-dialog>`: the modal a long job (an export, a package, a save) shows while it runs: a heading, a determinate `role=\"progressbar\"`, a status line and Cancel. Set `state` (text arrives translated). It is deliberately not dismissable: Escape and the backdrop do nothing, so the job ends by finishing, failing or Cancel, which emits `office-progress-cancel` for the host to abort and close it. Focus moves to Cancel when it opens, stays inside while it is open and returns to where it was when it closes. The event name and test id prefix are static fields a product subclass may override.",
+					"attributes": [],
+					"members": [
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-progress-cancel"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-progress-dialog",
+					"declaration": {
+						"name": "OfficeUiProgressDialog"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/radio.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiRadio",
+					"tagName": "office-ui-radio",
+					"customElement": true,
+					"description": "Radio button with a native-like contract. Moved from pptx-viewer `pptx-ui-radio`. Radios sharing a `name` in one tree and form are a WAI-ARIA radiogroup with one roving tab stop (the checked radio, else the first enabled one). Arrows move, select and focus the next enabled radio (wrapping), Home and End jump to the ends, Space selects. Checking programmatically silently unchecks peers; only user activation emits `input` then `change`, on the radio that becomes checked. Disabled radios are inert.",
+					"attributes": [
+						{
+							"name": "checked"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "name"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "checked",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "name",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-radio",
+					"declaration": {
+						"name": "OfficeUiRadio"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "notices/read-only-banner.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiReadOnlyBanner",
+					"tagName": "office-ui-read-only-banner",
+					"customElement": true,
+					"description": "`<office-ui-read-only-banner>`: controlled banner for \"read-only recommended\", which Word, Excel and PowerPoint all show. The host owns the lock (Edit anyway, Dismiss, the password check); the element owns the markup, the password form and its focus. Each activation emits `office-read-only-request` with an {@link OfficeReadOnlyBannerIntent}. Text arrives translated; the event name and test id prefix are static fields a product subclass may override.",
+					"attributes": [],
+					"members": [
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-read-only-request"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-read-only-banner",
+					"declaration": {
+						"name": "OfficeUiReadOnlyBanner"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/ribbon-tabs.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiRibbon",
+					"tagName": "office-ui-ribbon",
+					"customElement": true,
+					"description": "`<office-ui-ribbon>`: the Office tab row (Quick Access Toolbar, File, tabs, search) over the tab panels. Panels are light-DOM children carrying `data-ribbon-tab` (id), `data-label` and optionally `data-tab-keytip`; the element builds the tabs from them, keeps exactly one panel visible and moves between tabs with the arrow keys, Home and End. Slots: `quick-access`, `search`, `end` (after the tabs) and `actions` (pushed to the right end of the tab row, before the collapse button: Office's editing mode, Comments and Share). Attributes: `selected`, `label` (tab list name), `file-label` (default \"File\"), `no-file`, `file-expanded`, `file-keytip`. A panel with `data-tab-hidden` keeps its content but has no tab (a contextual tab, or one a customisation removed); if it was selected, the first remaining tab takes over. `data-contextual` on a panel tints its tab (`--office-ribbon-contextual`), for tools that apply to the selection, such as a table's. Events: `office-ribbon-select` `{ tab }` (cancelable) and `office-ribbon-file` when File is activated. `collapsible` adds Office's collapse button: `collapsed` hides the panels, a click on a tab then shows its panel over the content (`peek`) until Escape, a command or a click elsewhere. Ctrl+F1 and a double click on a tab toggle it. `collapse-label` names the button. Event: `office-ribbon-collapse` `{ collapsed }`. `items` (a property) switches the element to a tab row only: the tabs come from the list, in its order, and the element leaves its children alone (it neither hides panels nor reads tabs off them). `selected` is then the selected item's id, or empty when it names none, and a click on the selected tab fires `office-ribbon-select` too.",
+					"attributes": [
+						{
+							"name": "collapse-label"
+						},
+						{
+							"name": "collapsed"
+						},
+						{
+							"name": "collapsible"
+						},
+						{
+							"name": "file-expanded"
+						},
+						{
+							"name": "file-keytip"
+						},
+						{
+							"name": "file-label"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "no-file"
+						},
+						{
+							"name": "peek"
+						},
+						{
+							"name": "selected"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "collapsed",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "collapseLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "collapse-label"
+						},
+						{
+							"kind": "field",
+							"name": "collapsible",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "fileExpanded",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "file-expanded"
+						},
+						{
+							"kind": "field",
+							"name": "fileKeytip",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "file-keytip"
+						},
+						{
+							"kind": "field",
+							"name": "fileLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "file-label"
+						},
+						{
+							"kind": "field",
+							"name": "items"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "noFile",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "no-file"
+						},
+						{
+							"kind": "field",
+							"name": "peek",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "selected",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "tabs"
+						}
+					],
+					"events": [
+						{
+							"name": "office-ribbon-collapse"
+						},
+						{
+							"name": "office-ribbon-file"
+						},
+						{
+							"name": "office-ribbon-select"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-ribbon",
+					"declaration": {
+						"name": "OfficeUiRibbon"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/ribbon-actions.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiRibbonActions",
+					"tagName": "office-ui-ribbon-actions",
+					"customElement": true,
+					"description": "`<office-ui-ribbon-actions>`: the controls Office places at the right end of the ribbon tab row, in Office's order: the editing-mode selector (pencil icon and a native select), Comments (icon and label) and the accent Share button. Put it in `office-ui-ribbon`'s `actions` slot (or at a product tab row's right end). Controlled: the host owns every value and redraws after an event. Properties: `modes` (the selector's choices; empty hides it), `mode`, `mode-label` (its name), `comments-label`, `comments-title`, `comments-pressed`, `comments-count` (a badge when above 0), `no-comments`, `share-label`, `share-title`, `share-pressed` (a live session) and `no-share`. Events: `office-ribbon-mode` `{ mode }`, `office-ribbon-comments` and `office-ribbon-share` (static `modeEvent`, `commentsEvent` and `shareEvent` let a product subclass keep its own names). Parts: `mode`, `mode-select`, `comments`, `share`. Below 900px the labels hide, as in Office's narrow layout; the buttons keep their accessible names through `aria-label`.",
+					"attributes": [
+						{
+							"name": "comments-count"
+						},
+						{
+							"name": "comments-label"
+						},
+						{
+							"name": "comments-pressed"
+						},
+						{
+							"name": "comments-title"
+						},
+						{
+							"name": "mode"
+						},
+						{
+							"name": "mode-label"
+						},
+						{
+							"name": "no-comments"
+						},
+						{
+							"name": "no-share"
+						},
+						{
+							"name": "share-label"
+						},
+						{
+							"name": "share-pressed"
+						},
+						{
+							"name": "share-title"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "commentsCount",
+							"type": {
+								"text": "number"
+							},
+							"attribute": "comments-count"
+						},
+						{
+							"kind": "field",
+							"name": "commentsLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "comments-label"
+						},
+						{
+							"kind": "field",
+							"name": "commentsPressed",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "comments-pressed"
+						},
+						{
+							"kind": "field",
+							"name": "commentsTitle",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "comments-title"
+						},
+						{
+							"kind": "field",
+							"name": "mode",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "modeLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "mode-label"
+						},
+						{
+							"kind": "field",
+							"name": "modes"
+						},
+						{
+							"kind": "field",
+							"name": "noComments",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "no-comments"
+						},
+						{
+							"kind": "field",
+							"name": "noShare",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "no-share"
+						},
+						{
+							"kind": "field",
+							"name": "shareLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "share-label"
+						},
+						{
+							"kind": "field",
+							"name": "sharePressed",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "share-pressed"
+						},
+						{
+							"kind": "field",
+							"name": "shareTitle",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "share-title"
+						}
+					],
+					"events": [
+						{
+							"name": "office-ribbon-comments"
+						},
+						{
+							"name": "office-ribbon-mode"
+						},
+						{
+							"name": "office-ribbon-share"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-ribbon-actions",
+					"declaration": {
+						"name": "OfficeUiRibbonActions"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/ribbon-group.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiRibbonGroup",
+					"tagName": "office-ui-ribbon-group",
+					"customElement": true,
+					"description": "Labelled group of ribbon commands: `role=\"group\"`, `label` is the caption and name. `launcher` adds Office's corner dialog launcher (`launcher=\"<command>\"` emits `office-command` `{ command }`; `launcher-label` names it; `launcher-disabled` disables it). For narrow windows an overflow controller sets `data-collapsed` (the group becomes one button showing `icon` and the label; activating it emits `office-ribbon-collapse-toggle`) and `data-open` (its commands open in a popup at `--office-ribbon-collapse-x/-y`). The group marks itself `data-compact-row` when every command is one line tall (they centre vertically) and `data-stack` when it holds only small drop-down galleries (`[mode=\"dropdown\"]` without `data-command-large`), which stack in columns (`data-stack-beside` when an inline gallery sits next to them). A product may set `data-stack-small` itself to stack small commands three to a column (the group never sets it). Static `launcherEvent`/`collapseEvent` and `launcherDetail()` let a product subclass keep its published events.",
+					"attributes": [
+						{
+							"name": "data-open"
+						},
+						{
+							"name": "icon"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "launcher"
+						},
+						{
+							"name": "launcher-disabled"
+						},
+						{
+							"name": "launcher-label"
+						}
+					],
+					"members": [],
+					"events": [
+						{
+							"name": "office-command"
+						},
+						{
+							"name": "office-ribbon-collapse-toggle"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-ribbon-group",
+					"declaration": {
+						"name": "OfficeUiRibbonGroup"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/ribbon-section.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiRibbonSection",
+					"tagName": "office-ui-ribbon-section",
+					"customElement": true,
+					"description": "`<office-ui-ribbon-section>`: a run of ribbon groups from data. Set `groups` (`OfficeRibbonGroupView[]`); groups and commands are keyed by id and patched in place, so a focused command and every customization id survive updates. Commands with a `column` stack vertically. Children are real `office-ui-ribbon-group` and `office-ui-button` elements in the light DOM, so their events (`office-command` and so on) bubble as usual. Static `groupTag`, `commandTag`, `groupIdAttribute` and `commandIdAttribute` let a product keep its aliases.",
+					"attributes": [],
+					"members": [
+						{
+							"kind": "field",
+							"name": "groups"
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-ribbon-section",
+					"declaration": {
+						"name": "OfficeUiRibbonSection"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/ribbon-stack.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiRibbonStack",
+					"tagName": "office-ui-ribbon-stack",
+					"customElement": true,
+					"description": "Layout for small ribbon commands: a column (Office's three-row stack of Cut, Copy and Format Painter) or, with `orientation=\"horizontal\"`, a row (Bold, Italic, Underline). Not a group.",
+					"attributes": [],
+					"members": [],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-ribbon-stack",
+					"declaration": {
+						"name": "OfficeUiRibbonStack"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/ribbon-toggle.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiRibbonToggle",
+					"tagName": "office-ui-ribbon-toggle",
+					"customElement": true,
+					"description": "A ribbon checkbox row (View > Ruler, Gridlines): a labelled `office-ui-checkbox` sharing its keyboard and focus behaviour. Moved from pptx-viewer `pptx-ui-ribbon-toggle`. Controlled: `label`, `checked`, `disabled`, `title` and `command` attributes; user activation emits `office-toggle` `{ command, checked }` (static `requestEvent`, `idAttribute` and `detailKey` let a product subclass keep its published names). The host reflects the new state.",
+					"attributes": [
+						{
+							"name": "aria-description"
+						},
+						{
+							"name": "checked"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "title"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "checked",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-toggle"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-ribbon-toggle",
+					"declaration": {
+						"name": "OfficeUiRibbonToggle"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/ruler.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiRuler",
+					"tagName": "office-ui-ruler",
+					"customElement": true,
+					"description": "`<office-ui-ruler>`: an Office ruler (inches by default). The product positions it and says where zero is: `origin` is the CSS-pixel offset of zero from the ruler's start edge, `scale` the CSS pixels per unit (96 at 100% for inches). `orientation=\"vertical\"` draws a side ruler; `direction=\"reverse\"` makes values grow toward the start edge, as Visio's vertical ruler grows upward from the page bottom. `density` (1 by default) is the share of the subdivisions shown: 0.5 draws every second tick and 0.25 every fourth (Visio's Normal and Coarse ruler subdivisions). Page rulers add: `extent` (the ruler's own length in px, as long as the page), `marginStart` / `marginEnd` (shaded margin bands), `zoom` (the ruler is shown at that CSS zoom) and `labelsWithinMargins` (whole-unit labels only between the margins, counted up from `origin`). `markers` are draggable: the element fires `ruler-marker-move` while one is dragged (the host answers by updating `markers` to preview), then `ruler-marker-commit` on release or `ruler-marker-cancel`; all carry a `RulerMarkerEventDetail`. Without a `label` the ruler is hidden from assistive technology; with one it is an image with that name.",
+					"attributes": [
+						{
+							"name": "density"
+						},
+						{
+							"name": "direction"
+						},
+						{
+							"name": "extent"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "labelswithinmargins"
+						},
+						{
+							"name": "marginend"
+						},
+						{
+							"name": "marginstart"
+						},
+						{
+							"name": "orientation"
+						},
+						{
+							"name": "origin"
+						},
+						{
+							"name": "scale"
+						},
+						{
+							"name": "zoom"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "density",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "direction",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "extent",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "labelsWithinMargins",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "marginEnd",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "marginStart",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "markers"
+						},
+						{
+							"kind": "field",
+							"name": "orientation",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "origin",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "scale",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "zoom",
+							"type": {
+								"text": "number"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "ruler-marker-move"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-ruler",
+					"declaration": {
+						"name": "OfficeUiRuler"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/search-field.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiSearch",
+					"tagName": "office-ui-search",
+					"customElement": true,
+					"description": "A single styled search input (title bar, recent files, panel filters). Moved from pptx-viewer `pptx-ui-search`. `value`, `placeholder`, `disabled`, `aria-label` (defaults to the placeholder) and `variant=\"titlebar\"` (compact). `input` and `change` bubble from the host; setting `value` is silent. Tokens: `--office-field-*`.",
+					"attributes": [
+						{
+							"name": "aria-label"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "placeholder"
+						},
+						{
+							"name": "value"
+						},
+						{
+							"name": "variant"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "placeholder",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "variant",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-search",
+					"declaration": {
+						"name": "OfficeUiSearch"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/select.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiSelect",
+					"tagName": "office-ui-select",
+					"customElement": true,
+					"description": "Single-select combobox. Moved from pptx-viewer `pptx-ui-select` (the declarative, most complete implementation). Choices come from `<option>` / `<optgroup>` children (with `data-display-label`, `data-description` and font previews through `style=\"font-family\"`), or from the `options` property when there are none. `value`, `disabled`, `selectedIndex`, `aria-label`; `variant=\"ribbon-font\"` (compact ribbon combo that accepts unlisted values, such as a typed font size) or `\"ribbon-icon\"`; `data-font-picker=\"family|size\"`; an `icon` slot and a `custom` slot at the top of the popup. Keyboard: arrows, Home, End, PageUp/PageDown (8 options), typeahead, Enter/Space, Escape, Tab; disabled and hidden choices are skipped. The popup is a top-layer `popover`, flipped above the trigger when there is more room. `input` then `change` bubble on a user choice; setting a property is silent. Form-associated. The presence of `commit-on-reselect` opts into one bubbling input/change pair when the user chooses the current value (pointer or keyboard). Programmatic value writes stay silent, and disabled controls cannot commit. Omitted: change-only select.",
+					"attributes": [
+						{
+							"name": "aria-description"
+						},
+						{
+							"name": "aria-label"
+						},
+						{
+							"name": "commit-on-reselect"
+						},
+						{
+							"name": "data-font-picker"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "open"
+						},
+						{
+							"name": "value"
+						},
+						{
+							"name": "variant"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "active"
+						},
+						{
+							"kind": "field",
+							"name": "choices"
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "opened"
+						},
+						{
+							"kind": "field",
+							"name": "options"
+						},
+						{
+							"kind": "field",
+							"name": "selectedIndex"
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-select",
+					"declaration": {
+						"name": "OfficeUiSelect"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "dialog/share-dialog.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiShareDialog",
+					"tagName": "office-ui-share-dialog",
+					"customElement": true,
+					"description": "`<office-ui-share-dialog>`: the Share dialog of every product. Not sharing, it offers two tabs: start a session (session name, your name, an optional server) or join one (an invitation link or a session name). Sharing, it shows the connection, the invitation link with Copy, the session's server and the people in it, and Stop sharing. The form logic is `ooxml-core/collab`'s share helpers; the session belongs to the host editor, which sets `state` from its `collaborationState` after every `collaboration-change`. Properties: `open`, `state`, `defaults` (`{ roomId, userName, serverUrl }`; a missing room gets a fresh `room-prefix` name), `invitation` (opens on the join tab with it filled in), `location` (the page invitation links point at; `window.location` by default), `labels` (translated, see `shareDialogLabels`), `error` (shown under the form, e.g. a failed start), `note` (what the product shares) and `no-server` (hides the server field: the host decides it). Events: `office-share-start` `{ options }`, `office-share-stop` and `office-share-close`.",
+					"attributes": [
+						{
+							"name": "error"
+						},
+						{
+							"name": "invitation"
+						},
+						{
+							"name": "no-server"
+						},
+						{
+							"name": "note"
+						},
+						{
+							"name": "open"
+						},
+						{
+							"name": "room-prefix"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "copied"
+						},
+						{
+							"kind": "field",
+							"name": "defaults"
+						},
+						{
+							"kind": "field",
+							"name": "error",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "fields"
+						},
+						{
+							"kind": "field",
+							"name": "invitation",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "joinText"
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "location"
+						},
+						{
+							"kind": "field",
+							"name": "noServer",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "no-server"
+						},
+						{
+							"kind": "field",
+							"name": "note",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "roomPrefix",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "room-prefix"
+						},
+						{
+							"kind": "field",
+							"name": "state"
+						},
+						{
+							"kind": "field",
+							"name": "view"
+						}
+					],
+					"events": [
+						{
+							"name": "office-share-close"
+						},
+						{
+							"name": "office-share-start"
+						},
+						{
+							"name": "office-share-stop"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-share-dialog",
+					"declaration": {
+						"name": "OfficeUiShareDialog"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "notices/signature-status.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiSignatureStatus",
+					"tagName": "office-ui-signature-status",
+					"customElement": true,
+					"description": "`<office-ui-signature-status>`: a document's digital signature state, as Word, Excel and Visio show it. `summary` is the `SignatureSummary` a load returned (`signature` of `ooxml-core/opc`); `locale` picks the shared wording of `ooxml-core/i18n` (`signatureStateText`), so the products never describe a state differently. Only `verified` reads \"Signed\": a signature that does not verify is shown as invalid or not verified. Hidden while `summary` is absent or `unsigned`. The state is mirrored to the host's `data-state`. `variant`: `badge` (default) is a status bar button that emits `office-signature-activate`; `notice` is a load message bar with View signatures (`office-signature-activate`) and Dismiss (`office-signature-dismiss`); `panel` lists every signature with its signer and signing time for an info page. Event names are static fields a product subclass may override. `no-activate` keeps the state on screen but drops what it would open: the badge is plain text and the notice has no View signatures (Dismiss stays). A product sets it while the page the badge opens is unavailable, for example when a host hid the File tab.",
+					"attributes": [
+						{
+							"name": "locale"
+						},
+						{
+							"name": "no-activate"
+						},
+						{
+							"name": "variant"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "noActivate",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "no-activate"
+						},
+						{
+							"kind": "field",
+							"name": "summary"
+						},
+						{
+							"kind": "field",
+							"name": "variant",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-signature-activate"
+						},
+						{
+							"name": "office-signature-dismiss"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-signature-status",
+					"declaration": {
+						"name": "OfficeUiSignatureStatus"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "smartart/smartart.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiSmartArt",
+					"tagName": "office-ui-smartart",
+					"customElement": true,
+					"description": "`<office-ui-smartart>` draws the cached drawing of a SmartArt diagram (core `DiagramDrawing`, from `ooxml-core/diagram`) as SVG. Set `drawing` (and optionally `schemeColors`, resolved theme colours such as `{ accent1: '#4472c4' }`, and `schemeFonts`, the theme's `major`/`minor` Latin typefaces); `label` becomes the accessible name (`role=\"img\"`). It never re-lays-out a diagram: it shows what the producing application last computed. Approximations (preset outlines drawn as rectangles, gradient and pattern fills, 3D) are reported honestly in the `office-smartart-render` event detail and in `data-approximated` attributes, never hidden.",
+					"attributes": [
+						{
+							"name": "label"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "drawing"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "pictureResolver"
+						},
+						{
+							"kind": "field",
+							"name": "schemeColors"
+						},
+						{
+							"kind": "field",
+							"name": "schemeFonts"
+						}
+					],
+					"events": [
+						{
+							"name": "office-smartart-render"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-smartart",
+					"declaration": {
+						"name": "OfficeUiSmartArt"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "smartart/smartart-picker.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiSmartArtPicker",
+					"tagName": "office-ui-smartart-picker",
+					"customElement": true,
+					"description": "`<office-ui-smartart-picker>`: the body of every product's Insert SmartArt dialog: a category list, a gallery of layout tiles (`role=\"listbox\"`), and a pane with the chosen layout's large preview, name and its category's description. The product owns the dialog around it, the OK and Cancel buttons and the diagram model. The host sets `categories`, `layouts` and `labels` (translated), and optionally `drawPreview` (a live render; without it each tile draws its layout family in `accent`). `items-editor` adds a text box of node texts, one per line, seeded from the chosen layout's `defaultItems`. Read and write the choice with `value` and the shown category with `category`; choosing a category selects its first layout. Emits `office-smartart-change` with the value on every choice or edit, and `office-smartart-activate` with the value when a tile is double-clicked or Enter is pressed on it (the host inserts, as OK would).",
+					"attributes": [
+						{
+							"name": "accent"
+						},
+						{
+							"name": "items-editor"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "accent",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "categories"
+						},
+						{
+							"kind": "field",
+							"name": "category"
+						},
+						{
+							"kind": "field",
+							"name": "drawPreview"
+						},
+						{
+							"kind": "field",
+							"name": "itemsEditor",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "items-editor"
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "layouts"
+						},
+						{
+							"kind": "field",
+							"name": "value"
+						}
+					],
+					"events": [
+						{
+							"name": "office-smartart-activate"
+						},
+						{
+							"name": "office-smartart-change"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-smartart-picker",
+					"declaration": {
+						"name": "OfficeUiSmartArtPicker"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "smartart/smartart-text-pane.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiSmartArtTextPane",
+					"tagName": "office-ui-smartart-text-pane",
+					"customElement": true,
+					"description": "`<office-ui-smartart-text-pane>`: the SmartArt text pane every product shares. It shows the diagram's nodes as an outline of text lines indented by level and turns keys into requests the host applies to its diagram model (the pane never edits the model itself): - typing fires `office-smartart-text-change` (`{ id, text }`); - Enter fires `office-smartart-node-add` (add a node after this one, same level); - Tab and Shift+Tab fire `office-smartart-node-demote` and `office-smartart-node-promote`; - Backspace or Delete in an empty line fires `office-smartart-node-remove` (unless the line's `canRemove` is false); - focusing a line fires `office-smartart-node-select`; Up and Down move between lines. The node events carry `{ id }`. The host sets `nodes` again after applying a request and `selected` to the node to focus (the new node after Enter, the previous one after Backspace). `closable` adds a close button that fires `office-smartart-text-pane-close`. Strings come translated through `labels`. `tools` adds PowerPoint's inspector tools: a header button that fires `office-smartart-node-append`, and per line move up and down (`office-smartart-node-move`, `{ id, direction }`), add sub-item (`office-smartart-node-add-child`), remove (`office-smartart-node-remove`) and a style row (fill and text colour, bold, italic) that fires `office-smartart-node-style` (`{ id, style }`). `disabled` makes the pane read-only, `notes` adds hint lines under the outline and `appendDisabled` disables the header button.",
+					"attributes": [
+						{
+							"name": "append-disabled"
+						},
+						{
+							"name": "closable"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "selected"
+						},
+						{
+							"name": "tools"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "appendDisabled",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "append-disabled"
+						},
+						{
+							"kind": "field",
+							"name": "closable",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "labels"
+						},
+						{
+							"kind": "field",
+							"name": "nodes"
+						},
+						{
+							"kind": "field",
+							"name": "notes"
+						},
+						{
+							"kind": "field",
+							"name": "selected",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "tools",
+							"type": {
+								"text": "boolean"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-smartart-node-append"
+						},
+						{
+							"name": "office-smartart-node-select"
+						},
+						{
+							"name": "office-smartart-text-change"
+						},
+						{
+							"name": "office-smartart-text-pane-close"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-smartart-text-pane",
+					"declaration": {
+						"name": "OfficeUiSmartArtTextPane"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/status-bar.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiStatusBar",
+					"tagName": "office-ui-status-bar",
+					"customElement": true,
+					"description": "Status bar: `role=\"group\"` named by its `label` attribute (default \"Status\"). Two ways to fill it. Composed: children, with `slot=\"end\"` pushed to the trailing edge (zoom, view switches). Controlled: set `state` (`OfficeStatusBarState`: start texts, toggles, view switches and a zoom cluster, all translated); every button emits `office-status-activate` `{ id }` (static `activateEvent` lets a product subclass keep its published name). Slots stay available in controlled mode: the default after the texts, `summary` at the start of the trailing group before the toggles and views (Excel's selection statistics), `collaboration` and `end` before the zoom. Keyed children are patched in place, so a focused button survives updates.",
+					"attributes": [
+						{
+							"name": "label"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "hasCollaboration"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-status-activate"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-status-bar",
+					"declaration": {
+						"name": "OfficeUiStatusBar"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/status-item.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiStatusItem",
+					"tagName": "office-ui-status-item",
+					"customElement": true,
+					"description": "One status entry: `label` and `value` attributes (textual, so assistive tech reads both). With the `interactive` attribute it renders a button and emits `office-status-activate` `{ id }` (`id` attribute) on click, Enter or Space; zoom or language pickers are examples.",
+					"attributes": [
+						{
+							"name": "interactive"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "interactive",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-status-activate"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-status-item",
+					"declaration": {
+						"name": "OfficeUiStatusItem"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/switch.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiSwitch",
+					"tagName": "office-ui-switch",
+					"customElement": true,
+					"description": "`<office-ui-switch>`: same contract as the checkbox with `role=\"switch\"`. It draws a real knob element, so hosts and tests can measure and style it.",
+					"attributes": [
+						{
+							"name": "checked"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "checked",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-switch",
+					"declaration": {
+						"name": "OfficeUiSwitch"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/symbol-picker.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiSymbolPicker",
+					"tagName": "office-ui-symbol-picker",
+					"customElement": true,
+					"description": "`<office-ui-symbol-picker>`: a grid of common symbols plus a character-code field, as in Office's Insert > Symbol. `symbols` replaces the grid (default `OFFICE_SYMBOLS`), `label` names the group, `disabled` disables everything. Choosing a symbol or inserting a valid code emits `office-symbol-pick` with `{ symbol, code }` (`code` is `U+XXXX`). Document text is never touched.",
+					"attributes": [
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "fontlabel"
+						},
+						{
+							"name": "label"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "code"
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "font"
+						},
+						{
+							"kind": "field",
+							"name": "fontLabel",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "symbols"
+						}
+					],
+					"events": [
+						{
+							"name": "office-symbol-pick"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-symbol-picker",
+					"declaration": {
+						"name": "OfficeUiSymbolPicker"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/tab-strip.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiTabStrip",
+					"tagName": "office-ui-tab-strip",
+					"customElement": true,
+					"description": "Bottom document tabs (Visio pages, Excel sheets). Set `tabs` (`OfficeTab[]`) and `selected` (a tab id). Labels are inserted as text. The previous/next buttons and arrow, Home and End keys move the selection; the tab list uses a roving tabindex. User selection emits `office-tab-select` `{ id }` (cancelable); setting properties never emits. Attributes: `label` (tab list name, default \"Tabs\"), `previous-label` and `next-label` (step button names, default \"Previous\" and \"Next\"), `disabled`, and `add-label` to show an add button after the tabs (Insert Page, New Sheet) that emits `office-command` `{ command: 'tab-add' }`; `add-disabled` and `add-title` disable and explain it. The `after-tabs` slot sits between the tabs and the add button (Visio's All pages list), and the `reorderable` attribute lets a pointer (mouse, pen or touch) drag a tab along the strip: past a small threshold an insertion marker shows the gap, Escape cancels, and releasing emits `office-tab-reorder` `{ id, index }` (the tab's new index) without moving anything itself; the host reorders its model and sets `tabs` again. A tab with a `group` only drops within that group. Set `horizontal-keys-only` to leave Up and Down to the browser. The `plain` attribute draws the selected tab as bold accent text without a box, as Visio does.",
+					"attributes": [
+						{
+							"name": "add-disabled"
+						},
+						{
+							"name": "add-label"
+						},
+						{
+							"name": "add-title"
+						},
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "horizontal-keys-only"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "next-label"
+						},
+						{
+							"name": "previous-label"
+						},
+						{
+							"name": "reorderable"
+						},
+						{
+							"name": "selected"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "addDisabled",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "add-disabled"
+						},
+						{
+							"kind": "field",
+							"name": "addLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "add-label"
+						},
+						{
+							"kind": "field",
+							"name": "addTitle",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "add-title"
+						},
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "horizontalKeysOnly",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "horizontal-keys-only"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "nextLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "next-label"
+						},
+						{
+							"kind": "field",
+							"name": "previousLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "previous-label"
+						},
+						{
+							"kind": "field",
+							"name": "reorderable",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "selected",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "tabs"
+						}
+					],
+					"events": [
+						{
+							"name": "office-command"
+						},
+						{
+							"name": "office-tab-reorder"
+						},
+						{
+							"name": "office-tab-select"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-tab-strip",
+					"declaration": {
+						"name": "OfficeUiTabStrip"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/task-pane.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiTaskPane",
+					"tagName": "office-ui-task-pane",
+					"customElement": true,
+					"description": "`<office-ui-task-pane>`: a docked task pane, as Office shows Format Shape or Shape Data. A header with the `label` as its title and a close button (named by `close-label`, default \"Close <label>\"), then the slotted body. The close button emits `office-pane-close`; the host decides whether to hide the pane. The host is a `complementary` landmark named by the label. Parts: `header` and `body`, for a product that lays the pane out differently (a wide pane docked under the document, whose body does not scroll as a whole).",
+					"attributes": [
+						{
+							"name": "close-label"
+						},
+						{
+							"name": "label"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "closeLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "close-label"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-pane-close"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-task-pane",
+					"declaration": {
+						"name": "OfficeUiTaskPane"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "chrome/title-bar.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiTitleBar",
+					"tagName": "office-ui-title-bar",
+					"customElement": true,
+					"description": "`<office-ui-title-bar>`: Office's title bar above the ribbon (app mark, AutoSave, Quick Access Toolbar, file name and status, centred command search, `actions`, `collaboration` and `account` slots). Controlled: set `state` (`OfficeTitleBarState`, every string translated); the bar owns no effects. The `centered` attribute puts the file name in the middle of the bar. `placement=\"belowRibbon\"` renders only the Quick Access row and hides itself (`data-empty`) while that row is empty. The `mobile-quick-access` attribute keeps the app mark, Quick Access buttons and document name and status visible in the phone layout. Events (bubbling, composed; static names let a product subclass keep its published ones): `office-autosave-toggle`, `office-command` `{ command }` from a Quick Access button and `office-command-search` `{ query, command? }`. Override `activate(id)` to route Quick Access buttons differently and `rendered()` to mirror state onto the host. Tokens: `--office-title-bar-*`. The search query stays local to the bar, so hosts never round-trip keystrokes; they receive one request per commit.",
+					"attributes": [
+						{
+							"name": "placement"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "active"
+						},
+						{
+							"kind": "field",
+							"name": "found"
+						},
+						{
+							"kind": "field",
+							"name": "live"
+						},
+						{
+							"kind": "field",
+							"name": "placement",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "resultsOpen"
+						},
+						{
+							"kind": "field",
+							"name": "searchExpanded"
+						},
+						{
+							"kind": "field",
+							"name": "state"
+						},
+						{
+							"kind": "field",
+							"name": "stop"
+						}
+					],
+					"events": [
+						{
+							"name": "office-autosave-toggle"
+						},
+						{
+							"name": "office-command"
+						},
+						{
+							"name": "office-command-search"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-title-bar",
+					"declaration": {
+						"name": "OfficeUiTitleBar"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "notices/toasts.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiToasts",
+					"tagName": "office-ui-toasts",
+					"customElement": true,
+					"description": "`<office-ui-toasts>`: a stack of load or compatibility notices. Toasts never auto-hide; dismissal is the host's decision through `office-toasts-request` `{ id: 'dismissAll' }` or `{ id: 'dismiss', toastId }`. The host positions the element. Hidden when empty. Text arrives already translated; the event name and test id prefix are static fields a product subclass may override.",
+					"attributes": [],
+					"members": [
+						{
+							"kind": "field",
+							"name": "state"
+						}
+					],
+					"events": [
+						{
+							"name": "office-toasts-request"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-toasts",
+					"declaration": {
+						"name": "OfficeUiToasts"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "ribbon/ribbon-toolbar.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiToolbar",
+					"tagName": "office-ui-toolbar",
+					"customElement": true,
+					"description": "`role=\"toolbar\"` container. Left/Right/Home/End move focus between enabled direct or group-nested controls (Up/Down instead when `aria-orientation=\"vertical\"`). All items stay in the tab order: roving tabindex is not implemented yet.",
+					"attributes": [],
+					"members": [],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-toolbar",
+					"declaration": {
+						"name": "OfficeUiToolbar"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "vba/editor/code-pane.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiVbaCodePane",
+					"tagName": "office-ui-vba-code-pane",
+					"customElement": true,
+					"description": "`<office-ui-vba-code-pane>`: one module's code window. A `<textarea>` holds the text (so typing, selection, IME, clipboard and screen readers are the browser's own) under an overlay that draws only the visible lines: line numbers, the host highlighter's tokens, squiggles under `diagnostics` and find matches. An edit updates only the lines it touches, so a keystroke costs the same in a 5,000-line module as in a 60-line one; a very long line is drawn plain, around the visible columns. `value` is the source (its line endings are kept); a host write replaces it, clears undo and puts the caret at the top. The Object and Procedure boxes go to an object's or a procedure's code. Tab and Shift+Tab indent; Escape then Tab leaves the code. Ctrl+Z and Ctrl+Y undo and redo, Ctrl+F finds and Ctrl+H replaces within the module, F3 finds again. Emits `office-vba-code-change` `{ source }` after each edit (`source` is built when read).",
+					"attributes": [
+						{
+							"name": "label"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "read-only"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "debugLines"
+						},
+						{
+							"kind": "field",
+							"name": "diagnostics"
+						},
+						{
+							"kind": "field",
+							"name": "find"
+						},
+						{
+							"kind": "field",
+							"name": "highlighter"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "procedures"
+						},
+						{
+							"kind": "field",
+							"name": "readOnly",
+							"type": {
+								"text": "boolean"
+							},
+							"attribute": "read-only"
+						},
+						{
+							"kind": "field",
+							"name": "strings"
+						},
+						{
+							"kind": "field",
+							"name": "value"
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-vba-code-pane",
+					"declaration": {
+						"name": "OfficeUiVbaCodePane"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "vba/editor/vba-editor.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiVbaEditor",
+					"tagName": "office-ui-vba-editor",
+					"customElement": true,
+					"description": "`<office-ui-vba-editor>`: the VBA editor window. The Project Explorer and the Properties window on the side, a code pane per opened module (`office-ui-vba-code-pane`), the Immediate window and the error list below, with splitters between them (drag, or arrow keys) and a button that hides the bottom panel. The host owns the project (`project`), the language service (`highlighter`, and each module's `procedures` and `diagnostics`) and the runtime (`running`, `appendImmediate`, and the statements typed in the Immediate window: set `immediateDisabledReason` when there is nothing to run them); the editor reports what the user did (see {@link VBA_EDITOR_EVENTS}). A locked project lists nothing; a read-only one shows its code but changes nothing. Docked by default; `modal` makes it a full-window dialog (for small screens) that keeps Tab inside and closes on Escape. F5 runs, F6 moves between the regions. `note` is a line the host shows under the toolbar (a read-only project's reason wins).",
+					"attributes": [
+						{
+							"name": "active"
+						},
+						{
+							"name": "immediate-disabled-reason"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "modal"
+						},
+						{
+							"name": "note"
+						},
+						{
+							"name": "running"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "active",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "bottomHeight"
+						},
+						{
+							"kind": "field",
+							"name": "bottomOpen"
+						},
+						{
+							"kind": "field",
+							"name": "explorerOpen"
+						},
+						{
+							"kind": "field",
+							"name": "highlighter"
+						},
+						{
+							"kind": "field",
+							"name": "immediateDisabledReason",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "immediate-disabled-reason"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "modal",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "nameDraft"
+						},
+						{
+							"kind": "field",
+							"name": "nameError"
+						},
+						{
+							"kind": "field",
+							"name": "note",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "project"
+						},
+						{
+							"kind": "field",
+							"name": "running",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "selected"
+						},
+						{
+							"kind": "field",
+							"name": "sideWidth"
+						},
+						{
+							"kind": "field",
+							"name": "strings"
+						},
+						{
+							"kind": "field",
+							"name": "tab"
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-vba-editor",
+					"declaration": {
+						"name": "OfficeUiVbaEditor"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "vba/inputbox.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiVbaInputBox",
+					"tagName": "office-ui-vba-inputbox",
+					"customElement": true,
+					"description": "`<office-ui-vba-inputbox>`: VBA's `InputBox`, the message dialog's prompt kind with VBA's defaults: `heading` is the title (the host's application name when empty), `message` the prompt and `value` the default text. OK and then Cancel are captioned from `locale` (and a `strings` override). Emits `office-vba-inputbox-result` once with `{ confirmed, value }`: the typed text for OK or Enter, and `\"\"` for Cancel or Escape, which is what `InputBox` returns. Use `showVbaInputBox` rather than creating it by hand.",
+					"attributes": [
+						{
+							"name": "cancel-label"
+						},
+						{
+							"name": "confirm-label"
+						},
+						{
+							"name": "heading"
+						},
+						{
+							"name": "input-label"
+						},
+						{
+							"name": "kind"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "message"
+						},
+						{
+							"name": "placeholder"
+						},
+						{
+							"name": "tone"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "cancelLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "cancel-label"
+						},
+						{
+							"kind": "field",
+							"name": "confirmLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "confirm-label"
+						},
+						{
+							"kind": "field",
+							"name": "heading",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "inputLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "input-label"
+						},
+						{
+							"kind": "field",
+							"name": "kind",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "message",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "passwordPrompt",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "placeholder",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "strings"
+						},
+						{
+							"kind": "field",
+							"name": "tone",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-vba-inputbox-result"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-vba-inputbox",
+					"declaration": {
+						"name": "OfficeUiVbaInputBox"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "vba/macros-dialog.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiVbaMacrosDialog",
+					"tagName": "office-ui-vba-macros-dialog",
+					"customElement": true,
+					"description": "`<office-ui-vba-macros-dialog>`: the Macros dialog (Alt+F8), on `<office-ui-dialog>`. The list is sorted by name, as Office lists it (a name two macros share shows qualified). Typing in the Macro name box filters the list by prefix and selects the first match (a combobox: Up and Down walk the list and put the macro's name in the box, Enter runs); \"Macros in\" picks the scope; the description of the named macro shows below. Run, Edit, Create, Delete and Options... (shortcut key and description) report what the user asked for; the host does it and updates `model`. Step Into requires a host debugger and access to source. Every unavailable command with a reason stays focusable and announces it. Delete asks first. Events: see {@link VBA_MACROS_EVENTS}; any command closes the dialog except Delete and Options.",
+					"attributes": [
+						{
+							"name": "locale"
+						},
+						{
+							"name": "open"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "active"
+						},
+						{
+							"kind": "field",
+							"name": "draft"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "model"
+						},
+						{
+							"kind": "field",
+							"name": "open",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "picked"
+						},
+						{
+							"kind": "field",
+							"name": "query"
+						},
+						{
+							"kind": "field",
+							"name": "strings"
+						},
+						{
+							"kind": "field",
+							"name": "typed"
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-vba-macros-dialog",
+					"declaration": {
+						"name": "OfficeUiVbaMacrosDialog"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "vba/msgbox.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiVbaMsgBox",
+					"tagName": "office-ui-vba-msgbox",
+					"customElement": true,
+					"description": "`<office-ui-vba-msgbox>`: VBA's `MsgBox`, built on `<office-ui-message-dialog>` (the same modal top-layer box, focus trap and focus return). `buttons` is MsgBox's `Buttons` argument (a `VbMsgBoxStyle` sum): it picks the button set, the icon, the default button and the reading order. `heading` is the title and `message` the prompt. Escape answers Cancel, or OK when OK is the only button, and does nothing for Yes/No and Abort/Retry/Ignore; Enter presses the focused (default) button. Emits `office-vba-msgbox-result` once with {@link VbaMsgBoxResultDetail}. Captions come from `locale` (and a `strings` override). Use `showVbaMsgBox` rather than creating it by hand.",
+					"attributes": [
+						{
+							"name": "buttons"
+						},
+						{
+							"name": "cancel-label"
+						},
+						{
+							"name": "confirm-label"
+						},
+						{
+							"name": "heading"
+						},
+						{
+							"name": "input-label"
+						},
+						{
+							"name": "kind"
+						},
+						{
+							"name": "locale"
+						},
+						{
+							"name": "message"
+						},
+						{
+							"name": "placeholder"
+						},
+						{
+							"name": "tone"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "buttons",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "cancelLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "cancel-label"
+						},
+						{
+							"kind": "field",
+							"name": "confirmLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "confirm-label"
+						},
+						{
+							"kind": "field",
+							"name": "heading",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "inputLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "input-label"
+						},
+						{
+							"kind": "field",
+							"name": "kind",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "message",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "passwordPrompt",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "placeholder",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "strings"
+						},
+						{
+							"kind": "field",
+							"name": "tone",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "string"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-vba-msgbox-result"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-vba-msgbox",
+					"declaration": {
+						"name": "OfficeUiVbaMsgBox"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "vba/editor/project-tree.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiVbaProjectTree",
+					"tagName": "office-ui-vba-project-tree",
+					"customElement": true,
+					"description": "`<office-ui-vba-project-tree>`: the Project Explorer. The project is the root; under it a folder per `project.groups` entry that has modules (the host names them: \"Microsoft Excel Objects\", \"Modules\"...), then the modules. A WAI-ARIA tree with one Tab stop: Up and Down walk the visible rows, Right opens a folder or enters it, Left closes it or goes to its parent, Home and End jump. A click or moving onto a module selects it (`office-vba-module-select`); Enter or a double click opens its code (`office-vba-module-open`), or opens and closes a folder, as does a click on its arrow. Only the rows in view are drawn, so a project of thousands of modules scrolls and walks as fast as a small one. A locked project shows the root alone.",
+					"attributes": [
+						{
+							"name": "locale"
+						},
+						{
+							"name": "selected"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "collapsed"
+						},
+						{
+							"kind": "field",
+							"name": "focusId"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "project"
+						},
+						{
+							"kind": "field",
+							"name": "selected",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "strings"
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-vba-project-tree",
+					"declaration": {
+						"name": "OfficeUiVbaProjectTree"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "vba/trust-bar.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiVbaTrustBar",
+					"tagName": "office-ui-vba-trust-bar",
+					"customElement": true,
+					"description": "`<office-ui-vba-trust-bar>`: the message bar a document with macros opens under, built on `<office-ui-message-bar>`. `model` ({@link VbaTrustModel}) picks the variant: macros disabled and a signed project from an untrusted publisher offer Enable Content; a suspicious project and a file from an untrusted source never do (the red bar). Details opens a panel that lists what would run on its own once content is enabled (`model.autoExec`); Escape closes it. Events: `office-vba-trust-enable`, `office-vba-trust-dismiss` (the close button) and `office-vba-trust-details` `{ open }`. The host decides what enabling does and when the bar goes away. Captions come from `locale` (and a `strings` override).",
+					"attributes": [
+						{
+							"name": "locale"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "detailsOpen"
+						},
+						{
+							"kind": "field",
+							"name": "locale",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "model"
+						},
+						{
+							"kind": "field",
+							"name": "strings"
+						}
+					],
+					"events": []
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-vba-trust-bar",
+					"declaration": {
+						"name": "OfficeUiVbaTrustBar"
+					}
+				}
+			]
+		},
+		{
+			"kind": "javascript-module",
+			"path": "form/zoom-slider.ts",
+			"declarations": [
+				{
+					"kind": "class",
+					"name": "OfficeUiZoomSlider",
+					"tagName": "office-ui-zoom-slider",
+					"customElement": true,
+					"description": "Office status-bar zoom: zoom out, slider, zoom in, percentage and an optional fit button. Attributes: `value` (percent, default 100), `min` (10), `max` (400), `step` (10, for the buttons), `disabled`, `fit` (shows the fit button; its value is the button's name, e.g. \"Fit page to current window\"), `label` (group name, default \"Zoom\"). `out-label`, `in-label` and `slider-label` name the zoom-out button, zoom-in button and slider (English by default), so a product can translate them. User changes emit native `input` (slider drag) and `change` events with `value` updated; the fit button emits `office-command` `{ command: 'zoom-fit' }`. Setting `value` never emits.",
+					"attributes": [
+						{
+							"name": "disabled"
+						},
+						{
+							"name": "fit"
+						},
+						{
+							"name": "in-label"
+						},
+						{
+							"name": "label"
+						},
+						{
+							"name": "max"
+						},
+						{
+							"name": "min"
+						},
+						{
+							"name": "out-label"
+						},
+						{
+							"name": "slider-label"
+						},
+						{
+							"name": "step"
+						},
+						{
+							"name": "value"
+						}
+					],
+					"members": [
+						{
+							"kind": "field",
+							"name": "disabled",
+							"type": {
+								"text": "boolean"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "fit",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "inLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "in-label"
+						},
+						{
+							"kind": "field",
+							"name": "label",
+							"type": {
+								"text": "string"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "max",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "min",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "outLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "out-label"
+						},
+						{
+							"kind": "field",
+							"name": "sliderLabel",
+							"type": {
+								"text": "string"
+							},
+							"attribute": "slider-label"
+						},
+						{
+							"kind": "field",
+							"name": "step",
+							"type": {
+								"text": "number"
+							}
+						},
+						{
+							"kind": "field",
+							"name": "value",
+							"type": {
+								"text": "number"
+							}
+						}
+					],
+					"events": [
+						{
+							"name": "office-command"
+						}
+					]
+				}
+			],
+			"exports": [
+				{
+					"kind": "custom-element-definition",
+					"name": "office-ui-zoom-slider",
+					"declaration": {
+						"name": "OfficeUiZoomSlider"
+					}
+				}
+			]
+		}
+	]
+}

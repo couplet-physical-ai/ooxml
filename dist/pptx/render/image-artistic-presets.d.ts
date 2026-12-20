@@ -1,0 +1,13 @@
+/**
+ * Artistic image-effect presets for the image inspector's "Artistic Effects"
+ * gallery. Each entry is a tuple `[effectName, i18nKey, cssFilter]`:
+ *  - `effectName` is the stored `imageEffects.artisticEffect` value (`'none'`
+ *    clears it),
+ *  - `i18nKey` is the translation key for the label/tooltip,
+ *  - `cssFilter` is the CSS `filter` string used for the live thumbnail preview.
+ *
+ * Framework-free pure data, consumed by every binding's artistic-effects gallery
+ * (React / Vue / Angular) so the catalogue stays in one place.
+ */
+export declare const ARTISTIC_EFFECTS: readonly [readonly ['none', 'pptx.image.effectNone', ''], readonly ['blur', 'pptx.image.effectBlur', 'blur(4px)'], readonly ['grayscale', 'pptx.image.effectGrayscale', 'grayscale(100%)'], readonly ['sepia', 'pptx.image.effectSepia', 'sepia(100%)'], readonly ['pencilSketch', 'pptx.image.effectPencilSketch', 'grayscale(100%) contrast(150%) brightness(80%)'], readonly ['lineDrawing', 'pptx.image.effectLineDrawing', 'grayscale(100%) contrast(150%)'], readonly ['watercolorSponge', 'pptx.image.effectWatercolor', 'saturate(150%) blur(1px)'], readonly ['paintStrokes', 'pptx.image.effectPaintStrokes', 'blur(3px) saturate(140%)'], readonly ['glow_edges', 'pptx.image.effectGlowEdges', 'contrast(180%) invert(5%) brightness(110%)'], readonly ['glowDiffused', 'pptx.image.effectGlowDiffused', 'blur(3px) brightness(120%)'], readonly ['cement', 'pptx.image.effectCement', 'contrast(200%) brightness(60%)'], readonly ['photocopy', 'pptx.image.effectPhotocopy', 'grayscale(100%) contrast(200%) brightness(120%)'], readonly ['filmGrain', 'pptx.image.effectFilmGrain', 'contrast(110%) brightness(105%)'], readonly ['mosaic', 'pptx.image.effectMosaic', 'blur(8px) contrast(105%)'], readonly ['chalkSketch', 'pptx.image.effectChalk', 'grayscale(80%) contrast(140%) brightness(110%)'], readonly ['marker', 'pptx.image.effectMarker', 'contrast(130%) saturate(130%)'], readonly ['cutout', 'pptx.image.effectCutout', 'contrast(300%) brightness(120%)'], readonly ['pastelsSmooth', 'pptx.image.effectPastels', 'blur(4px) saturate(120%)'], readonly ['paint', 'pptx.image.effectPaint', 'blur(3px) saturate(160%) contrast(110%)'], readonly ['plasticWrap', 'pptx.image.effectPlasticWrap', 'contrast(150%) brightness(115%) saturate(80%)'], readonly ['lightScreen', 'pptx.image.effectLightScreen', 'brightness(130%) contrast(80%)'], readonly ['sharpen', 'pptx.image.effectSharpen', 'contrast(160%) brightness(105%)'], readonly ['texturizer', 'pptx.image.effectTexturizer', 'contrast(110%) brightness(105%)'], readonly ['crisscrossEtching', 'pptx.image.effectCrisscross', 'grayscale(60%) contrast(120%)']];
+//# sourceMappingURL=image-artistic-presets.d.ts.map

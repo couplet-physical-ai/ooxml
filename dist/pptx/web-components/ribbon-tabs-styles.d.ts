@@ -1,0 +1,8 @@
+/**
+ * PowerPoint's touches on the shared tab row (`pptx-ui-ribbon-tabs`). File is one of the tabs, in
+ * the accent colour and filled while its backstage shows, so the shared File button never draws.
+ * A selected tab reads in the foreground colour over the accent underline; a contextual tab keeps
+ * its tint. Every value is an `--office-*` token the pptx bridge feeds from the viewer theme.
+ */
+export declare const RIBBON_TABS_CSS = "\n.file { display: none; }\n:host { container: pptx-ribbon-tabs / inline-size; }\n.head {\n\tflex-wrap: nowrap;\n\tmin-height: var(--office-ribbon-tab-height);\n\tborder-bottom: 0;\n\tbox-shadow: inset 0 calc(-1 * var(--office-border-width)) var(--office-border);\n}\n[role='tab'] { padding: 8px 14px; font-weight: 500; line-height: 18px; white-space: nowrap; }\n[role='tab'][aria-selected='true']:not([data-contextual]) { color: var(--office-foreground); }\n[role='tab'][data-tab='file'] { color: var(--office-accent); }\n[role='tab'][data-tab='file'][aria-selected='true'] {\n\tbackground: var(--office-accent); color: var(--office-accent-foreground);\n}\n[role='tab'][data-tab='file'][aria-selected='true']::after { content: none; }\n@container pptx-ribbon-tabs (max-width: 1000px) {\n\t[role='tab'] { padding-inline: 5px; }\n}\n@media (forced-colors: active) {\n\t[role='tab'][data-tab='file'][aria-selected='true'] {\n\t\tforced-color-adjust: none; background: Highlight; color: HighlightText;\n\t}\n}\n";
+//# sourceMappingURL=ribbon-tabs-styles.d.ts.map

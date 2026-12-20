@@ -1,0 +1,308 @@
+{
+	"name": "ooxml-ui",
+	"version": "2.21.1-omz.1",
+	"description": "Shared, format-neutral web components and styles for the Office viewers (Word, PowerPoint, Excel)",
+	"keywords": [
+		"custom-elements",
+		"docx",
+		"office",
+		"pptx",
+		"ribbon",
+		"web-components"
+	],
+	"homepage": "https://github.com/ChristopherVR/ooxml/tree/main/src/ui#readme",
+	"bugs": {
+		"url": "https://github.com/ChristopherVR/ooxml/issues"
+	},
+	"license": "Apache-2.0",
+	"author": "ChristopherVR",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ChristopherVR/ooxml.git",
+		"directory": "src/ui"
+	},
+	"files": [
+		"dist",
+		"custom-elements.json",
+		"LICENSE",
+		"NOTICE",
+		"README.md"
+	],
+	"type": "module",
+	"sideEffects": [
+		"./dist/docx.js",
+		"./src/docx/index.ts",
+		"./dist/pptx/index.mjs",
+		"./dist/pptx/index.cjs"
+	],
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js",
+			"default": "./dist/index.js"
+		},
+		"./theme": {
+			"types": "./dist/theme.d.ts",
+			"import": "./dist/theme.js",
+			"default": "./dist/theme.js"
+		},
+		"./icons": {
+			"types": "./dist/icons.d.ts",
+			"import": "./dist/icons.js",
+			"default": "./dist/icons.js"
+		},
+		"./chart-format-locales": {
+			"types": "./dist/chart/format-pane-locales/index.d.ts",
+			"import": "./dist/chart-format-locales.js",
+			"default": "./dist/chart-format-locales.js"
+		},
+		"./controls": {
+			"types": "./dist/controls.d.ts",
+			"import": "./dist/controls.js",
+			"default": "./dist/controls.js"
+		},
+		"./presence": {
+			"types": "./dist/presence.d.ts",
+			"import": "./dist/presence.js",
+			"default": "./dist/presence.js"
+		},
+		"./smartart": {
+			"types": "./dist/smartart.d.ts",
+			"import": "./dist/smartart.js",
+			"default": "./dist/smartart.js"
+		},
+		"./vba": {
+			"types": "./dist/vba/index.d.ts",
+			"import": "./dist/vba.js",
+			"default": "./dist/vba.js"
+		},
+		"./vba/host": {
+			"types": "./dist/vba/host/index.d.ts",
+			"import": "./dist/vba/host.js",
+			"default": "./dist/vba/host.js"
+		},
+		"./vba/product": {
+			"types": "./dist/vba/product.d.ts",
+			"import": "./dist/vba/product.js",
+			"default": "./dist/vba/product.js"
+		},
+		"./teams": {
+			"types": "./dist/teams/index.d.ts",
+			"import": "./dist/teams.js",
+			"default": "./dist/teams.js"
+		},
+		"./teams/blocks": {
+			"types": "./dist/teams/blocks.d.ts",
+			"import": "./dist/teams/blocks.js",
+			"default": "./dist/teams/blocks.js"
+		},
+		"./bindings": {
+			"types": "./dist/bindings/index.d.ts",
+			"import": "./dist/bindings.js",
+			"default": "./dist/bindings.js"
+		},
+		"./bindings/angular": {
+			"types": "./dist/bindings/angular.d.ts",
+			"import": "./dist/bindings/angular.js",
+			"default": "./dist/bindings/angular.js"
+		},
+		"./bindings/element-state": {
+			"types": "./dist/bindings/element-state.d.ts",
+			"import": "./dist/bindings/element-state.js",
+			"default": "./dist/bindings/element-state.js"
+		},
+		"./bindings/react": {
+			"types": "./dist/bindings/react.d.ts",
+			"import": "./dist/bindings/react.js",
+			"default": "./dist/bindings/react.js"
+		},
+		"./bindings/vue": {
+			"types": "./dist/bindings/vue.d.ts",
+			"import": "./dist/bindings/vue.js",
+			"default": "./dist/bindings/vue.js"
+		},
+		"./bindings/solid": {
+			"types": "./dist/bindings/solid.d.ts",
+			"import": "./dist/bindings/solid.js",
+			"default": "./dist/bindings/solid.js"
+		},
+		"./bindings/collaboration": {
+			"types": "./dist/bindings/collaboration/index.d.ts",
+			"import": "./dist/bindings/collaboration.js",
+			"default": "./dist/bindings/collaboration.js"
+		},
+		"./bindings/collaboration/react": {
+			"types": "./dist/bindings/collaboration/react.d.ts",
+			"import": "./dist/bindings/collaboration/react.js",
+			"default": "./dist/bindings/collaboration/react.js"
+		},
+		"./bindings/collaboration/vue": {
+			"types": "./dist/bindings/collaboration/vue.d.ts",
+			"import": "./dist/bindings/collaboration/vue.js",
+			"default": "./dist/bindings/collaboration/vue.js"
+		},
+		"./bindings/collaboration/solid": {
+			"types": "./dist/bindings/collaboration/solid.d.ts",
+			"import": "./dist/bindings/collaboration/solid.js",
+			"default": "./dist/bindings/collaboration/solid.js"
+		},
+		"./bindings/defaults": {
+			"types": "./dist/bindings/defaults/index.d.ts",
+			"import": "./dist/bindings/defaults.js",
+			"default": "./dist/bindings/defaults.js"
+		},
+		"./bindings/defaults/react": {
+			"types": "./dist/bindings/defaults/react.d.ts",
+			"import": "./dist/bindings/defaults/react.js",
+			"default": "./dist/bindings/defaults/react.js"
+		},
+		"./bindings/defaults/vue": {
+			"types": "./dist/bindings/defaults/vue.d.ts",
+			"import": "./dist/bindings/defaults/vue.js",
+			"default": "./dist/bindings/defaults/vue.js"
+		},
+		"./bindings/defaults/solid": {
+			"types": "./dist/bindings/defaults/solid.d.ts",
+			"import": "./dist/bindings/defaults/solid.js",
+			"default": "./dist/bindings/defaults/solid.js"
+		},
+		"./bindings/assistant": {
+			"types": "./dist/bindings/assistant/index.d.ts",
+			"import": "./dist/bindings/assistant.js",
+			"default": "./dist/bindings/assistant.js"
+		},
+		"./bindings/assistant/react": {
+			"types": "./dist/bindings/assistant/react.d.ts",
+			"import": "./dist/bindings/assistant/react.js",
+			"default": "./dist/bindings/assistant/react.js"
+		},
+		"./bindings/assistant/vue": {
+			"types": "./dist/bindings/assistant/vue.d.ts",
+			"import": "./dist/bindings/assistant/vue.js",
+			"default": "./dist/bindings/assistant/vue.js"
+		},
+		"./bindings/assistant/solid": {
+			"types": "./dist/bindings/assistant/solid.d.ts",
+			"import": "./dist/bindings/assistant/solid.js",
+			"default": "./dist/bindings/assistant/solid.js"
+		},
+		"./suite": {
+			"types": "./dist/suite/index.d.ts",
+			"import": "./dist/suite.js",
+			"default": "./dist/suite.js"
+		},
+		"./docx": {
+			"types": "./dist/docx/index.d.ts",
+			"import": "./dist/docx.js",
+			"default": "./dist/docx.js"
+		},
+		"./docx/editor": {
+			"types": "./dist/docx/editor.d.ts",
+			"import": "./dist/docx/editor.js",
+			"default": "./dist/docx/editor.js"
+		},
+		"./visio": {
+			"types": "./dist/visio/index.d.ts",
+			"import": "./dist/visio.js",
+			"default": "./dist/visio.js"
+		},
+		"./xlsx": {
+			"types": "./dist/xlsx/index.d.ts",
+			"import": "./dist/xlsx.js",
+			"default": "./dist/xlsx.js"
+		},
+		"./package.json": "./package.json",
+		"./custom-elements.json": "./custom-elements.json",
+		"./pptx": {
+			"types": "./dist/pptx/index.d.ts",
+			"import": "./dist/pptx/index.mjs",
+			"require": "./dist/pptx/index.cjs"
+		},
+		"./pptx/onedrive": {
+			"types": "./dist/pptx/onedrive/index.d.ts",
+			"import": "./dist/pptx/onedrive/index.mjs",
+			"require": "./dist/pptx/onedrive/index.cjs"
+		},
+		"./pptx/theme": {
+			"types": "./dist/pptx/theme/index.d.ts",
+			"import": "./dist/pptx/theme/index.mjs",
+			"require": "./dist/pptx/theme/index.cjs"
+		},
+		"./pptx/loader": {
+			"types": "./dist/pptx/loader/index.d.ts",
+			"import": "./dist/pptx/loader/index.mjs",
+			"require": "./dist/pptx/loader/index.cjs"
+		},
+		"./pptx/i18n": {
+			"types": "./dist/pptx/i18n/index.d.ts",
+			"import": "./dist/pptx/i18n/index.mjs",
+			"require": "./dist/pptx/i18n/index.cjs"
+		},
+		"./pptx/ai": {
+			"types": "./dist/pptx/ai/index.d.ts",
+			"import": "./dist/pptx/ai/index.mjs",
+			"require": "./dist/pptx/ai/index.cjs"
+		},
+		"./pptx/*": {
+			"types": "./dist/pptx/*.d.ts",
+			"import": "./dist/pptx/*.mjs",
+			"require": "./dist/pptx/*.cjs"
+		},
+		"./pptx/dom": {
+			"types": "./dist/pptx/dom/index.d.ts",
+			"import": "./dist/pptx/dom/index.mjs",
+			"require": "./dist/pptx/dom/index.cjs"
+		}
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"dependencies": {
+		"dompurify": "^3.5.1",
+		"emf-converter": "^5.0.15",
+		"lit": "^3.3.3",
+		"ooxml-core": "^2.22.0",
+		"opentype.js": "^2.0.1",
+		"prosemirror-collab": "^1.3.1",
+		"prosemirror-commands": "^1.7.2",
+		"prosemirror-history": "^1.5.3",
+		"prosemirror-keymap": "^1.2.3",
+		"prosemirror-model": "^1.25.13",
+		"prosemirror-state": "^1.4.4",
+		"prosemirror-transform": "^1.12.8",
+		"prosemirror-view": "^1.44.3",
+		"yjs": "^13.6.33",
+		"zod": "^4.6.7"
+	},
+	"peerDependencies": {
+		"ai": ">=6.0.0 <8",
+		"react": ">=18",
+		"solid-js": "^1.9.0",
+		"three": "^0.187.0",
+		"vue": "^3.5.0"
+	},
+	"peerDependenciesMeta": {
+		"three": {
+			"optional": true
+		},
+		"ai": {
+			"optional": true
+		},
+		"react": {
+			"optional": true
+		},
+		"solid-js": {
+			"optional": true
+		},
+		"vue": {
+			"optional": true
+		}
+	},
+	"engines": {
+		"node": ">=22.3"
+	},
+	"customElements": "custom-elements.json"
+}

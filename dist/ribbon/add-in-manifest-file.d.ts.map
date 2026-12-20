@@ -1,0 +1,1 @@
+{"version":3,"file":"add-in-manifest-file.d.ts","sourceRoot":"","sources":["../../src/ribbon/add-in-manifest-file.ts"],"names":[],"mappings":"AAAA,OAAO,EAKN,KAAK,gBAAgB,EACrB,MAAM,+BAA+B,CAAC;AAEvC,OAAO,EAAE,cAAc,EAAE,MAAM,+BAA+B,CAAC;AAE/D,wBAAsB,cAAc,CACnC,KAAK,EAAE,IAAI,GAAG,UAAU,GAAG,WAAW,EACtC,OAAO,EAAE,gBAAgB;;;GAazB;AAED,wBAAgB,UAAU,CAAC,KAAK,EAAE,OAAO,GAAG,MAAM,CAajD"}

@@ -1,0 +1,4 @@
+export { AI_CHANGE_ATTR, AI_TOOL_FLASH_MS, aiChangeAnimationCss, aiFixDirective, applyElementUpdate, applyShapeStyleUpdate, applyTextUpdate, buildChatLogExport, buildChatLogMarkdown, canAcceptAllProposals, changeGhostStyle, checkPptxAiBridgeReadsItsWrites, collectStoredChats, computeFocusTargets, createAiChangeAnimator, createAiChatHistoryController, createPptxAiBridge, createPptxAiPanelController, deckDataFieldChanged, deckIdFromBridge, describeToolActivity, diffChangedElements, exportAiChatLogs, focusTargetChips, humanizeDiffLine, isAiFocusPinned, isTwoTableFocus, mergeTablesDirective, pptxAiDeckTitle, resolveAiEffectiveTargets, resolveChangeAnimationConfig, summarizeToolArgs, toLogChat, toRenderableParts, toolCallLine, toolCanvasTarget, toolLabel } from '../chunk-K6OMRMEX.mjs';
+export { createChatHistoryStore } from '../chunk-LVDF75JU.mjs';
+export { createAiAssistantRegistry } from '../chunk-PM2SOLK3.mjs';
+import '../chunk-PEDGPFLR.mjs';

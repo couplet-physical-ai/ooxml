@@ -1,0 +1,1 @@
+{"version":3,"file":"equation.d.ts","sourceRoot":"","sources":["../../../../src/pptx/dom/elements/equation.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,iBAAiB,EAAE,MAAM,iBAAiB,CAAC;AAWpD,OAAO,KAAK,EAAE,oBAAoB,EAAE,MAAM,UAAU,CAAC;AAErD;;;;;;;GAOG;AACH,wBAAgB,eAAe,CAC9B,OAAO,EAAE,UAAU,CAAC,OAAO,iBAAiB,CAAC,CAAC,CAAC,CAAC,EAChD,OAAO,EAAE,oBAAoB,GAC3B,WAAW,GAAG,IAAI,CAyCpB"}

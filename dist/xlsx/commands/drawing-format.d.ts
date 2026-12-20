@@ -1,0 +1,43 @@
+import { target, type EditorContext } from 'ooxml-core/xlsx/ui';
+declare function formatSelection(current: NonNullable<ReturnType<typeof target>>, index: number): {
+    kind: 'picture';
+    current: import("ooxml-core/xlsx/ui").Target;
+    index: number;
+    drawing: import("ooxml-core/xlsx").ImageObject;
+    shape?: never;
+} | {
+    kind: 'shape';
+    current: import("ooxml-core/xlsx/ui").Target;
+    index: number;
+    drawing: import("ooxml-core/xlsx").UnsupportedDrawingObject;
+    shape: import("ooxml-core/xlsx").ShapeNode;
+} | undefined;
+export declare function formatTabContext(ctx: EditorContext, kind: 'picture' | 'shape'): boolean;
+export type FormatSelection = NonNullable<ReturnType<typeof formatSelection>>;
+export type FormatApply = (intent: Parameters<FormatSelection['current']['session']['formatDrawing']>[2]) => boolean;
+export declare const drawingFormatActions: {
+    readonly 'drawing.alt-text': readonly ['Alt Text', "Select one picture or shape on an editable sheet."];
+    readonly 'drawing.size': readonly ['Size', "Select pictures or shapes on an editable sheet."];
+    readonly 'drawing.edit-shape': readonly ['Edit Shape', "Select a shape that supports this formatting."];
+    readonly 'drawing.shape-style': readonly ['Shape Styles', "Select a shape that supports this formatting."];
+    readonly 'drawing.shape-fill': readonly ['Shape Fill', "Select a shape that supports this formatting."];
+    readonly 'drawing.shape-outline': readonly ['Shape Outline', "Select a shape that supports this formatting."];
+    readonly 'drawing.shape-effects': readonly ['Shape Effects', "Select a picture or shape with editable frame effects."];
+    readonly 'drawing.word-art-style': readonly ['WordArt Styles', "Select a supported WordArt text box."];
+    readonly 'drawing.text-fill': readonly ['Text Fill', "Select a supported WordArt text box."];
+    readonly 'drawing.text-outline': readonly ['Text Outline', "Select a supported WordArt text box."];
+    readonly 'drawing.text-effects': readonly ['Text Effects', "Select a supported WordArt text box."];
+    readonly 'picture.corrections': readonly ['Corrections', "Select a picture with unambiguous adjustment settings."];
+    readonly 'picture.color': readonly ['Color', "Select a picture with unambiguous adjustment settings."];
+    readonly 'picture.artistic-effects': readonly ['Artistic Effects', 'Artistic effects require a baked image cache.'];
+    readonly 'picture.compress': readonly ['Compress Pictures', 'Select a PNG or JPEG picture and use a browser with workers and OffscreenCanvas.'];
+    readonly 'picture.change': readonly ['Change Picture', "Select a supported raster picture without an artistic cache."];
+    readonly 'picture.reset': readonly ['Reset Picture', "Select a picture or shape with editable frame effects."];
+    readonly 'picture.style': readonly ['Picture Styles', "Select a picture or shape with editable frame effects."];
+    readonly 'picture.border': readonly ['Picture Border', "Select pictures or shapes on an editable sheet."];
+    readonly 'picture.effects': readonly ['Picture Effects', "Select a picture or shape with editable frame effects."];
+    readonly 'picture.crop': readonly ['Crop', 'Select a picture with a standard stretch layout.'];
+};
+export type DrawingFormatAction = keyof typeof drawingFormatActions;
+export declare function drawingFormatCommands(): import("ooxml-core/xlsx/ui").Command[];
+export {};

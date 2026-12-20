@@ -1,0 +1,1 @@
+{"version":3,"file":"editor-mutations.d.ts","sourceRoot":"","sources":["../../../src/pptx/render/editor-mutations.ts"],"names":[],"mappings":"AACA,OAAO,EACN,gBAAgB,EAChB,gBAAgB,EAChB,aAAa,EACb,oBAAoB,EACpB,aAAa,EACb,uBAAuB,EACvB,WAAW,EACX,qBAAqB,EACrB,oBAAoB,EACpB,gBAAgB,EAChB,WAAW,EACX,eAAe,GACf,MAAM,gDAAgD,CAAC;AACxD,YAAY,EAAE,eAAe,EAAE,MAAM,gDAAgD,CAAC"}

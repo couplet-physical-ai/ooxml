@@ -1,0 +1,2 @@
+export { buildRectPathGradientSvg, buildRectPathGradientExactSvg, buildRectPathGradientImage, type RectPathGradientStop, type RectPathGradientFocalPoint, type RectPathGradientFillToRect, } from 'ooxml-core/diagram';
+//# sourceMappingURL=path-gradient-rect.d.ts.map

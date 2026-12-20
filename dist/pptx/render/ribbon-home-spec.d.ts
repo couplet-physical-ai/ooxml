@@ -1,0 +1,224 @@
+import type { Translate } from 'ooxml-core/i18n';
+import type { PptxLayoutPreview, PptxThemeColorRef } from 'ooxml-core/pptx';
+import type { RibbonControlId, RibbonGroupId } from './customization/ribbon-control-ids.js';
+import type { RibbonGalleryDescriptor } from './ribbon-galleries/index.js';
+import { RIBBON_HOME_FAMILIES } from './ribbon-home-families.js';
+/** Home group families that share one framework-neutral view. */
+export type RibbonHomeFamily = 'clipboard' | 'font' | 'paragraph' | 'editing' | 'add-ins' | 'slides' | 'drawing' | 'arrange-align' | 'arrange-flip' | 'arrange-order' | 'arrange-edit' | 'font-picker' | 'arrange-painter' | 'arrange-shape' | 'picture-size' | 'chart-selection';
+/** How a control behaves beyond a plain command button. */
+export type RibbonHomeKind = 
+/** Icon button that opens a menu of items (static in the spec or supplied by state). */
+'menu'
+/** Icon button with a colour bar that opens the shared colour popover. */
+ | 'colour'
+/** Shared select primitive (`pptx-ui-select`), as a field or an icon-only menu. */
+ | 'select'
+/** Spinner for a number. */
+ | 'number'
+/** Layout thumbnail gallery popover (New Slide caret and Layout). */
+ | 'layout'
+/** Embedded `pptx-ui-ribbon-gallery` fed by `state.gallery`. */
+ | 'gallery';
+/** One row of a menu or select; labels are translated by the view unless `label` is set. */
+export interface RibbonHomeItem {
+    readonly value: string;
+    /** Ready-made text (a font family, a layout name); wins over `labelKey`. */
+    readonly label?: string;
+    readonly labelKey?: string;
+    readonly fallback?: string;
+    readonly description?: string;
+    readonly descriptionKey?: string;
+    /** Heading of the group this row opens; consecutive rows share one heading. */
+    readonly group?: string;
+    readonly groupKey?: string;
+    readonly checked?: boolean;
+    readonly disabled?: boolean;
+    /** Preview typeface of a font row. */
+    readonly fontFamily?: string;
+    /** Shared artwork key shown before the label (a shape glyph or ribbon icon). */
+    readonly icon?: string;
+    /** Outline path on the shape-thumbnail grid: the row is then drawn as a gallery cell. */
+    readonly thumb?: string;
+    /** Preserved test or automation hooks (`data-pptx-merge-op`, ...). */
+    readonly attrs?: Readonly<Record<string, string>>;
+    /** Draws a divider above the row. */
+    readonly separator?: boolean;
+}
+/** Which standard swatch row a colour popover offers. */
+export type RibbonHomeSwatchSet = 'office' | 'shape' | 'highlight';
+export interface RibbonHomeColourSpec {
+    readonly swatches: RibbonHomeSwatchSet;
+    /** Show a colour bar under the icon (the current colour). */
+    readonly bar?: boolean;
+    /** Offer a native colour input as "Custom colour". */
+    readonly custom?: boolean;
+    /** Show the deck's theme palette when the state carries theme colours. */
+    readonly theme?: boolean;
+    /** English prefix of each standard swatch's accessible name (when it has no label). */
+    readonly swatchLabelPrefix?: string;
+    /** Dictionary key of that name, a `{{hex}}` template ("Fill colour {{hex}}"). */
+    readonly swatchLabelKey?: string;
+}
+export interface RibbonHomeControlSpec {
+    readonly id: RibbonControlId;
+    /** Distinguishes buttons that share one public id (the Align strip). */
+    readonly part?: string;
+    /** Accessible name and tooltip (the tooltip when visible text names the button). */
+    readonly labelKey: string;
+    readonly fallback: string;
+    /** Framework-neutral test hook preserved from the migrated markup. */
+    readonly testId?: string;
+    /** Artwork key when it differs from the id (the Align and Distribute icons). */
+    readonly icon?: string | false;
+    /** Visible caption; it then names the button and `labelKey` becomes the tooltip. */
+    readonly text?: {
+        key: string;
+        fallback: string;
+    };
+    /** Opens a popover the element renders itself (see `kind`). */
+    readonly popup?: boolean;
+    readonly kind?: RibbonHomeKind;
+    /** Static menu rows; state `items` replace them when present. */
+    readonly items?: readonly RibbonHomeItem[];
+    /** Lay the menu rows out as a grid of thumbnails (rows with `thumb`), headings spanning it. */
+    readonly grid?: boolean;
+    readonly colour?: RibbonHomeColourSpec;
+    /** `pptx-ui-select` options: the picker role keeps `data-font-picker` hooks. */
+    readonly select?: {
+        picker?: 'family' | 'size';
+        /** Icon-only trigger (`ribbon-icon` variant). */ icon?: boolean;
+    };
+    readonly number?: {
+        min: number;
+        max: number;
+        step: number;
+    };
+    /**
+     * Embedded `pptx-ui-ribbon-gallery`: the whole control when `kind` is `gallery`, otherwise
+     * a chevron-only library gallery after the button (Bullets, Numbering).
+     */
+    readonly gallery?: {
+        id: string;
+        icon?: string;
+    };
+    /** Hooks put on the main button (`data-pptx-ribbon-control`, ...). */
+    readonly attrs?: Readonly<Record<string, string>>;
+    /** Tooltip shown while the control is disabled, explaining what it needs. */
+    readonly hintKey?: string;
+    /** Adds a small chevron after the icon. */
+    readonly chevron?: boolean;
+    /** Second button that opens the popover of a split control (carries `part: 'caret'`). */
+    readonly caret?: {
+        labelKey: string;
+        fallback: string;
+        attrs?: Readonly<Record<string, string>>;
+    };
+    /** Destructive styling hook. */
+    readonly danger?: boolean;
+    /** Office "large" command: the glyph above the caption instead of beside it. */
+    readonly large?: boolean;
+}
+export interface RibbonHomeClusterSpec {
+    readonly controls: readonly RibbonHomeControlSpec[];
+    /** Joined strip (default) or free-standing pill buttons. */
+    readonly free?: boolean;
+    /** Preserved `data-pptx-chrome` layout hook. */
+    readonly chrome?: string;
+    /** Stack the controls in one column of small, captioned rows (Office's three-row groups). */
+    readonly stack?: boolean;
+}
+export interface RibbonHomeFamilySpec {
+    /** Present when the element renders the whole group (wrapper and caption). */
+    readonly group?: {
+        id: RibbonGroupId;
+        captionKey: string;
+        fallback: string;
+        rowChrome?: string;
+    };
+    /** One customization id wrapped around every cluster (the Align and Distribute strips). */
+    readonly wrapper?: {
+        id: RibbonControlId;
+        chrome?: string;
+    };
+    readonly clusters: readonly RibbonHomeClusterSpec[];
+}
+export interface RibbonHomeControlState {
+    disabled?: boolean;
+    /** Omit for ordinary commands; a boolean reflects `aria-pressed`. */
+    pressed?: boolean;
+    /** Reserved for hosts that mirror their own popover; shared popovers set it themselves. */
+    expanded?: boolean;
+    hidden?: boolean;
+    /** Select, number, colour bar and checked menu row. */
+    value?: string | number;
+    /** Menu or select rows that replace the spec's static ones. */
+    items?: readonly RibbonHomeItem[];
+    /** Colour popover content; the trigger shows `value` in its bar. */
+    colour?: RibbonHomeColourModel;
+    /** Layout gallery content. */
+    layouts?: RibbonHomeLayoutModel;
+    /** Embedded gallery content. */
+    gallery?: {
+        descriptor: RibbonGalleryDescriptor | undefined;
+        disabled?: boolean;
+    };
+}
+export interface RibbonHomeColourModel {
+    /** The deck's theme colour map; the popover derives the theme palette from it. */
+    themeColors?: Readonly<Record<string, string>>;
+    /** Theme reference of the current colour (highlights its swatch). */
+    selectedRef?: PptxThemeColorRef;
+    /** Recently used colours, newest first. */
+    recent?: readonly string[];
+}
+export interface RibbonHomeLayoutModel {
+    layouts: readonly {
+        path: string;
+        name: string;
+    }[];
+    /** Marks the active tile; omitted by New Slide. */
+    current?: string;
+    /** Artwork data by layout path; tiles render name-only until it arrives. */
+    previews?: Readonly<Record<string, PptxLayoutPreview>> | ReadonlyMap<string, PptxLayoutPreview>;
+}
+/** State key of a control: its id, or `id#part` when several buttons share one id. */
+export type RibbonHomeKey = RibbonControlId | `${RibbonControlId}#${string}`;
+export interface RibbonHomeViewState {
+    /** Missing entries are enabled, unpressed and visible. */
+    controls: Readonly<Partial<Record<RibbonHomeKey, RibbonHomeControlState>>>;
+    /** The binding's translator; `params` fill a key's `{{name}}` placeholders. */
+    translate?: Translate;
+}
+export interface RibbonHomeIntent {
+    id: RibbonControlId;
+    /** Which button of a shared id was used (`caret`, an align edge, ...). */
+    part?: string;
+    /** Picked menu row, select option, number, colour hex or layout path. */
+    value?: string | number;
+    /** Theme reference of a picked theme swatch. */
+    ref?: PptxThemeColorRef;
+}
+/** Headings, actions and swatch names of the shared colour popover. */
+export declare const HOME_COLOUR_KEYS: readonly string[];
+export declare const homeControlKey: (spec: {
+    id: RibbonControlId;
+    part?: string;
+}) => RibbonHomeKey;
+export { RIBBON_HOME_FAMILIES };
+export declare function homeFamilyControls(family: RibbonHomeFamily): readonly RibbonHomeControlSpec[];
+export declare function homeLabel(state: RibbonHomeViewState, key: string, fallback: string, params?: Readonly<Record<string, string | number>>): string;
+/** Control id Slide Templates keeps although it is a menu entry now, not a Home button. */
+export declare const SLIDE_TEMPLATES_ENTRY_ID = "home.slides.slideTemplates";
+/** Dictionary key of that entry's label. */
+export declare const SLIDE_TEMPLATES_ENTRY_KEY = "pptx.home.slideTemplatesMenu";
+/** Reject unknown ids, bad values and disabled or hidden controls, however the intent arrived. */
+export declare function canRequestHome(family: RibbonHomeFamily, state: RibbonHomeViewState, intent: RibbonHomeIntent): boolean;
+/** Every translation key a family renders (labels, visible text, caret name, caption). */
+export declare function homeFamilyKeys(family: RibbonHomeFamily): string[];
+/**
+ * Resolve a family's labels now, so a reactive host that re-derives its state when
+ * the locale changes picks the new language up: the element itself only calls
+ * `translate` while rendering, outside any framework's dependency tracking.
+ */
+export declare function homeSnapshotTranslator(families: readonly RibbonHomeFamily[], t: Translate): Translate;
+//# sourceMappingURL=ribbon-home-spec.d.ts.map

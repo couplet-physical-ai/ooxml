@@ -1,0 +1,21 @@
+export declare const ADD_IN_DIALOG_STRINGS: {
+    'Office Add-ins': [string, string, string, string, string, string];
+    'Admin Managed': [string, string, string, string, string, string];
+    Store: [string, string, string, string, string, string];
+    'Search add-ins': [string, string, string, string, string, string];
+    'Upload My Add-in': [string, string, string, string, string, string];
+    'No matching add-ins.': [string, string, string, string, string, string];
+    'No add-ins are available in this editor.': [string, string, string, string, string, string];
+    'Local add-in installation is unavailable in Visio.': [string, string, string, string, string, string];
+    'Browse Microsoft Marketplace': [string, string, string, string, string, string];
+    'Browse add-ins for Microsoft Office. This editor runs add-ins supplied by its host.': [string, string, string, string, string, string];
+    'Could not update the add-in.': [string, string, string, string, string, string];
+    'Loading add-ins\u2026': [string, string, string, string, string, string];
+    'Close dialog': [string, string, string, string, string, string];
+    Close: [string, string, string, string, string, string];
+    Cancel: [string, string, string, string, string, string];
+    Install: [string, string, string, string, string, string];
+    Open: [string, string, string, string, string, string];
+    Remove: [string, string, string, string, string, string];
+    'My Add-ins': [string, string, string, string, string, string];
+};

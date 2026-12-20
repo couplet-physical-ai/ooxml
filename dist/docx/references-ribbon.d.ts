@@ -1,0 +1,20 @@
+import type { EditorCore } from './editor-core.js';
+export type ReferencesCommand = 'markEntry' | 'insertIndex' | 'updateIndex' | 'sources' | 'citation' | 'editCitation' | 'style' | 'bibliography' | 'worksCited' | 'updateBibliography' | 'markAuthority' | 'insertAuthority' | 'updateAuthority';
+export declare const REFERENCE_LABELS: {
+    readonly markEntry: 'Mark entry';
+    readonly insertIndex: 'Insert index';
+    readonly updateIndex: 'Update index';
+    readonly sources: 'Manage sources';
+    readonly citation: 'Insert citation';
+    readonly editCitation: 'Edit citation';
+    readonly style: 'Citation style';
+    readonly bibliography: 'Bibliography';
+    readonly worksCited: 'Works cited';
+    readonly updateBibliography: 'Update bibliography';
+    readonly markAuthority: 'Mark citation';
+    readonly insertAuthority: 'Insert table of authorities';
+    readonly updateAuthority: 'Update table of authorities';
+};
+export declare function buildReferences(panel: HTMLElement): void;
+export declare function referencesReason(core: EditorCore, key: ReferencesCommand): "references.paragraph" | "references.selectCitation" | "references.unavailable" | undefined;
+export declare function syncReferencesRibbon(core: EditorCore): void;

@@ -1,0 +1,2 @@
+export { fitGlyphEnvelopeAffine, MAX_ENVELOPE_GLYPH_SLICES, type EnvelopeGlyphSlice, type GlyphFitBox, type GlyphAffineFit, } from 'ooxml-core/drawingml/text-warp';
+//# sourceMappingURL=text-warp-glyph-slicing.d.ts.map

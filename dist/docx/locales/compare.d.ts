@@ -1,0 +1,32 @@
+/** Word's Compare Documents dialog. English keys, then French, German, Spanish and Simplified Chinese. */
+declare const labels: {
+    readonly Back: readonly ['Retour', 'Zurück', 'Atrás', '返回'];
+    readonly Compare: readonly ['Comparer', 'Vergleichen', 'Comparar', '比较'];
+    readonly 'Compare Documents': readonly ['Comparer des documents', 'Dokumente vergleichen', 'Comparar documentos', '比较文档'];
+    readonly 'Original document': readonly ['Document original', 'Originaldokument', 'Documento original', '原文档'];
+    readonly 'Revised document': readonly ['Document révisé', 'Überarbeitetes Dokument', 'Documento revisado', '修订的文档'];
+    readonly 'Use current document as': readonly ['Utiliser le document actif comme', 'Aktuelles Dokument verwenden als', 'Usar el documento actual como', '将当前文档用作'];
+    readonly 'Choose two files': readonly ['Choisir deux fichiers', 'Zwei Dateien auswählen', 'Elegir dos archivos', '选择两个文件'];
+    readonly 'Label changes with': readonly ['Marquer les modifications de', 'Änderungen kennzeichnen mit', 'Marcar cambios con', '修订者'];
+    readonly 'Show changes at': readonly ['Afficher les modifications au niveau', 'Änderungen anzeigen auf', 'Mostrar cambios en', '显示修订级别'];
+    readonly 'Word level': readonly ['Mot', 'Wortebene', 'Nivel de palabra', '单词级别'];
+    readonly 'Character level': readonly ['Caractère', 'Zeichenebene', 'Nivel de carácter', '字符级别'];
+    readonly 'Comparison settings': readonly ['Paramètres de comparaison', 'Vergleichseinstellungen', 'Configuración de comparación', '比较设置'];
+    readonly 'Headers and footers': readonly ['En-têtes et pieds de page', 'Kopf- und Fußzeilen', 'Encabezados y pies de página', '页眉和页脚'];
+    readonly 'Footnotes and endnotes': readonly ['Notes de bas de page et de fin', 'Fußnoten und Endnoten', 'Notas al pie y al final', '脚注和尾注'];
+    readonly 'Text boxes': readonly ['Zones de texte', 'Textfelder', 'Cuadros de texto', '文本框'];
+    readonly Moves: readonly ['Déplacements', 'Verschiebungen', 'Movimientos', '移动'];
+    readonly 'Paragraph formatting': readonly ['Mise en forme des paragraphes', 'Absatzformatierung', 'Formato de párrafo', '段落格式'];
+    readonly 'Table formatting': readonly ['Mise en forme des tableaux', 'Tabellenformatierung', 'Formato de tabla', '表格格式'];
+    readonly Sections: readonly ['Sections', 'Abschnitte', 'Secciones', '节'];
+    readonly 'Existing revisions are accepted in the comparison copy. Both source documents stay unchanged.': readonly ['Les révisions existantes sont acceptées dans la copie de comparaison. Les deux documents sources restent inchangés.', 'Vorhandene Änderungen werden in der Vergleichskopie angenommen. Beide Quelldokumente bleiben unverändert.', 'Las revisiones existentes se aceptan en la copia de comparación. Los dos documentos de origen se mantienen intactos.', '现有修订将在比较副本中被接受。两个源文档均保持不变。'];
+    readonly 'Comparing documents…': readonly ['Comparaison en cours…', 'Dokumente werden verglichen…', 'Comparando documentos…', '正在比较文档…'];
+    readonly 'Choose an unencrypted DOCX file for each document.': readonly ['Choisissez un fichier DOCX non chiffré pour chaque document.', 'Wählen Sie für jedes Dokument eine unverschlüsselte DOCX-Datei aus.', 'Elija un archivo DOCX sin cifrar para cada documento.', '请为每个文档选择未加密的 DOCX 文件。'];
+    readonly 'Unable to compare these documents. Check that both files are valid DOCX documents.': readonly ['Comparaison impossible. Vérifiez que les deux fichiers sont des documents DOCX valides.', 'Vergleich fehlgeschlagen. Überprüfen Sie, ob beide Dateien gültige DOCX-Dokumente sind.', 'No se pueden comparar los documentos. Compruebe que ambos archivos son documentos DOCX válidos.', '无法比较这些文档。请检查两个文件是否都是有效的 DOCX 文档。'];
+    readonly 'Download comparison': readonly ['Télécharger la comparaison', 'Vergleich herunterladen', 'Descargar comparación', '下载比较结果'];
+    readonly 'Body text preview': readonly ['Aperçu du corps du texte', 'Vorschau des Haupttexts', 'Vista previa del texto principal', '正文预览'];
+    readonly 'Skipped or partly compared': readonly ['Ignoré ou partiellement comparé', 'Ausgelassen oder teilweise verglichen', 'Omitido o comparado parcialmente', '已跳过或部分比较'];
+    readonly 'Insertions: {i}   Deletions: {d}   Formatting changes: {f}': readonly ['Insertions : {i}   Suppressions : {d}   Modifications de mise en forme : {f}', 'Einfügungen: {i}   Löschungen: {d}   Formatänderungen: {f}', 'Inserciones: {i}   Eliminaciones: {d}   Cambios de formato: {f}', '插入：{i}   删除：{d}   格式更改：{f}'];
+};
+export declare function compareLabels(column?: 0 | 1 | 2 | 3): Record<keyof typeof labels, string>;
+export {};

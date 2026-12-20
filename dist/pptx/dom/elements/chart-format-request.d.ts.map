@@ -1,0 +1,1 @@
+{"version":3,"file":"chart-format-request.d.ts","sourceRoot":"","sources":["../../../../src/pptx/dom/elements/chart-format-request.ts"],"names":[],"mappings":"AAGA;;;;GAIG;AACH,eAAO,MAAM,0BAA0B,8BAA8B,CAAC;AACtE,MAAM,MAAM,uBAAuB,GAAG,WAAW,CAAC;IACjD,SAAS,EAAE,MAAM,CAAC;IAClB,MAAM,EAAE,MAAM,CAAC;IACf,IAAI,EAAE,OAAO,CAAC;CACd,CAAC,CAAC"}

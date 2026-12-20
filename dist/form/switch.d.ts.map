@@ -1,0 +1,1 @@
+{"version":3,"file":"switch.d.ts","sourceRoot":"","sources":["../../src/form/switch.ts"],"names":[],"mappings":"AAGA,OAAO,EAAE,iBAAiB,EAAE,MAAM,aAAa,CAAC;AAGhD;;;GAGG;AACH,qBAAa,cAAe,SAAQ,iBAAiB;IACpD,OAAgB,MAAM,4BAAsB;IAC5C,SAAS,CAAC,QAAQ,CAAC,SAAS,YAAY;IAExC,UAAmB,MAAM,oCAExB;CACD;AAED,eAAO,MAAM,YAAY,+BAAoD,CAAC"}

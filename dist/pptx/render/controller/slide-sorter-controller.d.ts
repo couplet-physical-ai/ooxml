@@ -1,0 +1,159 @@
+/**
+ * The Slide Sorter view as one state owner for every binding: the tile selection and its
+ * anchor, the sorter's own slide clipboard, the zoom, the right-click menu, the tile being
+ * dragged and the tile under it, and the keyboard.
+ *
+ * The decisions were already shared (`slide-sorter-state`, `slide-sorter-keymap`,
+ * `slide-sorter-context-menu`); each binding still wrapped them in its own copy of the same
+ * state machine (a `runAction` that applied the descriptor and called the deck callbacks, a
+ * key handler, a menu opener, drag bookkeeping), and the copies drifted: React opened the menu
+ * on a read-only deck, vanilla reordered a read-only deck by dragging, Angular and Svelte had
+ * no drag reorder at all, and only vanilla undid inside the sorter. This controller is that
+ * wrapper, written once.
+ *
+ * A binding creates one controller per open sorter, reads `getSnapshot()` through its store
+ * adapter, derives the drawn values with {@link slideSorterView} from its own slides, and
+ * forwards the gestures. The deck itself stays binding state: the controller reads it through
+ * `deps` and reports what to do with it through the callbacks.
+ *
+ * @module render/controller/slide-sorter-controller
+ */
+import type { PptxElement, PptxSlide } from 'ooxml-core/pptx';
+import type { SlidePasteRequest } from '../slide-operations.js';
+import type { SlideSorterContextMenuCommandId, SlideSorterContextMenuContext, SlideSorterContextMenuEntry } from '../slide-sorter-context-menu.js';
+import type { SlideSorterKeyActionName, SlideSorterKeyInput } from '../slide-sorter-keymap.js';
+import type { SlideSorterState } from '../slide-sorter-state.js';
+import type { PptxController } from './controller.js';
+/** Where the right-click menu is open, and over which tile. */
+export interface SlideSorterMenuState {
+    readonly x: number;
+    readonly y: number;
+    readonly index: number;
+}
+export interface SlideSorterControllerState {
+    /** Selection, anchor, sorter clipboard and zoom (the shared `SlideSorterState`). */
+    readonly sorter: SlideSorterState;
+    /** The right-click menu, or null when it is closed. */
+    readonly menu: SlideSorterMenuState | null;
+    /** The tile being dragged, or null. */
+    readonly dragIndex: number | null;
+    /** The tile the dragged one is over (the drop preview), or null. */
+    readonly dragOverIndex: number | null;
+}
+/** A deck operation over the selection; the indexes are in descending order. */
+export type SlideSorterOperation = 'delete' | 'duplicate' | 'toggle-hidden';
+/** Any command the sorter runs: a key action or a menu entry. */
+export type SlideSorterCommand = SlideSorterKeyActionName | SlideSorterContextMenuCommandId;
+export interface SlideSorterControllerDeps {
+    /** The deck as it is now. */
+    slides(): readonly PptxSlide[];
+    /** The editor's active slide (the anchor of a fresh sorter, the paste fallback). */
+    activeIndex(): number;
+    /** Whether the host allows edits: gates the menu, drag reorder and deck-writing keys. */
+    canEdit(): boolean;
+    /**
+     * Whether the host allows copying (`capabilities.copy`, see `isCopyAllowed`): false
+     * ignores the sorter's Copy and leaves Ctrl+C to the browser. Omitted means allowed.
+     */
+    canCopy?(): boolean;
+    /** The slides Copy captures, when they differ from `slides()` (defaults to it). */
+    clipboardSourceSlides?(): readonly PptxSlide[] | undefined;
+    /** Layout and master elements Copy carries with the slides. */
+    clipboardTemplates?(): Record<string, PptxElement[]> | undefined;
+    /** Apply `operation` to `indexes` (descending, so one-by-one removal stays correct). */
+    onOperation(operation: SlideSorterOperation, indexes: readonly number[]): void;
+    /** Insert the copied slides. */
+    onPaste(request: SlidePasteRequest): void;
+    /** Move one slide (drag and drop, or a move button). */
+    onMove(from: number, to: number): void;
+    /** Leave the sorter (Escape with nothing to collapse). */
+    onClose(): void;
+    /** Ctrl+Z inside the sorter, when the host routes history through it. */
+    onUndo?(): void;
+    /** Ctrl+Y or Ctrl+Shift+Z inside the sorter. */
+    onRedo?(): void;
+}
+export interface SlideSorterControllerOptions {
+    /** A sorter state to resume (vanilla keeps the clipboard across a re-open). */
+    initial?: SlideSorterState | undefined;
+}
+/** The part of a keyboard event the controller reads and acts on. */
+export interface SlideSorterKeyEvent extends SlideSorterKeyInput {
+    readonly target: EventTarget | null;
+    preventDefault(): void;
+    stopPropagation(): void;
+    /** Used for the history keys, so the editor's own listener on the same node cannot undo twice. */
+    stopImmediatePropagation?(): void;
+}
+/** Click modifiers for {@link SlideSorterController.select}. */
+export interface SlideSorterClickModifiers {
+    readonly ctrlKey?: boolean;
+    readonly metaKey?: boolean;
+    readonly shiftKey?: boolean;
+}
+export interface SlideSorterController extends PptxController<SlideSorterControllerState> {
+    /** A click on tile `index` (Shift extends, Ctrl/Cmd toggles). */
+    select(index: number, modifiers?: SlideSorterClickModifiers): void;
+    /**
+     * Start over from `initial`, or from the active slide: closes the menu and ends a drag. A
+     * binding whose deck is not readable at construction (Angular's required inputs) creates the
+     * controller with an empty `initial` and resets it once the inputs are set.
+     */
+    reset(initial?: SlideSorterState): void;
+    /** Replace the selection with `ids` (the binding's own select-all, for instance). */
+    selectIds(ids: readonly string[]): void;
+    /**
+     * A right click on tile `index` at (`x`, `y`): selects it (keeping a selection it is part of)
+     * and opens the menu. Returns false on a read-only deck, so the binding leaves the native
+     * menu alone.
+     */
+    openMenu(index: number, x: number, y: number): boolean;
+    closeMenu(): void;
+    /** Run a key or menu command over the selection. */
+    run(command: SlideSorterCommand): void;
+    /**
+     * A keydown while the sorter is open. Closes the menu, resolves the key against the shared
+     * keymap and runs it; returns whether it was handled (the event is then prevented and
+     * stopped).
+     */
+    handleKeydown(event: SlideSorterKeyEvent): boolean;
+    /** Set the zoom percentage (clamped to the sorter's range). */
+    setZoom(zoom: number): void;
+    /** One zoom step in or out. */
+    zoomBy(direction: 1 | -1): void;
+    /** Move one slide, unless the deck is read-only or it would not move. */
+    move(from: number, to: number): void;
+    dragStart(index: number): void;
+    dragOver(index: number): void;
+    dragLeave(): void;
+    /**
+     * Drop on tile `index`. The source is the tile `dragStart` recorded, or `fromData` (the
+     * index a binding read back from the drag's data) for a drag that began elsewhere.
+     */
+    drop(index: number, fromData?: number): void;
+    dragEnd(): void;
+    /** The selection for the system clipboard's Copy. */
+    selectedIndexes(): number[];
+    /** Where the system clipboard's Paste inserts. */
+    pasteInsertAt(): number;
+}
+/** The drawn values of a sorter state over `slides`, for the binding's reactive scope. */
+export interface SlideSorterView {
+    /** Selected tiles in deck order. */
+    readonly selectedIndexes: number[];
+    readonly selectedIds: ReadonlySet<string>;
+    readonly menuContext: SlideSorterContextMenuContext;
+    readonly menuEntries: SlideSorterContextMenuEntry[];
+    /** Columns of the tile grid at this zoom. */
+    readonly gridColumns: number;
+    /** The zoom as a scale factor (1 at 100%). */
+    readonly zoomScale: number;
+}
+/** What the binding knows that the sorter state does not. */
+export interface SlideSorterViewOptions {
+    /** False when the host switched copying off: the menu leaves Copy out. */
+    canCopy?: boolean | undefined;
+}
+export declare function slideSorterView(state: SlideSorterControllerState, slides: readonly PptxSlide[], options?: SlideSorterViewOptions): SlideSorterView;
+export declare function createSlideSorterController(deps: SlideSorterControllerDeps, options?: SlideSorterControllerOptions): SlideSorterController;
+//# sourceMappingURL=slide-sorter-controller.d.ts.map

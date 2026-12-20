@@ -1,0 +1,121 @@
+/**
+ * `<docx-editor>`'s `customization` property: the shared contract of `ooxml-core/embedding`
+ * (capabilities, hidden ribbon tabs, host File tab pages, host context-menu commands) bound to
+ * Word. The host passes
+ * one plain object; `resolveWordCustomization` turns it into the sets every render site asks,
+ * so the ribbon, the File tab, the context menu, the shortcuts and the file commands agree.
+ */
+import { type EditorCustomization, type HostBackstagePage, type HostMenuCommand, type HostRegionContextBase, type HostRegionRenderer } from 'ooxml-core/embedding';
+import { type RibbonActionId, type WordBackstagePageId, type WordCapabilityId, type WordFileCommandId, type WordRibbonTabId, type WordShortcutId } from 'ooxml-core/docx/ui';
+import { type ResolvedWordRevisionPolicy, type WordRevisionPolicy } from './revision-policy.js';
+/** What a host region (a File tab page) of `<docx-editor>` receives. */
+export interface WordRegionContext extends HostRegionContextBase {
+    /** The `<docx-editor>` element: its whole public API (save, documentModel, readOnly...). */
+    readonly editor: HTMLElement;
+    /** The document's file name. */
+    readonly fileName: string;
+}
+/** What a host context-menu command of `<docx-editor>` receives: the menu's selection. */
+export interface WordMenuContext {
+    /** The selected text; empty for a caret. */
+    readonly selectedText: string;
+    /** Selection start and end, as document positions (equal for a caret). */
+    readonly from: number;
+    readonly to: number;
+    /** True when the document cannot be edited (prop, capability, protection, collaboration). */
+    readonly readOnly: boolean;
+    readonly inTable: boolean;
+    readonly onLink: boolean;
+}
+export type WordRegionRenderer = HostRegionRenderer<HTMLElement, WordRegionContext>;
+export type WordBackstagePage = HostBackstagePage<WordRegionRenderer>;
+export type WordMenuCommand = HostMenuCommand<WordMenuContext>;
+/**
+ * Who may act on a comment: everyone (`any`, the default), only the comment's author (`own`,
+ * matched against `reviewAuthor`) or nobody (`none`).
+ */
+export type WordCommentRule = 'any' | 'own' | 'none';
+/**
+ * `customization.comments`: who may resolve or reopen a thread (its first comment's author for
+ * `own`) and who may delete a comment. A review workflow policy, not document protection: the
+ * comment capability and `w:documentProtection` still decide whether comments can change at all.
+ */
+export interface WordCommentPolicy {
+    readonly resolve?: WordCommentRule | undefined;
+    readonly delete?: WordCommentRule | undefined;
+}
+/** `customization.forceTrackChanges` in its object form (the same as `true`, with options). */
+export interface WordForcedTracking {
+    /**
+     * Saves the Track Changes and formatting tracking settings the document was opened with rather
+     * than the forced ones: the recorded changes are kept, and Word opens the file as it was set.
+     */
+    readonly restoreOnSave?: boolean | undefined;
+}
+/** The whole `customization` object of `<docx-editor>`. Every field is optional. */
+export type WordCustomization = EditorCustomization<WordCapabilityId, WordRegionRenderer, WordMenuContext, WordRibbonTabId | 'table'> & {
+    /**
+     * The font names the Font box and the Font dialog offer instead of Word's list: the fonts the
+     * readers have, the house fonts among them. Unset or empty: Word's list.
+     */
+    readonly fontFamilies?: readonly string[] | null | undefined;
+    /** Who may resolve, reopen and delete comments (a review policy, not protection). */
+    readonly comments?: WordCommentPolicy | null | undefined;
+    /**
+     * Word's on-screen cues for headers and footers in Print Layout: they are drawn faded while the
+     * body is edited and at full strength while one is open; an open header or footer is marked by
+     * a dashed line across each page and a tab naming the story. Printing and PDF export are
+     * unchanged.
+     */
+    readonly headerFooterCues?: boolean | undefined;
+    /** Who may accept and who may reject tracked changes (`any`, `own` or `none` each). */
+    readonly revisions?: WordRevisionPolicy | null | undefined;
+    /**
+     * Keeps Track Changes on, as Word's tracked-changes protection does, while changes can still be
+     * accepted and rejected: the document opens with Track Changes and formatting tracking on,
+     * nothing turns them off, and commands whose effect is not tracked (Design, style authoring)
+     * are unavailable. Nothing is written to `w:documentProtection`; `{ restoreOnSave: true }` also
+     * saves the tracking settings the document was opened with.
+     */
+    readonly forceTrackChanges?: boolean | WordForcedTracking | undefined;
+};
+/** Whether `rule` lets `currentAuthor` act on a comment written by `commentAuthor`. */
+export declare function commentRuleAllows(rule: WordCommentRule, commentAuthor: string | undefined, currentAuthor: string): boolean;
+/** A customisation resolved into what each render site asks. */
+export interface ResolvedWordCustomization {
+    /** False when `capabilities.edit` is off: the document opens read-only. */
+    readonly canEdit: boolean;
+    /** Ribbon controls the capabilities remove, unioned with `hiddenActions` by the ribbon. */
+    readonly hiddenActions: readonly RibbonActionId[];
+    readonly fileCommands: ReadonlySet<WordFileCommandId>;
+    readonly backstagePages: ReadonlySet<WordBackstagePageId>;
+    readonly shortcuts: ReadonlySet<WordShortcutId>;
+    /** Built-in context-menu entries to remove. */
+    readonly menuItems: ReadonlySet<string>;
+    /** True when `copy` is off: the editor also refuses copy and cut from the keyboard. */
+    readonly blockCopy: boolean;
+    readonly extraPages: readonly WordBackstagePage[];
+    readonly menuCommands: readonly WordMenuCommand[];
+    /** The native tabs the host removed (`ribbon.hiddenTabs`), `file` included. */
+    readonly hiddenTabs: ReadonlySet<string>;
+    /** True when `file` is hidden: the File tab and its backstage are gone. */
+    readonly fileHidden: boolean;
+    /** The host's font names (trimmed, blanks left out), or undefined for Word's list. */
+    readonly fontFamilies: readonly string[] | undefined;
+    /** `customization.comments` with its defaults (`any`). */
+    readonly comments: Required<{
+        [K in keyof WordCommentPolicy]: WordCommentRule;
+    }>;
+    /** `customization.headerFooterCues`. */
+    readonly headerFooterCues: boolean;
+    /** `customization.revisions` with its defaults (`any`). */
+    readonly revisions: ResolvedWordRevisionPolicy;
+    /** `customization.forceTrackChanges` (`true` or an object). */
+    readonly forceTrackChanges: boolean;
+    /** `customization.forceTrackChanges.restoreOnSave`. */
+    readonly restoreTrackingOnSave: boolean;
+}
+/** Resolves a host customisation (none: everything on, nothing added). */
+export declare function resolveWordCustomization(customization?: WordCustomization | null): ResolvedWordCustomization;
+/** The resolution of "no customisation", shared so it is allocated once. */
+export declare const EMPTY_WORD_CUSTOMIZATION: ResolvedWordCustomization;

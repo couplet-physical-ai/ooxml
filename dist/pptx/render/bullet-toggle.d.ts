@@ -1,0 +1,3 @@
+export { DEFAULT_BULLET_CHAR, DEFAULT_AUTONUM_TYPE, bulletInfoForKind, isBulletMarkerSegment, paragraphBulletKind, withoutListType, toggleParagraphBullet, splitBulletParagraphs, resolveBulletSegments, paragraphsBulletKind, elementBulletKind, setElementBullets, toggleElementBullets, } from 'ooxml-core/pptx/editor/render/bullet-toggle';
+export type { ParagraphBulletKind, ElementBulletKind, BulletParagraphRange, ElementBulletPatch, BulletParagraph, } from 'ooxml-core/pptx/editor/render/bullet-toggle';
+//# sourceMappingURL=bullet-toggle.d.ts.map

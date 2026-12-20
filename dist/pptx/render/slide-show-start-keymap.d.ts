@@ -1,0 +1,46 @@
+/**
+ * The start-a-show keys: PowerPoint's `F5` (From Beginning) and `Shift+F5`
+ * (From Current Slide), plus the macOS Command+Shift+Return / Command+Return pair.
+ *
+ * These live apart from {@link mapEditorKey} on purpose. The editor keymap is
+ * gated on "the host can edit" and on "the caret is not in a text field", and
+ * both gates are wrong for F5: a read-only viewer can start a show from its
+ * toolbar, so it can start one from the keyboard too, and PowerPoint starts the
+ * show with the caret sitting in a text box. The only gate that applies is "no
+ * show is running", because the show keymap owns the keyboard then and a second
+ * F5 in PowerPoint does nothing.
+ *
+ * The browser owns F5 by default (reload), which is why no binding ever mapped
+ * it; every one of the five shipped a "From Beginning" button and none of them
+ * the key that PowerPoint users reach for first. A `keydown` listener that
+ * calls `preventDefault()` keeps the reload from firing, and the modifier
+ * check leaves `Ctrl+F5` (hard reload) to the browser.
+ *
+ * @module render/slide-show-start-keymap
+ */
+/** Which slide the show opens on. */
+export type SlideShowStartAction = 'fromBeginning' | 'fromCurrent';
+/** Keyboard event shape consumed by {@link mapSlideShowStartKey}. */
+export interface SlideShowStartKeyInput {
+    key: string;
+    ctrlKey?: boolean;
+    metaKey?: boolean;
+    shiftKey?: boolean;
+    altKey?: boolean;
+    isComposing?: boolean;
+    defaultPrevented?: boolean;
+    target?: EventTarget | null;
+    composedPath?: () => EventTarget[];
+}
+/** The binding state the start keys gate on. */
+export interface SlideShowStartKeyGuard {
+    /** A slide show (or rehearsal) is already running; the show keymap owns F5. */
+    isPresenting: boolean;
+}
+/**
+ * Resolve PowerPoint's Windows F5 pair and macOS Command+Return pair.
+ * Return belongs to a text editor while typing; Command+Return commits its edit.
+ * Unlike Return, F5 can start the show even from a text box.
+ */
+export declare function mapSlideShowStartKey(input: SlideShowStartKeyInput, guard: SlideShowStartKeyGuard): SlideShowStartAction | null;
+//# sourceMappingURL=slide-show-start-keymap.d.ts.map

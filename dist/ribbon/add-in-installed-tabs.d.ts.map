@@ -1,0 +1,1 @@
+{"version":3,"file":"add-in-installed-tabs.d.ts","sourceRoot":"","sources":["../../src/ribbon/add-in-installed-tabs.ts"],"names":[],"mappings":"AAEA,MAAM,WAAW,WAAW;IAC3B,EAAE,EAAE,MAAM,CAAC;IACX,KAAK,EAAE,MAAM,CAAC;IACd,IAAI,EAAE,MAAM,IAAI,CAAC;CACjB;AAED,wBAAgB,YAAY,CAAC,KAAK,EAAE,UAAU,GAAG,WAAW,EAAE,CA6B7D"}

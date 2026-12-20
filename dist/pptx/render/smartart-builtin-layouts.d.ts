@@ -1,0 +1,20 @@
+/**
+ * Lazy access to PowerPoint's built-in SmartArt layout definitions.
+ *
+ * The library (`ooxml-core/pptx/smartart-layouts`, about 350 KB gzipped) is a separate chunk
+ * loaded the first time a SmartArt is selected, so a viewer that never shows one never fetches it.
+ * Until it has loaded, callers get `undefined` and keep the family-renderer behaviour; the layout
+ * gallery and the switch patch both re-check on every call, so they pick it up as soon as it lands.
+ *
+ * @module render/smartart-builtin-layouts
+ */
+import type { PptxSmartArtData } from 'ooxml-core/pptx';
+type BuiltinLayouts = typeof import('ooxml-core/pptx/smartart-layouts');
+/** Start loading the library (once); resolves with it, or `undefined` when it cannot load. */
+export declare function preloadSmartArtBuiltinLayouts(): Promise<BuiltinLayouts | undefined>;
+/** The library when it has finished loading, else `undefined` (and a load is started). */
+export declare function smartArtBuiltinLayouts(): BuiltinLayouts | undefined;
+/** The data fields a built-in layout swap changes, as a patch (see `smartArtLayoutSwitchPatch`). */
+export declare function builtinLayoutPatch(data: PptxSmartArtData, layoutId: string): Partial<PptxSmartArtData> | undefined;
+export {};
+//# sourceMappingURL=smartart-builtin-layouts.d.ts.map

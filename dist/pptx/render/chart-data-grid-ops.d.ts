@@ -1,0 +1,2 @@
+export { chartGridAddSeries as addChartSeries, chartGridRemoveSeries as removeChartSeries, chartGridAddCategory as addChartCategory, chartGridRemoveCategory as removeChartCategory, chartGridSetCategoryLabel as setChartCategoryLabel, chartGridSetCellValue as setChartCellValue, } from 'ooxml-core/pptx';
+//# sourceMappingURL=chart-data-grid-ops.d.ts.map

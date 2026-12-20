@@ -1,0 +1,2 @@
+export { renumberRemappedParagraphs, dedicatedBulletMarker, withAutoNumberIndex, withoutRenderedBulletPrefix, continueListParagraph, } from 'ooxml-core/pptx/editor/render/remap-text-bullets';
+//# sourceMappingURL=remap-text-bullets.d.ts.map

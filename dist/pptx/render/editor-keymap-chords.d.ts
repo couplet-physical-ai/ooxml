@@ -1,0 +1,83 @@
+/**
+ * The Ctrl/Cmd chord tables for {@link ./editor-keymap}: clipboard/history
+ * (undo, copy, paste, duplicate, group, new slide, ...) and PowerPoint's text
+ * commands (paragraph alignment, font-size ladder, format painter, hyperlink
+ * dialog, clear-character-formatting), plus Ctrl/Cmd+B/I/U.
+ *
+ * Split into its own module purely to keep `editor-keymap.ts` under this
+ * repo's file-size limit; the modules are one logical unit and
+ * `editor-keymap.ts` is where their combined behaviour is documented and
+ * tested.
+ *
+ * @module render/editor-keymap-chords
+ */
+import type { EditorKeyInput, EditorKeyResult } from './editor-keymap.js';
+/**
+ * Resolve a plain Ctrl/Cmd chord (clipboard, history, selection, grouping,
+ * new slide): the commands that stay gated behind `mapEditorKey`'s typing
+ * gate, unlike {@link resolveLiveFormatChord}'s text commands.
+ */
+export declare function resolveChord(key: string, shiftKey: boolean, hasSelection: boolean): EditorKeyResult | null;
+/**
+ * Resolve the Ctrl/Cmd chords that must survive `mapEditorKey`'s typing
+ * gate: paragraph alignment, PowerPoint's font-size ladder, format painter
+ * copy/paste, the hyperlink dialog and clear-character-formatting. Kept
+ * separate from {@link resolveChord} because the caller applies a different,
+ * narrower guard to whatever this returns (see `mapEditorKey`).
+ *
+ * The `>`/`<` cases also match the unshifted `.`/`,` so a layout or synthetic
+ * event that reports the base key (rather than the shifted glyph) still
+ * resolves, as long as `shiftKey` is set; `]`/`[` need no Shift at all,
+ * PowerPoint's second, single-key spelling of the same two commands.
+ */
+export declare function resolveLiveFormatChord(key: string, shiftKey: boolean): EditorKeyResult | null;
+/** A character-level formatting property toggled by Ctrl/Cmd+B/I/U. */
+export type InlineTextFormatProperty = 'bold' | 'italic' | 'underline';
+/**
+ * Resolve Ctrl/Cmd+B/I/U while text is under active edit.
+ *
+ * This is deliberately NOT part of `mapEditorKey`: that map's typing gate
+ * exists precisely to keep shortcuts out of text fields, while
+ * bold/italic/underline are exactly the shortcuts a user reaches for with the
+ * caret already inside a run of text, so a host calls this directly from its
+ * inline text editor's own key handler instead. React, Vue and Angular each
+ * hand-derived this same three-way switch inside their inline text editors;
+ * it lives here once so Svelte, Vanilla and any future binding do not
+ * hand-port it a fourth and fifth time.
+ */
+export declare function mapInlineTextFormatKey(input: EditorKeyInput): InlineTextFormatProperty | null;
+/**
+ * What an inline text editor does with a chord it owns:
+ *  - `commit`: leave the edit, keeping the text (as a click outside does);
+ *  - `tab`: demote a bulleted/numbered paragraph at its start (or multi-paragraph
+ *    selection), otherwise type a tab character (`handleInlineEditorTab`);
+ *  - `shift-tab`: promote a bulleted/numbered paragraph, otherwise keep the caret
+ *    in the text box (`handleInlineEditorTab`);
+ *  - `suppress`: cancel the browser default and do nothing else.
+ */
+export type InlineEditorChord = 'commit' | 'tab' | 'shift-tab' | 'suppress';
+/** Keyboard event shape read by {@link mapInlineEditorChord}. */
+export interface InlineEditorChordInput extends EditorKeyInput {
+    /** True while an IME composition is open; its keys belong to the IME. */
+    isComposing?: boolean;
+}
+/**
+ * Resolve the chords every binding's inline text editor handles itself.
+ *
+ * Escape and Ctrl/Cmd+Enter end the edit, keeping the text.
+ * PowerPoint uses Ctrl/Cmd+Enter to move to the next placeholder; this viewer
+ * has no placeholder walk, so it ends the edit.
+ *
+ * Ctrl/Cmd+D (and Ctrl/Cmd+Shift+D) is claimed and dropped. The editor keymap
+ * stands down while text is under edit, so nothing cancelled the browser's own
+ * meaning of the chord, which is "bookmark this page": the dialog opened over
+ * the deck mid-sentence. Duplicating the shape from inside the text is not
+ * offered here.
+ *
+ * Tab and Shift+Tab are claimed so focus never leaves the text box: in a
+ * bulleted/numbered list `handleInlineEditorTab` demotes/promotes the paragraph
+ * list level (0..8), and otherwise Tab inserts a tab character while Shift+Tab
+ * stays in the text box.
+ */
+export declare function mapInlineEditorChord(input: InlineEditorChordInput): InlineEditorChord | null;
+//# sourceMappingURL=editor-keymap-chords.d.ts.map

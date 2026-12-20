@@ -1,0 +1,1 @@
+{"version":3,"file":"presentation-touch-controls.d.ts","sourceRoot":"","sources":["../../../src/pptx/render/presentation-touch-controls.ts"],"names":[],"mappings":"AAAA,8EAA8E;AAC9E,MAAM,WAAW,6BAA6B;IAC7C,gBAAgB,EAAE,OAAO,CAAC;IAC1B,YAAY,EAAE,OAAO,CAAC;IACtB,YAAY,EAAE,MAAM,CAAC;CACrB;AAED;;;GAGG;AACH,wBAAgB,kCAAkC,CACjD,iBAAiB,EAAE,MAAM,EACzB,WAAW,EAAE,MAAM,GACjB,6BAA6B,CAc/B"}

@@ -1,0 +1,178 @@
+/**
+ * Presentation-mode media autoplay.
+ *
+ * When present mode makes a slide the active, visible surface, any media on it
+ * should begin playing without a manual click (matching PowerPoint's slideshow
+ * behaviour). Browsers only honour a fresh `.play()` call, not an `autoplay`
+ * attribute added retroactively to an already-mounted node, so each binding
+ * calls this once the media element is mounted and its slide is live.
+ *
+ * `play()` can reject when the browser blocks autoplay-with-sound without a
+ * prior user gesture; the rejection is swallowed so it never surfaces as an
+ * unhandled promise (the element simply stays paused until the user interacts).
+ */
+export declare function startMediaAutoplay(el: HTMLMediaElement, options?: {
+    trimStartMs?: number;
+}): void;
+/** The `p:cMediaNode` playback settings a deck asks a media node to honour. */
+export interface MediaPlaybackSource {
+    /** `<a:videoFile>` / `p:cMediaNode` loop flag. */
+    loop?: boolean;
+    /** Authored volume, already normalised to 0..1 by the parse layer. */
+    volume?: number;
+    muted?: boolean;
+    /** Authored playback rate multiplier. */
+    playbackSpeed?: number;
+}
+/** The DOM-facing playback attributes derived from {@link MediaPlaybackSource}. */
+export interface MediaPlaybackAttributes {
+    loop: boolean;
+    volume: number;
+    playbackRate: number;
+}
+/**
+ * Resolve a media element's authored playback settings into DOM attributes.
+ *
+ * WHY this is shared: the settings live on the parsed element, the mapping is
+ * two clamps and a default, and getting it wrong is invisible in a screenshot.
+ * Vanilla and Svelte both omitted `loop`, so `solution-explorer.pptx` slide 2 -
+ * a 2-second clip the deck marks `loop` and drives with a `playFrom(0.0)` on
+ * slide entry - played once, hit its end and froze on the last frame, which
+ * reads exactly like "the video never started". Volume was worse: only React
+ * applied it, so a deck that says `vol="0"` blared out of the other four.
+ */
+export declare function mediaPlaybackAttributes(source: MediaPlaybackSource): MediaPlaybackAttributes;
+/**
+ * Apply {@link mediaPlaybackAttributes} to a live node.
+ *
+ * `volume` and `playbackRate` are IDL properties with no attribute form, so the
+ * declarative bindings cannot set them from a template the way they set `loop`;
+ * every binding therefore needs this imperative step, not just the DOM ones.
+ */
+export declare function applyMediaPlaybackAttributes(el: HTMLMediaElement, source: MediaPlaybackSource): void;
+/** Which surface a slide is being painted on, as far as a media element cares. */
+export interface MediaSurface {
+    /** True only on the live slide-show stage. */
+    presenting: boolean;
+    /**
+     * True when the slide is painted as a STILL of itself: the presenter
+     * console's current-slide pane and next-slide preview, the slide-thumbnail
+     * rail, a slide-transition overlay, an export raster. Never the surface the
+     * show is actually running on.
+     */
+    preview: boolean;
+}
+/**
+ * Derive a {@link MediaSurface} from the two flags a binding's renderer carries.
+ *
+ * "Neither interactive nor presenting" is what a STILL of a slide looks like
+ * from inside an element renderer, and all four declarative bindings had spelt
+ * that out by hand - twice each, once per shared media rule. Deriving it once
+ * keeps a binding from quietly answering the two rules differently.
+ */
+export declare function mediaSurfaceOf(input: {
+    interactive: boolean;
+    presenting: boolean;
+}): MediaSurface;
+/** {@link MediaSurface} plus the one answer each binding owns for itself. */
+export interface MediaTransportSurface extends MediaSurface {
+    /**
+     * Whether the AUTHORING canvas paints a transport. Defaults to false, the
+     * same as PowerPoint's editor (a click there selects or moves the picture, a
+     * scrubber would only steal the gesture; the hover and selection bar is the shared
+     * `media-control-bar`). The five bindings used to differ
+     * here and the editor surfaces disagreed; only the reading view passes `true`.
+     */
+    canvasTransport?: boolean;
+}
+/**
+ * Whether a media element should carry the browser's native transport.
+ *
+ * PowerPoint paints no control bar during a show, and none on a still of a
+ * slide either. Four bindings got the still wrong: the presenter console's
+ * panes render through a NON-presenting stage, so `controls = !presenting` (and
+ * Angular's `controls = !interactive && !presenting`) turned Chrome's black
+ * scrubber ON inside the console, across the bottom of a slide the presenter
+ * cannot even play. React escaped only by accident - its preview renderer
+ * passes no media map, so the video falls back to a poster image and there is
+ * no `<video>` to put a transport on.
+ */
+export declare function mediaTransportVisible(surface: MediaTransportSurface): boolean;
+/** What a media element has to fall back on when it cannot mount a player. */
+export interface MediaFallbackInput {
+    /** The element resolved a poster / preview frame to paint. */
+    hasPoster: boolean;
+    /** The deck references media the package could not resolve (`mediaMissing`). */
+    missing?: boolean;
+}
+/**
+ * What the deck said a media element is. Mirrors core's `PptxMediaType`
+ * (including its `unknown`) without importing it, so this module stays free of
+ * a core dependency; `unknown` gets the generic icon and label.
+ */
+export type MediaKind = 'video' | 'audio' | 'unknown';
+/** The centred affordance drawn over a poster frame. */
+export type MediaFallbackBadge = 'none' | 'play' | 'missing';
+/** The box drawn when there is not even a poster frame to paint. */
+export type MediaFallbackPlaceholder = 'none' | 'typed' | 'missing';
+/** The layers a media element paints when no playable source is available. */
+export interface MediaFallbackVisual {
+    /** Paint the poster frame. Only ever true when the element has one. */
+    poster: boolean;
+    /** Dim the poster, signalling that the media behind it is unavailable. */
+    dimPoster: boolean;
+    /** Which affordance to centre over the poster, if any. */
+    badge: MediaFallbackBadge;
+    /** Which box to paint instead of a poster, if any. */
+    placeholder: MediaFallbackPlaceholder;
+}
+/**
+ * What a media element paints when it has no playable source.
+ *
+ * WHY this is shared (issue #147): a slide-transition overlay is a STILL of the
+ * outgoing slide, and React's overlay renders it without the media map, so a
+ * full-bleed background video fell back to its poster frame AND to the centred
+ * play badge that goes with it. The badge is authoring chrome, not slide
+ * content, so `solution-explorer.pptx` played a mystery play triangle across
+ * the middle of every morph out of slide 2 - which is exactly what the reporter
+ * caught at 11s. The same class of artefact was one map away in the other four:
+ * their typed "Media" placeholder box is chrome too, and it paints on any still
+ * whose media cannot resolve.
+ *
+ * The rule: a still of a slide - and the show itself - paints slide CONTENT and
+ * nothing else. Only the authoring canvas adds the affordance that says "this
+ * picture is a video you cannot play here".
+ *
+ * `badge` and `placeholder` are unions rather than booleans on purpose. As
+ * booleans, four bindings read "paint a badge" and drew a PLAY triangle over
+ * media the package had failed to find - the opposite of what React said in the
+ * same spot. A union cannot be half-read.
+ */
+export declare function mediaFallbackVisual(surface: MediaSurface, input: MediaFallbackInput): MediaFallbackVisual;
+/**
+ * The icons the fallback draws, as SVG path `d` strings in a 24x24 `viewBox`,
+ * stroked with `currentColor` over `fill: none`.
+ *
+ * Paths rather than each binding's own `<circle>` / `<polygon>` / `<line>` mix:
+ * one array renders identically through JSX, a Vue/Svelte `for`, an Angular
+ * `@for` and a DOM loop, so the five icons cannot drift apart.
+ */
+export declare const MEDIA_FALLBACK_ICONS: Readonly<Record<'play' | 'missing' | 'audio', readonly string[]>>;
+/**
+ * The icon for a resolved {@link MediaFallbackVisual}, or `[]` when the surface
+ * asks for none. An untyped placeholder gets no icon, as React has always done:
+ * the deck never said whether it is a clip or a track.
+ */
+export declare function mediaFallbackIcon(visual: MediaFallbackVisual, mediaType?: MediaKind): readonly string[];
+/**
+ * The i18n key labelling a resolved {@link MediaFallbackVisual}, or `undefined`
+ * when it carries no label (the play badge is a bare triangle).
+ *
+ * Shared because the five disagreed: React hard-coded the English words "Video"
+ * and "Audio" - untranslated, in a package that ships four locales - while the
+ * other four labelled every unplayable element the same flat "Media", whatever
+ * the deck said it was.
+ */
+export declare function mediaFallbackLabelKey(visual: MediaFallbackVisual, mediaType?: MediaKind): string | undefined;
+export declare const MEDIA_CHROME_ATTRIBUTE = "data-pptx-media-chrome";
+//# sourceMappingURL=media-playback.d.ts.map

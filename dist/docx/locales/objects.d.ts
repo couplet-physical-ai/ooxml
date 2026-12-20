@@ -1,0 +1,37 @@
+/** Content controls, equations and shapes: the Insert menus, their dialogs and the calendar. */
+export declare const enObjects: {
+    readonly 'Content control': 'Content control';
+    readonly 'Rich text': 'Rich text';
+    readonly 'Plain text': 'Plain text';
+    readonly 'Check box': 'Check box';
+    readonly 'Drop-down list': 'Drop-down list';
+    readonly 'Combo box': 'Combo box';
+    readonly 'Date picker': 'Date picker';
+    readonly 'Properties…': 'Properties…';
+    readonly 'Content control properties': 'Content control properties';
+    readonly Tag: 'Tag';
+    readonly 'Content control cannot be deleted': 'Content control cannot be deleted';
+    readonly 'Contents cannot be edited': 'Contents cannot be edited';
+    readonly 'Drop-down list entries (one per line)': 'Drop-down list entries (one per line)';
+    readonly 'Date display format': 'Date display format';
+    readonly 'Select a content control to edit its properties.': 'Select a content control to edit its properties.';
+    readonly 'Previous month': 'Previous month';
+    readonly 'Next month': 'Next month';
+    readonly Today: 'Today';
+    readonly 'Insert or Edit Equation…': 'Insert or Edit Equation…';
+    readonly 'Area of Circle': 'Area of Circle';
+    readonly 'Quadratic Formula': 'Quadratic Formula';
+    readonly 'Pythagorean Theorem': 'Pythagorean Theorem';
+    readonly 'Binomial Theorem': 'Binomial Theorem';
+    readonly 'LaTeX equation': 'LaTeX equation';
+    readonly 'Display equation on its own line': 'Display equation on its own line';
+    readonly 'Type a LaTeX equation to see a preview.': 'Type a LaTeX equation to see a preview.';
+    readonly 'This LaTeX could not be converted to an equation.': 'This LaTeX could not be converted to an equation.';
+};
+type Keys = keyof typeof enObjects;
+export type ObjectStrings = Record<Keys, string>;
+export declare const frObjects: ObjectStrings;
+export declare const deObjects: ObjectStrings;
+export declare const esObjects: ObjectStrings;
+export declare const zhObjects: ObjectStrings;
+export {};

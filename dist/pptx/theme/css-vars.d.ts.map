@@ -1,0 +1,1 @@
+{"version":3,"file":"css-vars.d.ts","sourceRoot":"","sources":["../../../src/pptx/theme/css-vars.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,WAAW,EAAqB,MAAM,SAAS,CAAC;AA0C9D;;;;;;;GAOG;AACH,wBAAgB,cAAc,CAC7B,KAAK,EAAE,WAAW,GAAG,SAAS,EAC9B,YAAY,UAAQ,GAClB,MAAM,CAAC,MAAM,EAAE,MAAM,CAAC,CAwDxB;AAED;;;GAGG;AACH,wBAAgB,cAAc,IAAI,MAAM,CAAC,MAAM,EAAE,MAAM,CAAC,CAYvD"}

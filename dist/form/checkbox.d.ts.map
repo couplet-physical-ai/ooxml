@@ -1,0 +1,1 @@
+{"version":3,"file":"checkbox.d.ts","sourceRoot":"","sources":["../../src/form/checkbox.ts"],"names":[],"mappings":"AAEA,OAAO,EAAE,iBAAiB,EAAE,MAAM,aAAa,CAAC;AAGhD,gEAAgE;AAChE,qBAAa,gBAAiB,SAAQ,iBAAiB;IACtD,OAAgB,MAAM,4BAAsB;IAC5C,SAAS,CAAC,QAAQ,CAAC,SAAS,cAAc;IAE1C,UAAmB,MAAM,oCAExB;CACD;AAED,eAAO,MAAM,cAAc,+BAAwD,CAAC"}

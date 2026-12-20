@@ -1,0 +1,1 @@
+export { A4_LANDSCAPE, A4_PORTRAIT, HANDOUT_OPTIONS, computeHandoutLayout, computePageCells, computePageCount, generateNoteLineCount, getHandoutGrid, getPrintableArea, isHandoutSlidesPerPage } from '../chunk-WHUMPYEM.mjs';

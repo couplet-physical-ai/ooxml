@@ -1,0 +1,2 @@
+export { setTableElementCellText, insertTableElementRow, removeTableElementRow, insertTableElementColumn, removeTableElementColumn, appendTableElementRow, removeLastTableElementRow, appendTableElementColumn, removeLastTableElementColumn, } from 'ooxml-core/pptx/editor/render/table-data-grid-ops';
+//# sourceMappingURL=table-data-grid-ops.d.ts.map

@@ -1,0 +1,75 @@
+/**
+ * chart-manual-layout.ts: pure conversion of `c:layout/c:manualLayout`
+ * (CT_ManualLayout) into pixel rectangles for the chart engine.
+ *
+ * Core parses a chart's manual title / plot-area / legend placement into
+ * `chartData.layouts` (see `PptxChartLayouts`), but until now the view-model
+ * never read it, so a chart whose author dragged the legend into a corner or
+ * shrank the plot area rendered with the automatic layout in every binding.
+ *
+ * ECMA-376 21.2.2.95 (manualLayout) semantics, all values fractions of the
+ * chart (element) width / height:
+ *
+ * - `xMode` / `yMode` `edge`: `x` / `y` is the absolute position of the
+ *   element's left / top edge. `factor` (the default when absent): `x` / `y`
+ *   is an offset from the element's automatic position.
+ * - `wMode` / `hMode` `factor` (the default): `w` / `h` is the element's
+ *   width / height. `edge`: `w` / `h` is the position of its right / bottom
+ *   edge, so the size is `edge - left`.
+ *
+ * Every field falls back to the automatic value on its own: PowerPoint
+ * commonly writes only `x`/`y` for a moved title or legend, and only that
+ * pair should override.
+ */
+import type { PptxChartData, PptxChartLayouts, PptxChartManualLayout } from 'ooxml-core/pptx';
+import { type ChartFrameSize } from 'ooxml-core/chart';
+export { hasManualLayoutFields, resolveManualLayoutRect, type ChartLayoutRect, type ChartFrameSize, } from 'ooxml-core/chart';
+/** The manual layout of one chart region, when the chart declares one. */
+export declare function manualLayoutOf(chartData: Pick<PptxChartData, 'layouts'> | undefined, region: keyof PptxChartLayouts): PptxChartManualLayout | undefined;
+/** Font size the bindings draw the chart title with (`fontSize={12}`). */
+export declare const CHART_TITLE_FONT_PX = 12;
+/** A text anchor point in the chart's pixel space. */
+export interface ChartAnchorPoint {
+    x: number;
+    y: number;
+}
+/**
+ * Where a manually placed title's text anchor (middle, baseline) goes.
+ *
+ * The title's automatic box is a full-width band whose text is centred, so
+ * a `factor` offset shifts that band. When the layout gives no width, the
+ * box is as wide as the text (PowerPoint sizes a title to its content), so
+ * an `edge` x lands the text's LEFT edge there rather than its centre.
+ */
+export declare function manualTitleAnchor(layout: PptxChartManualLayout | null | undefined, frame: ChartFrameSize, title: string, auto: ChartAnchorPoint): ChartAnchorPoint | undefined;
+/**
+ * Where a manually placed legend's anchor goes, in the convention
+ * `computeChartLegendLayout` reads: a vertical legend (`legendAnchor:
+ * 'start'`) starts its first row at the anchor; a horizontal one centres its
+ * row on the anchor's x with the anchor's y as the baseline.
+ */
+export declare function manualLegendAnchor(layout: PptxChartManualLayout | null | undefined, frame: ChartFrameSize, entryCount: number, vertical: boolean, auto: ChartAnchorPoint): ChartAnchorPoint | undefined;
+/**
+ * Shift a data label's automatic anchor point to its author-dragged position
+ * from `c:dLbl/c:layout/c:manualLayout` when the label declares one.
+ *
+ * A per-label manual layout has no natural "auto rect": PowerPoint records a
+ * drag as an offset from wherever the label would otherwise sit, so this
+ * treats the automatic point as a nominal 1x1 rect and reuses
+ * `resolveManualLayoutRect`'s edge/factor arithmetic unchanged. A label with no
+ * `layout` (the overwhelming majority) returns `point` unmodified.
+ */
+export { applyLabelManualLayout } from 'ooxml-core/chart';
+/**
+ * Offset from the chart element's pixel space to a view-model's SVG space.
+ *
+ * Cartesian view-models use the element box as their viewBox (no offset);
+ * the pie family lays out on a `size x size` square that the bindings centre
+ * with `xMidYMid meet`, so a manual layout measured on the element has to be
+ * shifted by half the letterbox on each axis.
+ */
+export declare function chartFrameToViewOffset(frame: ChartFrameSize, view: {
+    svgWidth: number;
+    svgHeight: number;
+}): ChartAnchorPoint;
+//# sourceMappingURL=chart-manual-layout.d.ts.map

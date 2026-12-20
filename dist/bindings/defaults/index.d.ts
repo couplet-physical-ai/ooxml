@@ -1,0 +1,2 @@
+export { createDefaultsMerger, liveDefaults, mergeDefaults, NO_DEFAULTS, OFFICE_DEFAULT_RULES, resolveDefaults, type DefaultRule, type DefaultRules, type OfficeDefaults, type OfficeThemeColors, } from './defaults.js';
+export { angularDefaults, svelteDefaults, type AngularDefaults, type AngularDefaultsCore, type DefaultsSource, type OfficeDefaultsFactoryProvider, type SvelteContexts, type SvelteDefaults, } from './native.js';

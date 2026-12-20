@@ -1,0 +1,1 @@
+{"version":3,"file":"cameo-insert.d.ts","sourceRoot":"","sources":["../../../src/pptx/web-components/cameo-insert.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,iBAAiB,CAAC;AAGxD,OAAO,KAAK,EAAE,UAAU,EAAE,MAAM,UAAU,CAAC;AAK3C,wBAAsB,kBAAkB,CACvC,GAAG,EAAE,QAAQ,EACb,EAAE,KAAK,EAAE,MAAM,EAAE,EAAE,UAAU,EAC7B,IAAI,EAAE,MAAM,GACV,OAAO,CAAC,gBAAgB,CAAC,CAiB3B"}

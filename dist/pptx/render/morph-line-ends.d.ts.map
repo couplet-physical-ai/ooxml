@@ -1,0 +1,1 @@
+{"version":3,"file":"morph-line-ends.d.ts","sourceRoot":"","sources":["../../../src/pptx/render/morph-line-ends.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;;;;;;;;GAiBG;AACH,OAAO,KAAK,EAAsB,WAAW,EAAE,MAAM,iBAAiB,CAAC;AAIvE,gGAAgG;AAChG,wBAAgB,mBAAmB,CAAC,KAAK,EAAE,MAAM,GAAG,SAAS,GAAG,MAAM,CAWrE;AAMD;;;GAGG;AACH,wBAAgB,sBAAsB,CAAC,IAAI,EAAE,WAAW,EAAE,EAAE,EAAE,WAAW,GAAG,OAAO,CAUlF"}

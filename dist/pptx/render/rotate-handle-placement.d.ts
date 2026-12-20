@@ -1,0 +1,2 @@
+export { resolveRotateHandlePlacement, type HandlePlacementRect, type HandlePlacementPoint, type RotateHandlePlacement, } from 'ooxml-core/geometry';
+//# sourceMappingURL=rotate-handle-placement.d.ts.map

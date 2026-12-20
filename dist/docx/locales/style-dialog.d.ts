@@ -1,0 +1,65 @@
+export declare const enStyleDialog: {
+    'Create a Style': string;
+    'Modify Style': string;
+    'Style name': string;
+    'Style type': string;
+    'Based on': string;
+    'Style for following paragraph': string;
+    'Same style': string;
+    'Linked style': string;
+    'Enter a style name and valid formatting.': string;
+    On: string;
+    Off: string;
+};
+export declare const deStyleDialog: {
+    'Create a Style': string;
+    'Modify Style': string;
+    'Style name': string;
+    'Style type': string;
+    'Based on': string;
+    'Style for following paragraph': string;
+    'Same style': string;
+    'Linked style': string;
+    'Enter a style name and valid formatting.': string;
+    On: string;
+    Off: string;
+};
+export declare const esStyleDialog: {
+    'Create a Style': string;
+    'Modify Style': string;
+    'Style name': string;
+    'Style type': string;
+    'Based on': string;
+    'Style for following paragraph': string;
+    'Same style': string;
+    'Linked style': string;
+    'Enter a style name and valid formatting.': string;
+    On: string;
+    Off: string;
+};
+export declare const frStyleDialog: {
+    'Create a Style': string;
+    'Modify Style': string;
+    'Style name': string;
+    'Style type': string;
+    'Based on': string;
+    'Style for following paragraph': string;
+    'Same style': string;
+    'Linked style': string;
+    'Enter a style name and valid formatting.': string;
+    On: string;
+    Off: string;
+};
+export declare const zhCNStyleDialog: {
+    'Create a Style': string;
+    'Modify Style': string;
+    'Style name': string;
+    'Style type': string;
+    'Based on': string;
+    'Style for following paragraph': string;
+    'Same style': string;
+    'Linked style': string;
+    'Enter a style name and valid formatting.': string;
+    On: string;
+    Off: string;
+};

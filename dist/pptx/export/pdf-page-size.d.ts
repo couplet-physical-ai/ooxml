@@ -1,0 +1,39 @@
+/**
+ * Pure PDF page-size / file-name helpers shared by every binding's image+PDF
+ * export. No DOM, no jsPDF, no html2canvas.
+ *
+ * All page-size values are in points (pt), the unit jsPDF uses natively
+ * (1 pt = 1/72 inch). The slide pixel dimensions passed in are treated as a
+ * logical size for aspect-ratio maths only; the resulting PDF pages are scaled
+ * to fit within standard A4.
+ */
+/**
+ * Determine jsPDF page orientation from the slide's pixel width and height.
+ * `w > h` is landscape; otherwise portrait.
+ */
+export declare function pdfOrientation(w: number, h: number): 'landscape' | 'portrait';
+/**
+ * Compute the jsPDF page dimensions (in pt) for the slide, preserving the slide
+ * aspect ratio within A4 bounds. The returned `{ width, height }` are the
+ * MediaBox dimensions to pass to `new jsPDF({ unit: 'pt', format: [w, h] })`.
+ *
+ * @param w - Slide canvas width in pixels.
+ * @param h - Slide canvas height in pixels.
+ */
+export declare function pdfPageSize(w: number, h: number): {
+    width: number;
+    height: number;
+    orientation: 'landscape' | 'portrait';
+};
+/**
+ * Sanitize a file-name by replacing characters that are unsafe on Windows,
+ * macOS, and Linux file systems with an underscore. Stripped characters:
+ * `\ / : * ? " < > |` and ASCII control codes (0-31).
+ */
+export declare function sanitizeFileName(name: string): string;
+/**
+ * Build a per-slide file name from a base name, 1-based slide index, and
+ * extension (without the leading dot).
+ */
+export declare function slideFileName(baseName: string, index: number, ext: string): string;
+//# sourceMappingURL=pdf-page-size.d.ts.map

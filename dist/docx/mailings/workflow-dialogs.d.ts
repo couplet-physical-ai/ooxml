@@ -1,0 +1,11 @@
+import type { MailMergeData, MailMergeDataSource, MailMergeIssue } from 'ooxml-core/docx/mail-merge';
+import type { EditorLocale } from '../localization.js';
+import { type MailingsDialog } from './dialog.js';
+import type { MailingsLabel } from './strings.js';
+export type MergeType = 'formLetters' | 'catalog' | 'envelopes' | 'mailingLabels';
+export declare function startDialog(dialog: MailingsDialog, locale: EditorLocale, current: string | undefined, blank: boolean, apply: (type: MergeType | undefined) => void): void;
+export declare function sourceDialog(dialog: MailingsDialog, provider: MailMergeDataSource | undefined, choose: (file?: File) => void): void;
+export declare function findDialog(dialog: MailingsDialog, locale: EditorLocale, data: MailMergeData, record: number, found: (record: number) => void): void;
+export declare function checkDialog(dialog: MailingsDialog, issues: readonly MailMergeIssue[]): void;
+export type MergeDestination = 'document' | 'print' | 'email';
+export declare function finishDialog(dialog: MailingsDialog, finish: (destination: MergeDestination) => void, emailReason: MailingsLabel | undefined): void;

@@ -1,0 +1,1 @@
+export { collectRevisionRanges, hasAnyChange, hasChangeAtCursor, changeAtCursor, otherChangeAuthorsInRow, acceptRevisionRange, rejectRevisionRange, acceptChangeAtCursor, rejectChangeAtCursor, acceptAllChanges, rejectAllChanges, goToNextChange, goToPreviousChange, type RevisionRange, } from 'ooxml-core/docx/ui';

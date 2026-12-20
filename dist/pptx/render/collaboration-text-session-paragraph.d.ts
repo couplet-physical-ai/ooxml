@@ -1,0 +1,2 @@
+export { textSessionParagraphPatches, textSessionInsertionAttributes, } from 'ooxml-core/pptx/editor/render/collaboration-text-session-paragraph';
+//# sourceMappingURL=collaboration-text-session-paragraph.d.ts.map

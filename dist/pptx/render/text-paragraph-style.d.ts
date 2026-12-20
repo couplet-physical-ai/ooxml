@@ -1,0 +1,83 @@
+/**
+ * Per-paragraph BiDi direction + text-alignment resolution, shared by every
+ * binding's paragraph renderer.
+ *
+ * Pure, framework-agnostic. `resolveParagraphRtl` / `resolveParagraphAlign`
+ * walk a paragraph's segment entries to find the first explicit
+ * direction/alignment, falling back to the element-level default.
+ * `resolveCssTextAlign` maps an OOXML alignment + RTL flag to a neutral CSS
+ * `text-align` keyword (each binding casts it into its own style type).
+ */
+import type { TextStyle } from 'ooxml-core/pptx';
+/** Minimal paragraph-entry shape the resolvers read (`segment.style`). */
+export interface ParagraphStyleEntry {
+    segment: {
+        style?: Pick<TextStyle, 'rtl' | 'align'>;
+        /**
+         * The paragraph's OWN `a:pPr` (attached to the paragraph's first
+         * segment only, see `PptxHandlerRuntimeShapeParagraphContentParsing`).
+         * `rtl` in particular is a paragraph-level attribute (`a:pPr/@rtl`)
+         * with no per-run carrier: `segment.style.rtl` is only ever set from a
+         * RUN-level `<a:rtl>` override, so a plain `a:pPr@rtl` (the common
+         * case) is invisible unless this field is also consulted.
+         */
+        paragraphProperties?: Pick<TextStyle, 'rtl' | 'align'>;
+    };
+}
+/** CSS `text-align` keyword values produced by {@link resolveCssTextAlign}. */
+export type CssTextAlign = 'left' | 'right' | 'center' | 'justify' | 'start' | 'end';
+/**
+ * Resolve per-paragraph RTL direction from segment styles.
+ *
+ * Returns `true` for RTL, `false` for explicit LTR, or `undefined` when no
+ * segment carries an explicit direction (inherits the element-level default).
+ */
+export declare function resolveParagraphRtl(paraSegments: ReadonlyArray<ParagraphStyleEntry>, elementRtl: boolean | undefined): boolean | undefined;
+/**
+ * Resolve per-paragraph explicit text alignment from segment styles.
+ *
+ * Returns the OOXML alignment value if any segment carries an explicit `align`
+ * property, or `undefined` when none does.
+ */
+export declare function resolveParagraphAlign(paraSegments: ReadonlyArray<ParagraphStyleEntry>, elementAlign: TextStyle['align'] | undefined): TextStyle['align'] | undefined;
+/**
+ * Map an OOXML alignment + RTL direction to a CSS `text-align` value.
+ *
+ * When no explicit alignment is set and the paragraph is RTL, returns
+ * `"right"`. The special OOXML values `justLow` / `dist` / `thaiDist` all map
+ * to CSS `"justify"`. Returns `undefined` for an unset alignment in LTR (the
+ * caller leaves `text-align` to inherit the default).
+ */
+export declare function resolveCssTextAlign(align: TextStyle['align'] | undefined, isRtl: boolean): CssTextAlign | undefined;
+/**
+ * Resolve `text-align-last` for `algn="dist"` (ECMA-376 `ST_TextAlignType`
+ * "distributed"), the one alignment whose OWN last line - and a single-line
+ * paragraph, which IS its own last line - stretches to fill the full width.
+ *
+ * `algn="just"` / `"justLow"` deliberately do NOT stretch their last line
+ * (matching plain CSS `text-align: justify`'s default, which never justifies
+ * a block's last line): COM-verified against `audit-text/pp/s9.png` (`gen.py`
+ * slide 9), where the `just` and `justLow` boxes both leave their final
+ * wrapped line left-aligned while the `dist` box visibly spaces out its
+ * final line's words, and the single-line "Dist one line" / "均等割り付け"
+ * boxes are also stretched edge to edge.
+ *
+ * Only `"dist"` gets this: `"thaiDist"` is Thai's character-distribution
+ * variant of `just` (still leaves the last line alone) and is deliberately
+ * excluded.
+ */
+export declare function resolveTextAlignLast(align: TextStyle['align'] | undefined): 'justify' | undefined;
+/**
+ * The `text-justify` of `algn="dist"`, set beside its `text-align-last`. PowerPoint distributes LETTERS,
+ * not words: on every line of a distributed paragraph (the last line, a
+ * single-line paragraph, and the full lines above it) the slack is spread
+ * evenly after each character, spaces included, leaving the last character
+ * flush with the right edge. COM-measured on static exports: "Hello" in a
+ * 6 in box becomes "H e l l o" edge to edge, "Hello world" keeps a wider gap
+ * only because the space takes its own share, and "aa bb cc ..." on a full
+ * line spreads its letters too. CSS `text-justify: inter-character` does the
+ * same under `text-align: justify` (Chromium and Firefox); WebKit ignores it
+ * and keeps spreading words, which is the best it can do.
+ */
+export declare const DISTRIBUTED_TEXT_JUSTIFY = "inter-character";
+//# sourceMappingURL=text-paragraph-style.d.ts.map

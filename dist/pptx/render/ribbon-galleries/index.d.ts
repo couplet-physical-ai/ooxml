@@ -1,0 +1,23 @@
+export * from './gallery-types.js';
+export * from './gallery-module.js';
+export * from './gallery-registry.js';
+export * from './gallery-placements.js';
+export * from './gallery-view.js';
+export * from './gallery-preview-svg.js';
+export * from './gallery-element-patch.js';
+export { SHAPE_PRESET_ROWS, SHAPE_PRESET_STYLE_ROWS, SHAPE_STYLE_COLUMNS, SHAPE_THEME_STYLE_ROWS, type ShapePresetStyleSpec, type ShapeStyleColumn, } from 'ooxml-core/drawingml';
+export { themeShapeStyleXml } from './shape-style-xml.js';
+export * from './picture-adjust-catalog.js';
+export * from './picture-adjust-gallery.js';
+export * from './picture-adjust-tile-svg.js';
+export * from './picture-artistic-gallery.js';
+export * from './picture-color-gallery.js';
+export * from './picture-corrections-gallery.js';
+export { smartArtLayoutSwitchPatch, switchSmartArtLayoutData } from './smartart-gallery-patch.js';
+export { tableLayoutCells } from './table-layout-ops.js';
+export { createTableBorderPen, DEFAULT_TABLE_BORDER_PEN, TABLE_PEN_DASHES, TABLE_PEN_WEIGHTS, } from './table-border-pen.js';
+export * from './table-view-options.js';
+export { buildQuickStylesGallery, quickStyleShapeStyle } from './quick-styles-gallery.js';
+export { buildTextWarpGallery, textWarpStyle } from './text-warp-gallery.js';
+export type { TableCursorState, TableLayoutCell } from './table-layout-ops.js';
+//# sourceMappingURL=index.d.ts.map

@@ -1,0 +1,2 @@
+export { updateElementById, moveElementBy, setElementPosition, resizeElement, deleteElementsByIds, duplicateElementById, bringToFront, sendToBack, bringForward, sendBackward, } from 'ooxml-core/pptx/editor/render/element-operations';
+//# sourceMappingURL=element-operations.d.ts.map

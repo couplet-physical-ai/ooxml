@@ -1,0 +1,3 @@
+export { applyToSelectedParagraphs, BODY_TEXT_STYLE_KEYS, isBodyTextStyleKey, overrideParagraphIndents, overrideParagraphProperties, paragraphOverridePatch, reconcileDecorationFlags, splitTextStyleUpdate, withExclusiveLineSpacing, } from 'ooxml-core/pptx/editor/render/text-style-scope';
+export type { ParagraphLevelPatch, TextStyleUpdateSplit, } from 'ooxml-core/pptx/editor/render/text-style-scope';
+//# sourceMappingURL=text-style-scope.d.ts.map

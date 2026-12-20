@@ -1,0 +1,1 @@
+{"version":3,"file":"ribbon-toolbar.d.ts","sourceRoot":"","sources":["../../src/ribbon/ribbon-toolbar.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,aAAa,EAAiB,MAAM,SAAS,CAAC;AAOvD;;;;GAIG;AACH,qBAAa,eAAgB,SAAQ,aAAa;IACjD,OAAgB,MAAM,4BAAsB;IAE5C,cAGC;IAED,OAAO,CAAC,KAAK;IAMb,OAAO,CAAC,KAAK;IAkBb,UAAmB,UAAU,IAAI,IAAI,CAEpC;IAED,UAAmB,MAAM,oCAExB;CACD;AAED,eAAO,MAAM,aAAa,+BAAsD,CAAC"}

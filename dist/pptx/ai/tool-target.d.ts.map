@@ -1,0 +1,1 @@
+{"version":3,"file":"tool-target.d.ts","sourceRoot":"","sources":["../../../src/pptx/ai/tool-target.ts"],"names":[],"mappings":"AAAA;;;;;;;;;;GAUG;AAEH,8DAA8D;AAC9D,MAAM,WAAW,gBAAgB;IAChC,sEAAsE;IACtE,UAAU,CAAC,EAAE,MAAM,CAAC;IACpB,mFAAmF;IACnF,UAAU,EAAE,MAAM,EAAE,CAAC;CACrB;AAYD;;;;;GAKG;AACH,wBAAgB,gBAAgB,CAAC,QAAQ,EAAE,MAAM,EAAE,KAAK,EAAE,OAAO,GAAG,gBAAgB,GAAG,IAAI,CAiC1F"}

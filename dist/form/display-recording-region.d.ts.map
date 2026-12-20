@@ -1,0 +1,1 @@
+{"version":3,"file":"display-recording-region.d.ts","sourceRoot":"","sources":["../../src/form/display-recording-region.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,aAAa,EAAE,MAAM,oBAAoB,CAAC;AACxD,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,mBAAmB,CAAC;AAExD,wBAAgB,iBAAiB,CAChC,OAAO,EAAE,OAAO,CAAC,UAAU,CAAC,OAAO,cAAc,CAAC,CAAC,EACnD,MAAM,EAAE,WAAW,EACnB,MAAM,EAAE,aAAa;;;EA+BrB"}

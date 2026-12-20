@@ -1,0 +1,2 @@
+export { isTemplateElement, isTemplateElementId, isEditableTextElement, getElementLabel, formatCommentTimestamp, getCommentMarkerPosition, getConnectionSitePosition, } from 'ooxml-core/pptx/editor/render/element';
+//# sourceMappingURL=element.d.ts.map
