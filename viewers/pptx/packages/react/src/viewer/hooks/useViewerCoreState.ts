@@ -117,6 +117,13 @@ export function useViewerCoreState(_input: UseViewerCoreStateInput): ViewerCoreS
 	// pixel round-trip is lossy and would strip a deck's slide-size preset.
 	const [slideSizeEmu, setSlideSizeEmu] = useState<SlideSizeEmu | undefined>();
 	const [activeSlideIndex, setActiveSlideIndex] = useState(0);
+	// A deck that shrinks under the current slide (a collaborator deleted it, or a shared undo
+	// removed it) moves to its last slide instead of showing none.
+	useEffect(() => {
+		if (slides.length > 0 && activeSlideIndex >= slides.length) {
+			setActiveSlideIndex(slides.length - 1);
+		}
+	}, [slides.length, activeSlideIndex]);
 	const [selectedElementId, setSelectedElementId] = useState<string | null>(null);
 	const [selectedElementIds, setSelectedElementIds] = useState<string[]>([]);
 	// A selection made in the same step as a slide change (Find's), kept across that change.

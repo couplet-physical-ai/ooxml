@@ -2164,6 +2164,7 @@ const PowerPointViewerBody = /* @__PURE__ */ forwardRef<
 															activeSlideIndex={activeSlideIndex}
 															setActiveSlideIndex={state.setActiveSlideIndex}
 															slideCount={slides.length}
+															showBar={rootOptions.showToolbar}
 														/>
 														<ShapeFormatContext.Provider value={shapeFormat}>
 															<RibbonGalleryCommandsContext.Provider value={ribbonGalleries}>
@@ -2314,10 +2315,13 @@ function CollaborationFollowLayer({
 	activeSlideIndex,
 	setActiveSlideIndex,
 	slideCount,
+	showBar,
 }: {
 	activeSlideIndex: number;
 	setActiveSlideIndex: (index: number) => void;
 	slideCount: number;
+	/** False with `showToolbar={false}`: the bar is editor chrome, so a host that draws its own leaves it out. */
+	showBar: boolean;
 }) {
 	const collab = useCollaboration();
 	useActiveSlidePresence(collab, activeSlideIndex);
@@ -2335,7 +2339,7 @@ function CollaborationFollowLayer({
 		paused: followedClientId !== null,
 	});
 
-	if (!collab) {
+	if (!collab || !showBar) {
 		return null;
 	}
 	return (
